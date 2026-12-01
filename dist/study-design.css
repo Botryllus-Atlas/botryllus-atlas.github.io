@@ -1,0 +1,33 @@
+/* A compact, factual study schematic. No data or anatomy is generated here. */
+#study-design{min-width:0;margin:0 0 15px;padding:13px 18px 10px;border:1px solid #dce5df;border-radius:12px;background:#fffefa;color:#254c4e}
+.study-head{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;margin-bottom:8px}
+.study-heading{display:flex;align-items:center;gap:3px;min-width:0}
+.study-heading h2{margin:0;font-size:14px;line-height:1.3;font-weight:650;color:#254c4e}
+.study-head>a{flex:none;color:#627976;font-size:11px;text-decoration:none;white-space:nowrap}
+.study-head>a:hover{text-decoration:underline;text-underline-offset:3px;color:#087f8c}
+.study-head>a:focus-visible{outline:2px solid #087f8c;outline-offset:4px;border-radius:2px}
+.study-schematic{margin:0}
+.study-cohorts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.study-cohort{min-width:0;border-top:2px solid var(--cohort-color);padding:6px 9px 3px;background:#f4f7f3;border-radius:0 0 5px 5px}
+.study-cohort-top{display:flex;align-items:center;gap:8px;min-width:0}
+.study-letter{display:inline-flex;align-items:center;justify-content:center;flex:0 0 22px;height:22px;border-radius:5px;background:#fff;color:#31565a;font-size:12px;box-shadow:inset 0 0 0 1px #dbe4df}
+.study-environment{display:flex;align-items:center;gap:5px;min-width:0}
+.study-environment svg{width:22px;height:21px;flex:none;stroke:#587e7c;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.study-environment strong{font-weight:600;font-size:12px;line-height:1.25;color:#31565a}
+.study-n{margin-inline-start:auto;flex:none;font-size:11px;font-weight:600;color:#4e686b;white-space:nowrap}
+.study-location{display:flex;align-items:baseline;gap:6px 10px;flex-wrap:wrap;margin-top:3px;padding-inline-start:30px;font-size:11px;line-height:1.3;color:#5c7474}
+.study-location bdi{white-space:nowrap}.study-culture{font-size:10px;color:#466e6c;white-space:nowrap}
+.study-join{display:block;width:100%;height:12px;stroke:#afc4bc;stroke-width:1.2;overflow:visible}
+.study-analysis{display:flex;align-items:center;justify-content:center;gap:10px;font-size:11px;line-height:1.4;color:#476c6c}
+.study-total{color:#607774}.study-total b{font-weight:600;color:#31585b}
+.study-pipeline{display:flex;align-items:center;gap:9px}.study-pipeline b{font-size:10px;font-weight:650;letter-spacing:.025em}
+.study-pipeline svg{width:18px;height:10px;fill:none;stroke:#8caba3;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.study-analysis>strong{font-weight:600}
+.study-comparisons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px;padding-top:6px;border-top:1px solid #e5ebe4}
+.study-comparisons>span{display:flex;align-items:baseline;justify-content:center;gap:6px;min-width:0;font-size:10px;line-height:1.4;color:#607774}
+.study-comparisons bdi{font-size:10px;font-weight:650;color:#315c5e;white-space:nowrap}
+.study-boundary{margin-top:5px;color:#70817e;font-size:10px;line-height:1.35;text-align:center}
+html[dir=rtl] .study-pipeline svg{transform:scaleX(-1)}
+@media(max-width:1100px){.study-location{display:block;padding-inline-start:0}.study-culture{display:block;margin-top:1px}.study-environment{gap:3px}.study-environment svg{width:17px}.study-cohort-top{gap:5px}.study-cohort{padding-inline:7px}.study-comparisons>span{flex-wrap:wrap;gap:1px 5px}}
+@media(max-width:650px){#study-design{margin-bottom:12px;padding:10px 11px 9px;border-radius:10px}.study-head{margin-bottom:7px;gap:5px}.study-heading h2{font-size:12px}.study-head>a{font-size:10px}.study-heading .atlas-help-trigger{width:24px;min-width:24px;height:24px;min-height:24px;flex-basis:24px}.study-cohorts{gap:7px}.study-cohort{padding:5px 5px 3px}.study-cohort-top{flex-wrap:wrap;gap:3px 4px}.study-letter{flex-basis:18px;height:18px;font-size:11px;border-radius:4px}.study-environment{order:3;flex-basis:100%}.study-environment strong{font-size:10px}.study-environment svg{width:15px;height:16px}.study-n{font-size:10px}.study-location{font-size:10px;line-height:1.3;margin-top:2px}.study-location bdi{white-space:normal}.study-culture{font-size:10px;white-space:normal}.study-join{height:10px}.study-analysis{gap:7px;font-size:10px}.study-pipeline{gap:6px}.study-pipeline b{font-size:9px}.study-total{white-space:nowrap}.study-comparisons{gap:7px;margin-top:7px;padding-top:5px}.study-comparisons>span{display:block;text-align:center;font-size:9px;line-height:1.3}.study-comparisons bdi{display:block;font-size:10px;margin-bottom:1px}.study-boundary{font-size:9px;margin-top:5px}}
+@media(forced-colors:active){#study-design,.study-cohort{border-color:CanvasText}.study-letter{border:1px solid CanvasText}.study-join,.study-pipeline svg{stroke:CanvasText}}

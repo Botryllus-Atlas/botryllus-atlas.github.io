@@ -1,0 +1,43 @@
+/* Language, peptide navigation, and readable plot geometry. */
+.topbar{height:auto;min-height:75px;gap:20px;padding-block:12px}
+.topbar-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.language-control{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:650;color:#294b3c;direction:ltr}
+.language-control select{min-height:38px;min-width:112px;padding:7px 12px;border:1px solid #b8c9b5;border-radius:7px;background:#fffefa;color:#294b3c;font:inherit;font-size:14px}
+.plot-shortcuts{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding:20px;margin-bottom:25px;border:1px solid #c5d6c2;border-radius:10px;background:#edf3e8}
+.plot-shortcuts strong{font-size:16px;color:#244d39}.plot-shortcuts p{font-size:13px;line-height:1.6;margin:5px 0 0;color:#52614b}
+.plot-shortcut-buttons{display:flex;flex-wrap:wrap;gap:9px}.plot-shortcut-buttons button{font-size:13px;min-height:40px}
+.plot-legend{flex-wrap:wrap;row-gap:10px}.plot-legend>span{line-height:1.5}
+.detail-tabs{flex-wrap:wrap;gap:8px 24px;overflow:visible}.detail-tabs button{font-size:14px}
+.peptide-entry{margin-bottom:20px}.chart-export{margin-bottom:15px}
+.section-title{flex-wrap:wrap;gap:10px}
+.section-title .text-btn{font-size:12px;white-space:normal}
+.sample-chart,.volcano-chart svg{direction:ltr;unicode-bidi:isolate}
+.sample-chart.is-mobile text,.volcano-chart .is-mobile text.chart-axis{font-size:16px;fill:#405249}
+.volcano-chart .is-mobile text.axis-title{font-size:15px}
+.volcano-point:focus{stroke:#173f38;stroke-width:3;outline:none}
+.protein-id,.detail-subtitle,.protein-name,.detail-title,.mono,.sequence-view,.numeric,.protein-table,.compare-table,.evidence-table{direction:ltr;unicode-bidi:isolate}
+.source-card h3,.source-card p,.download-card strong{unicode-bidi:plaintext}
+[dir="rtl"] .brand,[dir="rtl"] .sidebar-bottom i{direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .nav-item{text-align:right}
+[dir="rtl"] .plot-legend{margin-left:0;margin-right:auto}
+[dir="rtl"] .sequence-view,[dir="rtl"] .mono,[dir="rtl"] .detail-subtitle,[dir="rtl"] .protein-name,[dir="rtl"] .detail-title{text-align:left}
+[dir="rtl"] .compare-tray{left:calc(50% - 108px)}
+[dir="rtl"] .protein-table th,[dir="rtl"] .evidence-table th,[dir="rtl"] .compare-table th{unicode-bidi:plaintext}
+@media(max-width:850px){
+  .topbar{min-height:66px;margin-bottom:24px;gap:10px}.topbar-actions{gap:10px}
+  [dir="rtl"] .compare-tray{left:50%}
+}
+@media(max-width:600px){
+  .topbar{align-items:flex-start;flex-wrap:wrap;padding-block:10px}.topbar .breadcrumb{font-size:12px}
+  .topbar-actions{width:100%;justify-content:space-between}.language-control select{min-height:42px}
+  .plot-shortcuts{padding:16px;gap:13px}.plot-shortcut-buttons{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  .plot-shortcut-buttons .primary-btn{grid-column:1/-1}.plot-shortcut-buttons button{padding:10px;font-size:13px;white-space:normal}
+  .detail-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px;top:48px;padding-inline:15px}
+  .detail-tabs button{font-size:12px;padding-block:11px;white-space:normal;line-height:1.4;text-align:start}
+  .detail-content{padding:20px 15px}.detail-content .chart-card{padding:14px 8px}
+  .volcano-chart{overflow:visible;min-height:0}.volcano-chart svg{min-width:0;width:100%;height:auto}
+  .sample-chart.is-mobile{min-width:0;width:100%;height:auto}
+  .plot-toolbar label{min-width:0;flex:1 1 145px}.plot-toolbar label:first-child{min-width:0}
+  .section-title h3{font-size:17px}.plot-legend{font-size:12px;gap:8px 14px}
+  .plot-legend>span{white-space:normal}
+}

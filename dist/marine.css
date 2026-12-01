@@ -1,0 +1,209 @@
+/* Marine identity. The hero crops and shades a published photograph; its linked source stays intact. */
+:root {
+  --marine-ink: #102c35;
+  --marine-teal: #087f8c;
+  --marine-teal-dark: #066572;
+  --marine-paper: #f6f7f3;
+  --marine-line: #dce5df;
+  --marine-copper: #d6a072;
+}
+
+body { background: var(--marine-paper); }
+::selection { background: #cbe8e3; color: var(--marine-ink); }
+.topbar, .footer { border-color: var(--marine-line); }
+.breadcrumb > span:last-child, .footer > span:first-child { color: #31585b; }
+.language-control select { border-color: #d8e2dd; box-shadow: none; }
+.quiet-btn:hover { color: var(--marine-teal-dark); }
+
+/* Quiet color ties the navigation to the search surface. */
+.sidebar {
+  isolation: isolate;
+  background: linear-gradient(165deg, #102c35 45%, #173e44 100%);
+  border-color: #29464c;
+  box-shadow: none;
+}
+.brand-mark { color: #99d5c9; filter: none; }
+.brand-second { color: #9fbfbf; }
+.sidebar-caption { color: #9bb4b7; }
+.nav-item { color: #b8cdce; }
+.nav-icon { color: #94b5b8; }
+.nav-item.active {
+  background: #244c53;
+  box-shadow: inset 3px 0 #9ed4c5;
+}
+.nav-item.active .nav-icon { color: #b2e4d7; }
+.nav-item:hover .nav-icon { color: #e0f5ed; }
+.sidebar-bottom { border-color: rgba(164,199,192,.2); }
+.sidebar-bottom .tiny-label { color: #a8c1c1; }
+.sidebar-bottom i { color: #e8eee5; }
+.version-pill { color: #b9e0cf; background: rgba(13,48,53,.65); border-color: #476767; }
+html[dir="rtl"] .sidebar { border-left-color: #29464c; }
+html[dir="rtl"] .nav-item.active { box-shadow: inset -3px 0 #9ed4c5; }
+
+/* One compact search surface: live controls stay above the fold. */
+.marine-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-width: 0;
+  min-height: 230px;
+  padding: 18px 24px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #244650;
+  border-radius: 18px;
+  background: #102c35;
+  box-shadow: 0 9px 25px rgba(20,49,52,.08);
+}
+.marine-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -4%;
+  pointer-events: none;
+  background-image: linear-gradient(90deg, rgba(10,34,41,.96) 0%, rgba(10,34,41,.85) 33%, rgba(10,34,41,.3) 73%, rgba(10,34,41,.16) 100%), url("assets/rinkevich-2025-figure4.webp");
+  /* Display only panel c of the intact 2500×1920 four-panel figure. */
+  background-size: cover, 208% auto;
+  background-position: center, 1% 77%;
+  background-repeat: no-repeat;
+}
+.marine-copy { min-width: 0; }
+.marine-photo-credit {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 7px 0 0 auto;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #e2ede5;
+  background: rgba(10,30,36,.78);
+  font-size: 10px;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-decoration-color: #70988c;
+  text-underline-offset: 3px;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.marine-photo-credit:hover { color: #fff; text-decoration-color: #d2e8dc; background: #183e43; }
+.marine-photo-credit:focus-visible { outline: 3px solid #b1e0ce; outline-offset: 3px; }
+.marine-hero .page-heading { align-items: center; margin-bottom: 12px; gap: 18px; }
+.marine-hero .page-heading h1 { color: #fffdf5; font-size: 30px; letter-spacing: -.035em; }
+.marine-kicker {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  margin: 0 0 7px;
+  color: #bfd7d1;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .03em;
+  line-height: 1.4;
+}
+.marine-kicker::before { content: ""; width: 5px; height: 5px; flex: 0 0 5px; border-radius: 50%; background: var(--marine-copper); }
+.marine-kicker i { direction: ltr; unicode-bidi: isolate; }
+.marine-hero .atlas-help-trigger { color: #d0e2dd; }
+.marine-hero .atlas-help-trigger > span { border-color: #a8c6bf; }
+.marine-hero .atlas-help-trigger:hover,
+.marine-hero .atlas-help-trigger[aria-expanded="true"] { color: #fff; background: rgba(187,221,209,.16); }
+.marine-hero .search-panel { min-width: 0; width: 100%; max-width: 760px; margin-bottom: 0; }
+.marine-hero .search-box { background: #fffefa; border: 1px solid rgba(255,255,255,.85); border-radius: 10px; box-shadow: 0 5px 16px rgba(5,23,29,.12); }
+.marine-hero .search-box > span { color: #4a7377; }
+.marine-hero .search-box input { height: 52px; color: #183b43; }
+.marine-hero .search-box input::placeholder { color: #657c7f; }
+.marine-hero .search-box kbd { background: #eff4ef; border-color: #dce5df; color: #5d7373; }
+.marine-hero .search-box:focus-within { border-color: #7ac9bc; box-shadow: 0 0 0 3px rgba(126,212,192,.35), 0 5px 16px rgba(5,23,29,.12); }
+.marine-hero .quick-searches { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; padding-block: 3px; margin-top: 7px; gap: 6px; scrollbar-width: thin; scrollbar-color: #61817c transparent; }
+.marine-hero .quick-searches .chip {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  min-height: 30px;
+  padding: 5px 10px;
+  color: #e3eee8;
+  background: rgba(13,39,45,.72);
+  border-color: rgba(185,214,203,.3);
+  border-radius: 6px;
+}
+.marine-hero .quick-searches .chip:hover,
+.marine-hero .quick-searches .chip.active { color: #fff; background: #2b5a5e; border-color: #9dc9be; }
+.marine-hero button:focus-visible { outline: 3px solid #b1e0ce; outline-offset: 3px; }
+html[dir="rtl"] .marine-hero .page-heading h1 { letter-spacing: 0; }
+html[dir="rtl"] .marine-hero::before {
+  background-image: linear-gradient(270deg, rgba(10,34,41,.96) 0%, rgba(10,34,41,.85) 33%, rgba(10,34,41,.3) 73%, rgba(10,34,41,.16) 100%), url("assets/rinkevich-2025-figure4.webp");
+}
+
+/* The data area remains paper-like, with sea-glass control accents. */
+.results-panel, .rail-card, .source-card, .download-card, .favorite-card, .compare-table-wrap {
+  border-color: var(--marine-line);
+  background: #fffefa;
+  box-shadow: 0 3px 14px rgba(32,57,48,.025);
+}
+#stats { background: #fffefa; border-color: var(--marine-line); border-radius: 10px; }
+#stats .stat-card + .stat-card { border-inline-start-color: var(--marine-line); }
+#stats .stat-value { color: #254c4e; }
+#stats .stat-label { color: #576d6d; }
+.results-top .segment-control { background: #edf2ee; border-color: #dfe7e1; }
+.segment-control button:hover { color: #13636b; background: #e0eee8; }
+.segment-control button.active { color: #086d76; background: #fffefa; box-shadow: 0 1px 5px rgba(25,65,58,.11); }
+.filter-bar, .pagination { border-color: var(--marine-line); }
+.filter-bar select { border-color: #d5e0d9; background: #fffefa; }
+.protein-table thead, .protein-table th { background: #f1f5f0; border-color: #e1e8e1; }
+.protein-table th { color: #536c6d; }
+.protein-table td { border-bottom-color: #e9eee8; }
+.protein-table tbody tr:hover { background: #f1f8f2; }
+.protein-table tbody tr.selected { background: #e9f3ed; }
+.protein-link:hover .protein-name { color: var(--marine-teal-dark); }
+.pagination { background: #fffefa; }
+.primary-btn { background: var(--marine-teal); border-color: var(--marine-teal); box-shadow: 0 3px 8px rgba(8,127,140,.12); }
+.primary-btn:hover { background: var(--marine-teal-dark); border-color: var(--marine-teal-dark); box-shadow: 0 4px 12px rgba(8,127,140,.18); }
+.outline-btn:hover, .small-btn:hover { color: #076b75; border-color: #9fc6be; background: #eef7f1; }
+.text-btn { color: #07727e; }
+.text-btn:hover { color: #064e59; }
+.plot-shortcut-buttons button { color: #456c71; }
+.plot-shortcut-buttons button:hover { color: #076b75; border-color: #c8e0d6; background: #eaf3ec; }
+.detail-tabs button.active, .detail-tabs button:hover { color: #087984; }
+.detail-tabs button.active::after { background: #087f8c; }
+.compare-tray strong { color: #087984; }
+.download-card:hover { background: #f2f8f2; border-color: #b7d4c8; }
+.download-icon { background: #eaf4ee; border-color: #d1e5d9; color: #267c7b; }
+.favorite-card:hover { border-color: #b4cfc3; box-shadow: 0 5px 16px rgba(26,63,53,.06); }
+.loader { border-top-color: var(--marine-teal); }
+
+@media (max-width: 1100px) {
+  .marine-hero { padding-inline: 22px; }
+  .marine-hero .page-heading h1 { font-size: 29px; }
+}
+@media (max-width: 850px) {
+  .sidebar { background: #102c35; border-bottom-color: #2c4c50; }
+  .nav-item.active { background: rgba(118,180,169,.14) !important; }
+  .nav-item.active::after { background: #a0d8c6; }
+  html[dir="rtl"] .sidebar { border-bottom-color: #2c4c50; }
+}
+@media (max-width: 650px) {
+  .marine-hero { min-height: 230px; margin-bottom: 12px; padding: 16px 14px 12px; border-radius: 14px; }
+  .marine-hero::before {
+    background-image: linear-gradient(90deg, rgba(10,34,41,.88) 0%, rgba(10,34,41,.7) 34%, rgba(10,34,41,.16) 75%, rgba(10,34,41,.1) 100%), url("assets/rinkevich-2025-figure4.webp");
+    background-size: cover, max(240%, 960px) auto;
+    background-position: center, 8% 90%;
+  }
+  html[dir="rtl"] .marine-hero::before {
+    background-image: linear-gradient(270deg, rgba(10,34,41,.88) 0%, rgba(10,34,41,.7) 34%, rgba(10,34,41,.16) 75%, rgba(10,34,41,.1) 100%), url("assets/rinkevich-2025-figure4.webp");
+  }
+  .marine-hero .page-heading { gap: 6px; align-items: center; margin-bottom: 12px; }
+  .marine-hero .page-heading h1 { font-size: 24px; line-height: 1.25; }
+  .marine-kicker { margin-bottom: 6px; font-size: 10px; gap: 5px; letter-spacing: 0; }
+  .marine-photo-credit { margin-top: 6px; }
+  .marine-hero .search-box { padding-inline: 11px; gap: 8px; border-radius: 8px; }
+  .marine-hero .search-box input { font-size: 16px; height: 50px; }
+  .marine-hero .search-box input::placeholder { font-size: 12px; }
+  .marine-hero .search-box kbd { display: none; }
+  .marine-hero .quick-searches { margin-inline-end: -5px; padding-inline-end: 5px; padding-bottom: 5px; }
+  .marine-hero .quick-searches .chip { font-size: 12px; min-height: 32px; padding: 5px 9px; }
+  #stats .stat-card:nth-child(n+3) { border-top-color: var(--marine-line); }
+}
+@media (forced-colors: active) {
+  .marine-hero::before { display: none; }
+  .marine-hero, .marine-hero .search-box { border-color: CanvasText; }
+}
+
+.results-export { min-height: 32px; padding: 6px 10px; font-size: 12px; }

@@ -1,0 +1,30 @@
+Botryllus Atlas sequence-search engine
+
+NCBI BLAST+ 2.14.0+ (blastp), compiled to WebAssembly.
+Distribution source: https://www.antvaset.com/blast-wasm
+Retrieved: 2026-11-30.
+Original NCBI source: https://github.com/ncbi/ncbi-cxx-toolkit-public
+NCBI licensing: NCBI-LICENSE.txt (public-domain notice and bundled-code exceptions).
+Emscripten runtime licensing: EMSCRIPTEN-LICENSE.txt.
+Port publisher attribution: Antvaset, “BLAST WASM (In-browser NCBI BLAST)”.
+
+The publisher's self-contained demo includes the BLAST and makeblastdb compiled
+modules. The Atlas extracts the blastp factory and stores its WebAssembly bytes
+as a separate local asset. The app runs the single-threaded BLAST engine against
+its exact ANISEED Botznik2013 reference sequences; no query is submitted to NCBI
+or the port publisher.
+
+Compatibility adaptation: use ordinary, non-shared WebAssembly memory and
+disable the unused pthread mailbox. This does not modify the search algorithm,
+scoring, statistics, sequence database, or E-value computation. See
+provenance.json for the original and adapted SHA-256 hashes and exact changes.
+The adapted engine's results were checked byte-for-byte against the original
+module for several queries and scoring options (parity-checks.json), then the
+actual browser worker was checked with the shipped database and UI options
+(integration-checks.json).
+
+Engine limitations: protein-to-protein BLASTP only; single-threaded; memory is
+limited to 64 MiB inside the module. The user interface limits each search to
+five queries and 20,000 amino acids in total. Sequence similarity is evidence
+for candidate homology, not proof of one-to-one orthology or identical function.
+The full database is searched before any display or evidence filters.

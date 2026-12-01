@@ -1,0 +1,49 @@
+{
+  "engine": "NCBI BLAST+",
+  "version": "2.14.0+",
+  "distribution": "https://www.antvaset.com/blast-wasm",
+  "retrievedAt": "2026-11-30",
+  "modules": [
+    {
+      "name": "blastp",
+      "size": 7437789,
+      "patches": [
+        {
+          "offset": 1938,
+          "before": 3,
+          "after": 1,
+          "min": 256,
+          "max": 1024
+        }
+      ],
+      "original_sha256": "6630697bd628c0266712380507666f93732e32d083e98aa4b318334ca6b5e730",
+      "patched_sha256": "a1cfd82fcf5f60bc8f9e4274bd3e3d829e2dbdb2636e46d1d19d3f4b4cc012c1"
+    },
+    {
+      "name": "makeblastdb",
+      "size": 4758556,
+      "patches": [
+        {
+          "offset": 1461,
+          "before": 3,
+          "after": 1,
+          "min": 256,
+          "max": 1024
+        }
+      ],
+      "original_sha256": "576e0ad73493116bcbb0e0efcf46316971d84d62f49942eb27585d14e76e9a4d",
+      "patched_sha256": "edca9eae76a7423743d3915b6cfa18faa0fd3378b3c0424b625d53a359bbad03"
+    }
+  ],
+  "glueChanges": [
+    "shared:!0 to shared:!1 (ordinary WebAssembly memory)",
+    "instanceof SharedArrayBuffer to instanceof ArrayBuffer",
+    "Disable unused pthread mailbox waitAsync branch; engine is single-threaded",
+    "Extract blastp module factory, externalize its wasm bytes, expose createBlastpModule"
+  ],
+  "algorithmChanges": false,
+  "browserRuntimeModule": "blastp only",
+  "memoryLimitBytes": 67108864,
+  "compatibilityValidation": "parity-checks.json",
+  "integrationValidation": "integration-checks.json"
+}

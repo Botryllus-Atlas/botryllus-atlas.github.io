@@ -1,0 +1,69 @@
+{
+  "testedAt": "2026-11-30",
+  "engine": "NCBI BLAST+ 2.14.0+",
+  "sharedArrayBufferAvailable": false,
+  "cases": [
+    {
+      "name": "defaults",
+      "hspCount": 11,
+      "top": "Boschl.CG.Botznik2013.chrUn.g29847.01.p",
+      "evalue": 7.65e-12,
+      "searchMs": 637
+    },
+    {
+      "name": "BLOSUM45",
+      "hspCount": 1,
+      "top": "Boschl.CG.Botznik2013.chrUn.g29847.01.p",
+      "evalue": 1.61e-12,
+      "searchMs": 544
+    },
+    {
+      "name": "BLOSUM80",
+      "hspCount": 11,
+      "top": "Boschl.CG.Botznik2013.chrUn.g29847.01.p",
+      "evalue": 2.69e-11,
+      "searchMs": 441
+    },
+    {
+      "name": "word2",
+      "hspCount": 11,
+      "top": "Boschl.CG.Botznik2013.chrUn.g29847.01.p",
+      "evalue": 7.65e-12,
+      "searchMs": 1066
+    },
+    {
+      "name": "SEGoff",
+      "hspCount": 12,
+      "top": "Boschl.CG.Botznik2013.chrUn.g29847.01.p",
+      "evalue": 5.15e-17,
+      "searchMs": 630
+    },
+    {
+      "name": "comp0",
+      "hspCount": 11,
+      "top": "Boschl.CG.Botznik2013.chrUn.g29847.01.p",
+      "evalue": 6.15e-12,
+      "searchMs": 573
+    },
+    {
+      "name": "BLOSUM45-word2",
+      "hspCount": 1,
+      "top": "Boschl.CG.Botznik2013.chrUn.g29847.01.p",
+      "evalue": 1.61e-12,
+      "searchMs": 1400
+    },
+    {
+      "name": "BLOSUM80-word2",
+      "hspCount": 11,
+      "top": "Boschl.CG.Botznik2013.chrUn.g29847.01.p",
+      "evalue": 2.69e-11,
+      "searchMs": 734
+    },
+    {
+      "name": "zero-hits",
+      "hspCount": 0,
+      "searchMs": 65
+    }
+  ],
+  "invalidInputRejected": true
+}

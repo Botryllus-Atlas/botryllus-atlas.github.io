@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c35">
+  <meta name="description" content="Botryllus schlosseri 公开蛋白组研究工作台：检索蛋白、比较样本、查看氨基酸序列与 HNE 修饰，并追溯原始数据。">
+  <title>Botryllus Atlas · 蛋白研究资料库</title>
+  <link rel="icon" type="image/svg+xml" href="brand.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="peptides.css">
+  <link rel="stylesheet" href="enhancements.css">
+  <link rel="stylesheet" href="polish.css">
+  <link rel="stylesheet" href="publication-plot.css">
+  <link rel="stylesheet" href="blast.css">
+  <link rel="stylesheet" href="domains.css">
+  <link rel="stylesheet" href="help.css">
+  <link rel="stylesheet" href="compact.css">
+  <link rel="stylesheet" href="candidate-compare.css">
+  <link rel="stylesheet" href="workspace.css">
+  <link rel="stylesheet" href="marine.css">
+  <link rel="stylesheet" href="study-design.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Botryllus Atlas 首页">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="5" fill="currentColor"/><g stroke="currentColor" stroke-width="1.7"><ellipse cx="24" cy="12" rx="4.2" ry="8"/><ellipse cx="24" cy="36" rx="4.2" ry="8"/><ellipse cx="12" cy="24" rx="8" ry="4.2"/><ellipse cx="36" cy="24" rx="8" ry="4.2"/><ellipse cx="15.5" cy="15.5" rx="4" ry="7.5" transform="rotate(-45 15.5 15.5)"/><ellipse cx="32.5" cy="32.5" rx="4" ry="7.5" transform="rotate(-45 32.5 32.5)"/><ellipse cx="15.5" cy="32.5" rx="4" ry="7.5" transform="rotate(45 15.5 32.5)"/><ellipse cx="32.5" cy="15.5" rx="4" ry="7.5" transform="rotate(45 32.5 15.5)"/></g></svg>
+        <span>Botryllus<span class="brand-second">ATLAS</span></span>
+      </a>
+      <div class="sidebar-caption">研究资料库 / RESEARCH LIBRARY</div>
+      <nav class="nav" aria-label="主导航">
+        <button class="nav-item active" data-view="explore"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span><span>蛋白检索</span></button>
+        <button class="nav-item" data-view="volcano"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v17h17"/><circle cx="9" cy="14" r="1.3"/><circle cx="14" cy="10" r="1.3"/><circle cx="19" cy="5" r="1.3"/><circle cx="17" cy="15" r="1.3"/></svg></span><span>火山图与图表</span></button>
+        <button class="nav-item" data-view="blast"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4c0 8 16 8 16 16M20 4c0 8-16 8-16 16M6 7h12M8 10h8M8 14h8M6 17h12"/></svg></span><span>序列搜索 · BLAST</span></button>
+        <button class="nav-item" data-view="compare"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="7" height="14" rx="2"/><rect x="14" y="5" width="7" height="14" rx="2"/><path d="M6.5 9v6m11-6v6"/></svg></span><span>并排比较</span><span class="nav-count" id="compare-count">0</span></button>
+        <button class="nav-item" data-view="saved"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/></svg></span><span>我的收藏</span><span class="nav-count" id="saved-count">0</span></button>
+        <button class="nav-item" data-view="sources"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5Z"/><path d="M14 3v5h5M8 12h8M8 16h6"/></svg></span><span>数据与来源</span></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="tiny-label">研究物种</div><i>Botryllus schlosseri</i><span class="version-pill" id="version-badge">载入数据中</span></div>
+    </aside>
+    <main id="main" class="main">
+      <header class="topbar"><div class="breadcrumb">研究工作台 <span>/</span> <span id="current-view-label">蛋白检索</span></div><div class="topbar-actions"><label class="language-control" data-i18n-ignore translate="no"><span>Language</span><select id="language-select" aria-label="Language"><option value="en">English</option><option value="zh">中文</option><option value="he">עברית</option></select></label><button class="quiet-btn" data-view="sources">数据说明 <span aria-hidden="true">↗</span></button></div></header>
+      <div id="load-state" class="load-state" role="status"><div class="loader"></div><h1>正在打开蛋白资料库</h1><p>载入可搜索的蛋白信息与已发表定量数据。</p></div>
+      <div id="load-error" class="error-state" hidden><h1>数据暂时没有载入</h1><p id="load-error-text"></p><button id="reload-btn" class="primary-btn">重新载入</button></div>
+      <div id="workspace" hidden>
+        <section id="explore-view" class="workspace-view">
+          <div class="marine-hero">
+          <div class="marine-copy">
+          <div class="page-heading"><div><div class="marine-kicker"><i>Botryllus schlosseri</i><button type="button" class="atlas-help-trigger specimen-info" data-help="Baruch Rinkevich，2025，Figure 4c：两个相容幼年群体形成嵌合体两周后的照片。点击右下角出处查看原图。" data-help-label="照片来源" aria-label="照片来源"><span aria-hidden="true">i</span></button></div><div class="heading-with-help"><h1>蛋白检索</h1><button type="button" class="atlas-help-trigger" data-help="查名称、看丰度、读序列。在同一个地方把证据连起来。" data-help-label="说明" aria-label="说明"><span aria-hidden="true">i</span></button></div></div></div>
+          <div class="search-panel"><label for="search-input" class="sr-only">三种语言搜索：蛋白名称、编号或功能关键词</label><div class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="搜索 cadherin、C2、IPR000008、蛋白编号或功能…" autocomplete="off"><kbd>/</kbd></div><div class="quick-searches" id="quick-searches"></div></div>
+          </div>
+          <a class="marine-photo-credit" href="specimen.html" target="_blank" rel="noopener" dir="ltr">Rinkevich · 2025 · Fig. 4c ↗</a>
+          </div>
+          <section id="study-design"></section>
+          <div id="stats" class="stats-grid"></div>
+          <div class="plot-shortcuts"><div><strong>示例</strong></div><div class="plot-shortcut-buttons"><button class="primary-btn" data-view="volcano">查看火山图</button><button class="outline-btn" data-protein="Boschl.CG.Botznik2013.chrUn.g54100.01.p">样本丰度</button><button class="outline-btn" data-protein="Boschl.CG.Botznik2013.chrUn.g54100.01.p" data-open-tab="peptides">肽段覆盖</button></div></div>
+          <div class="workspace-grid"><section class="results-panel"><div class="results-top"><div class="segment-control" id="evidence-tabs" aria-label="证据范围"><button class="active" data-evidence="quantified">已定量</button><button data-evidence="identified">已鉴定</button><button data-evidence="hne">HNE 修饰</button><button data-evidence="all">全部参考蛋白</button></div><span id="results-count" class="muted"></span><button class="outline-btn results-export" id="export-results">导出当前结果 <span aria-hidden="true">↓</span></button></div>
+          <div class="filter-bar"><label><span class="field-label-help">功能线索 <button type="button" class="atlas-help-trigger" data-help="类别来自原作者注释和检索标签，不等同于在本物种中验证过的功能。点击蛋白可查看完整数值、样本分布与来源。" data-help-label="功能注释说明" aria-label="功能注释说明"><span aria-hidden="true">i</span></button></span><select id="category-filter" aria-label="功能线索"><option value="all">全部类别</option><option value="recognition">异体识别</option><option value="adhesion">细胞黏附</option><option value="junction">连接与极性</option><option value="membrane">膜与囊泡运输</option><option value="cytoskeleton">细胞骨架</option><option value="ecm">细胞外基质</option><option value="metabolism">代谢</option><option value="immune">免疫</option><option value="uncharacterized">功能未明确</option></select></label><label>InterPro<select id="domain-filter"><option value="all">全部注释状态</option><option value="annotated">有归档 InterPro 注释</option><option value="unannotated">没有归档 InterPro 记录</option></select></label><label>比较组<select id="contrast-filter"><option value="CW">C / W · 实验室 / 同地野外</option><option value="CT">C / T · 实验室 / 华盛顿野外</option><option value="TW">T / W · 两个野外群体</option></select></label><label>差异<select id="difference-filter"><option value="all">全部结果</option><option value="significant">达到作者差异标准</option><option value="up">显著升高</option><option value="down">显著降低</option><option value="none">未达差异标准</option></select></label><button class="text-btn" id="clear-filters">重置</button></div>
+          <div class="table-scroll"><table class="protein-table"><thead><tr><th class="favorite-col"><span class="sr-only">收藏</span></th><th><button data-sort="name">蛋白 / 编号 <span>↕</span></button></th><th><button data-sort="evidence">证据 <span>↕</span></button></th><th><span class="column-label-help">InterPro <button type="button" class="atlas-help-trigger" data-help="数字表示归档中的不同 InterPro 条目数，包含结构域、家族和其他注释类型。“—”表示没有归档记录，不代表没有结构域。" data-help-label="InterPro 说明" aria-label="InterPro 说明"><span aria-hidden="true">i</span></button></span></th><th class="numeric"><div class="column-label-help"><button data-sort="fc">FC <span>↕</span></button><button type="button" class="atlas-help-trigger" data-help="FC = 分子组 ÷ 分母组。0.5 为一半，2 为两倍。作者差异标准同时考虑倍数变化与校正后 p 值。" data-help-label="FC 说明" aria-label="FC 说明"><span aria-hidden="true">i</span></button></div></th><th class="numeric"><div class="column-label-help"><button data-sort="q">校正后 p <span>↕</span></button><button type="button" class="atlas-help-trigger" data-help="经过多重检验校正的 p 值。差异判断还需结合倍数变化；具体结果沿用作者统计。" data-help-label="统计说明" aria-label="统计说明"><span aria-hidden="true">i</span></button></div></th><th><span class="column-label-help">结果 <button type="button" class="atlas-help-trigger" data-help="参考序列、质谱鉴定与蛋白定量是不同证据层级。没有定量数据不代表蛋白不存在；未达差异标准也不代表两组相同。" data-help-label="证据类型说明" aria-label="证据类型说明"><span aria-hidden="true">i</span></button></span></th><th class="compare-col"><span class="sr-only">加入比较</span></th></tr></thead><tbody id="protein-table-body"></tbody></table></div><div id="empty-results" class="empty-state" hidden><h3>没有匹配的条目</h3><p>试试较短的蛋白名称或编号，或切换到“全部参考蛋白”。</p><button class="outline-btn" id="reset-empty">清除筛选</button></div><div class="pagination"><span id="page-status"></span><div><button class="small-btn" id="prev-page" aria-label="上一页">←</button><button class="small-btn" id="next-page" aria-label="下一页">→</button></div></div></section>
+          <aside class="context-rail"><div class="rail-card"><div class="tiny-label">比较组</div><div class="heading-with-help"><h3 id="context-title">C / W</h3><span id="context-description"></span></div><div id="context-groups" class="group-stack"></div><div class="context-foot"><span>FC</span><button type="button" class="atlas-help-trigger" data-help="FC = 分子组 ÷ 分母组。0.5 为一半，2 为两倍。作者差异标准同时考虑倍数变化与校正后 p 值。" data-help-label="FC 说明" aria-label="FC 说明"><span aria-hidden="true">i</span></button></div></div><div class="rail-card evidence-guide"><div class="heading-with-help"><strong>证据类型</strong><button type="button" class="atlas-help-trigger" data-help="参考序列、质谱鉴定与蛋白定量是不同证据层级。没有定量数据不代表蛋白不存在；未达差异标准也不代表两组相同。" data-help-label="证据类型说明" aria-label="证据类型说明"><span aria-hidden="true">i</span></button></div><button class="text-btn" data-view="sources">查看数据来源 →</button></div></aside></div>
+
+        </section>
+        <section id="volcano-view" class="workspace-view" hidden><div class="page-heading"><div><div class="heading-with-help"><h1>火山图</h1><button type="button" class="atlas-help-trigger" data-help="每个点是一条已定量蛋白记录。点击一个点，查看它的全部证据。" data-help-label="说明" aria-label="说明"><span aria-hidden="true">i</span></button></div></div></div><button class="outline-btn chart-export" data-export-chart="volcano">下载图表 SVG ↓</button><div class="plot-toolbar"><label>比较组<select id="volcano-contrast"><option value="CW">C / W · 实验室 / 同地野外</option><option value="CT">C / T · 实验室 / 华盛顿野外</option><option value="TW">T / W · 两个野外群体</option></select></label><label>横轴范围<select id="volcano-range"><option value="6">log₂ FC ±6</option><option value="12">log₂ FC ±12</option><option value="all">完整范围</option></select></label><div class="plot-legend"><span><i class="dot down"></i>显著降低</span><span><i class="dot up"></i>显著升高</span><span><i class="dot neutral"></i>未达标准</span></div></div><div class="chart-card"><div id="volcano-summary" class="chart-summary"></div><div id="volcano-chart" class="volcano-chart"></div><p class="small-note" id="volcano-note"></p></div></section>
+        <section id="blast-view" class="workspace-view" hidden><div id="blast-content" data-i18n-ignore></div></section>
+        <section id="compare-view" class="workspace-view" hidden><div class="page-heading"><div><div class="heading-with-help"><h1>并排比较</h1><button type="button" class="atlas-help-trigger" data-help="最多选择 4 个蛋白，对照同一组比较和各自的证据。" data-help-label="说明" aria-label="说明"><span aria-hidden="true">i</span></button></div></div><button class="outline-btn" id="clear-compare">清空比较</button></div><div id="comparison-content"></div></section>
+        <section id="saved-view" class="workspace-view" hidden><div class="page-heading"><div><div class="heading-with-help"><h1>我的收藏</h1><button type="button" class="atlas-help-trigger" data-help="收藏保存在当前浏览器。导出清单，方便在其他设备继续使用。" data-help-label="说明" aria-label="说明"><span aria-hidden="true">i</span></button></div></div><button class="outline-btn" id="export-saved">导出收藏 ↓</button></div><div id="saved-content"></div></section>
+        <section id="sources-view" class="workspace-view" hidden><div class="page-heading"><div><div class="heading-with-help"><h1>数据与来源</h1><button type="button" class="atlas-help-trigger" data-help="保留研究版本、原始编号和证据边界，让每一次查询都可追溯。" data-help-label="说明" aria-label="说明"><span aria-hidden="true">i</span></button></div></div></div><div id="sources-content"></div></section>
+      </div>
+      <footer class="footer"><span>Botryllus Atlas</span><span>已发表数据 · 可追溯查询 · 本研究参考序列</span></footer>
+    </main>
+  </div>
+  <div id="compare-tray" class="compare-tray" hidden><div><strong id="tray-count"></strong><span>个蛋白已加入比较</span></div><div><button id="tray-clear" class="text-btn">清空</button><button class="primary-btn" data-view="compare">并排查看 →</button></div></div>
+  <dialog id="protein-dialog" class="protein-dialog"><div class="detail-topbar"><span class="tiny-label">PROTEIN RECORD / 蛋白条目</span><button id="close-detail" class="icon-btn close-btn" aria-label="关闭蛋白详情">×</button></div><div id="detail-header"></div><div class="detail-tabs" role="tablist"><button class="active" data-detail-tab="overview" role="tab">丰度图</button><button data-detail-tab="peptides" role="tab">肽段匹配</button><button data-detail-tab="sequence" role="tab">氨基酸序列</button><button data-detail-tab="domains" role="tab">结构域与家族</button><button data-detail-tab="hne" role="tab">HNE 修饰</button><button data-detail-tab="evidence" role="tab">证据与来源</button></div><div id="detail-content" class="detail-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="plot-tooltip" class="plot-tooltip" hidden></div>
+  <script src="i18n-sources.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="help.js" defer></script>
+  <script src="peptide-sharing.js" defer></script>
+  <script src="peptides.js" defer></script>
+  <script src="publication-plot.js" defer></script>
+  <script src="domains.js" defer></script>
+  <script src="blast.js" defer></script>
+  <script src="candidate-compare.js" defer></script>
+  <script src="workspace.js" defer></script>
+  <script src="study-design.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "ANISEED Botznik2013",
+  "organism": "Botryllus schlosseri",
+  "version": "Botznik2013",
+  "sequenceCount": 46519,
+  "residueCount": 13344924,
+  "databaseFormat": 4,
+  "databasePrefix": "botryllus",
+  "source": "Atlas study reference sequences; all 64 source shards, exact amino-acid strings retained",
+  "sourceFastaSha256": "5dd5df40cb6a59a8edb8a22822338b8ceba359be185743cb3f2765b6ef2349b6",
+  "createdAt": "2026-11-30",
+  "files": [
+    {
+      "name": "botryllus.pin",
+      "bytes": 372220,
+      "sha256": "99f3910425293e7af24d7f7b31b930bc8cb93b20971c2ff518fca4598791a723"
+    },
+    {
+      "name": "botryllus.phr",
+      "bytes": 4795643,
+      "sha256": "d28c9b9d9b1901b9b06c5a8927190eba07b6731fccc5e9bbd917ca03c9e4df9e"
+    },
+    {
+      "name": "botryllus.psq",
+      "bytes": 13391444,
+      "sha256": "c1d8572cb3d3634fdd3430a94ea26640965cba4c8641d824de1bd433a03d2ded"
+    }
+  ]
+}
