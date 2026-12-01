@@ -2,6 +2,7 @@
 (function () {
   'use strict';
   const entries = [
+    ['解剖指南','Anatomy guide','מדריך אנטומיה'],
     ['Buki 论文中的群体照片','Colony photograph from Buki’s paper','צילום מושבה ממאמר של בוקי'],
     ['Baruch Rinkevich，2025，Figure 4c：两个相容幼年群体形成嵌合体两周后的照片。点击右下角出处查看原图。','Baruch Rinkevich, 2025, Figure 4c: two compatible juvenile colonies, photographed two weeks after chimera formation. Select the credit in the lower-right corner to view the original figure.','Baruch Rinkevich, 2025, איור 4c: צילום של שתי מושבות צעירות תואמות, שבועיים לאחר יצירת כימרה. לחצו על ציון המקור בפינה הימנית התחתונה כדי להציג את האיור המקורי.'],
     ['两个相容幼年群体形成嵌合体两周后的照片。','Two compatible juvenile colonies, photographed two weeks after chimera formation.','צילום של שתי מושבות צעירות תואמות, שבועיים לאחר יצירת כימרה.'],
@@ -107,8 +108,8 @@
     ['有 HNE 记录的蛋白','Proteins with HNE evidence','חלבונים עם נתוני HNE'],
     ['HNE 唯一位点','Unique HNE sites','אתרי HNE ייחודיים'],
     ['跳到主要内容','Skip to content','דילוג לתוכן'],
-    ['Botryllus Atlas 首页','Botryllus Atlas home','דף הבית של Botryllus Atlas'],
-    ['Botryllus Atlas · 蛋白研究资料库','Botryllus Atlas · Protein research library','Botryllus Atlas · מאגר לחקר חלבונים'],
+    ['Botryllid Atlas 首页','Botryllid Atlas home','דף הבית של Botryllid Atlas'],
+    ['Botryllid Atlas · 蛋白研究资料库','Botryllid Atlas · Protein research library','Botryllid Atlas · מאגר לחקר חלבונים'],
     ['研究资料库 / RESEARCH LIBRARY','RESEARCH LIBRARY','מאגר חלבונים'],
     ['主导航','Main navigation','ניווט ראשי'],
     ['蛋白检索','Protein search','חיפוש חלבונים'],
@@ -401,7 +402,7 @@
       const picker=document.getElementById('language-select');if(picker)picker.value=language;
       document.documentElement.lang=language==='zh'?'zh-CN':language;
       document.documentElement.dir=language==='he'?'rtl':'ltr';
-      document.title=translate('Botryllus Atlas · 蛋白研究资料库');
+      document.title=translate('Botryllid Atlas · 蛋白研究资料库');
     } finally {busy=false;if(observer)observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:attributes});}
   }
   function schedule() {if(queued||busy)return;queued=true;queueMicrotask(()=>{queued=false;refresh();});}

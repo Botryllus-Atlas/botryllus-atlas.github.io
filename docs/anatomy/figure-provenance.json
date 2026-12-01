@@ -1,0 +1,242 @@
+[
+  {
+    "id": "buki-fission-2022",
+    "paper": "buki-b06-01",
+    "corpusId": "B06_01",
+    "pdf": "papers/B06_01.pdf",
+    "page": 2,
+    "wholeFigureRect": [
+      128.9,
+      50.4,
+      554.2,
+      602.7
+    ],
+    "asset": "assets/buki-fission-2022.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "buki-orshina-2023",
+    "paper": "buki-b04-01",
+    "corpusId": "B04_01",
+    "pdf": "papers/B04_01.pdf",
+    "page": 3,
+    "wholeFigureRect": [
+      156.3,
+      50.2,
+      554.1,
+      626
+    ],
+    "asset": "assets/buki-orshina-2023.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "buki-proteomics-2024",
+    "paper": "buki-b03-03",
+    "corpusId": "B03_03",
+    "pdf": "papers/B03_03.pdf",
+    "page": 3,
+    "wholeFigureRect": [
+      117.5,
+      48.2,
+      477.5,
+      252.3
+    ],
+    "asset": "assets/buki-proteomics-2024.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "buki-hemocytes-2023",
+    "paper": "buki-b04-03",
+    "corpusId": "B04_03",
+    "pdf": "papers/B04_03.pdf",
+    "page": 6,
+    "wholeFigureRect": [
+      99.3,
+      88.8,
+      496.2,
+      328.3
+    ],
+    "asset": "assets/buki-hemocytes-2023.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "buki-allorecognition-2026",
+    "paper": "buki-b01-01",
+    "corpusId": "B01_01",
+    "pdf": "papers/B01_01.pdf",
+    "page": 2,
+    "wholeFigureRect": [
+      51,
+      309.2,
+      289.3,
+      620.3
+    ],
+    "asset": "assets/buki-allorecognition-2026.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "b08_02_fig1",
+    "paper": "B08_02",
+    "corpusId": "B08_02",
+    "pdf": "papers/B08_02.pdf",
+    "page": 2,
+    "wholeFigureRect": [
+      84.32,
+      56.74,
+      511.13,
+      213.54
+    ],
+    "asset": "assets/b08_02_fig1.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "b10_05_fig3",
+    "paper": "B10_05",
+    "corpusId": "B10_05",
+    "pdf": "papers/B10_05.pdf",
+    "page": 4,
+    "wholeFigureRect": [
+      65.664,
+      56.745,
+      529.632,
+      681.237
+    ],
+    "asset": "assets/b10_05_fig3.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "b10_05_fig5",
+    "paper": "B10_05",
+    "corpusId": "B10_05",
+    "pdf": "papers/B10_05.pdf",
+    "page": 7,
+    "wholeFigureRect": [
+      40.04,
+      56.74,
+      286.38,
+      502.8
+    ],
+    "asset": "assets/b10_05_fig5.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "rosner2011_fig1",
+    "paper": "rosner2011vasa",
+    "corpusId": "B14_08",
+    "pdf": "papers/B14_08.pdf",
+    "page": 8,
+    "wholeFigureRect": [
+      60.78,
+      102.96,
+      285.72,
+      333.54
+    ],
+    "asset": "assets/rosner2011_fig1.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "rinkevich2010_fig1",
+    "paper": "rinkevich2010piwi",
+    "corpusId": "B14_06",
+    "pdf": "papers/B14_06.pdf",
+    "page": 5,
+    "wholeFigureRect": [
+      53.5,
+      53,
+      533,
+      535
+    ],
+    "asset": "assets/rinkevich2010_fig1.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "rinkevich2013_fig1",
+    "paper": "rinkevich2013",
+    "corpusId": "B12_03",
+    "pdf": "papers/B12_03.pdf",
+    "page": 2,
+    "wholeFigureRect": [
+      53,
+      101.5,
+      376,
+      442
+    ],
+    "asset": "assets/rinkevich2013_fig1.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "b15-endostyle1",
+    "paper": "voskoboynik2008",
+    "corpusId": "B15_08",
+    "pdf": "papers/B15_08.pdf",
+    "page": 2,
+    "wholeFigureRect": [
+      53.1212,
+      101.5941,
+      543.432,
+      339.194
+    ],
+    "asset": "assets/b15-endostyle1.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "sp1-fig3",
+    "paper": "sp1",
+    "corpusId": "B16_12",
+    "pdf": "papers/B16_12.pdf",
+    "page": 4,
+    "wholeFigureRect": [
+      235.36,
+      46.57,
+      547.36,
+      364.33
+    ],
+    "asset": "assets/sp1-fig3.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "sp1-fig4",
+    "paper": "sp1",
+    "corpusId": "B16_12",
+    "pdf": "papers/B16_12.pdf",
+    "page": 4,
+    "wholeFigureRect": [
+      178.75,
+      390.19,
+      547.39,
+      711.31
+    ],
+    "asset": "assets/sp1-fig4.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "sp1-fig5",
+    "paper": "sp1",
+    "corpusId": "B16_12",
+    "pdf": "papers/B16_12.pdf",
+    "page": 5,
+    "wholeFigureRect": [
+      178.75,
+      46.57,
+      547.39,
+      390.73
+    ],
+    "asset": "assets/sp1-fig5.webp",
+    "renderDpi": 216
+  },
+  {
+    "id": "sp1-fig6",
+    "paper": "sp1",
+    "corpusId": "B16_12",
+    "pdf": "papers/B16_12.pdf",
+    "page": 5,
+    "wholeFigureRect": [
+      178.75,
+      514.51,
+      547.39,
+      711.31
+    ],
+    "asset": "assets/sp1-fig6.webp",
+    "renderDpi": 216
+  }
+]

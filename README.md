@@ -1,12 +1,16 @@
-# Botryllus Atlas
+# Botryllid Atlas
 
-A browser-based research library for published *Botryllus schlosseri* proteomics, study-matched amino-acid sequences, peptide evidence, domains, and cross-species sequence searches.
+An atlas covering both *Botryllus* and *Botrylloides*, connecting botryllid anatomy and its papers with published *Botryllus schlosseri* proteomics, study-matched amino-acid sequences, peptide evidence, domains, and cross-species sequence searches.
+
+The website uses the broader name **Botryllid Atlas**. The existing `Botryllus-Atlas` GitHub organization and URL remain the publishing address. The proteomics dataset specifically concerns *Botryllus schlosseri*; anatomy findings remain labeled by species.
 
 **Website:** https://botryllus-atlas.github.io/
 
+**Anatomy guide:** https://botryllus-atlas.github.io/anatomy/ — 14 topics, 22 complete published figures, 35 focused views, and English/Chinese explanations. The guide includes 24 selected references and 16 supplied Buki paper PDFs. Each figure identifies its species and source; molecular or cell identities are not inferred solely from appearance.
+
 **Version 1.0:** https://botryllus-atlas.github.io/v1/ remains available as an unchanged snapshot. Its original source is preserved on the `release/v1.0` branch at commit `e8c92f0dbbbd2c760f60d235054dd300e2d8917a`.
 
-English, Chinese, and Hebrew are available. The published website is publicly accessible. This is a personal research tool, not an official laboratory website.
+The proteomics workspace supports English, Chinese, and Hebrew; the anatomy guide supports English and Chinese. The published website is publicly accessible. This is a personal research tool, not an official laboratory website.
 
 ## Version 2.0
 
@@ -21,6 +25,12 @@ python3 -m http.server 8000 --directory dist
 ```
 
 Open http://localhost:8000. Serve over HTTP rather than opening `index.html` as a local file: data loading and the BLAST worker need a web origin.
+
+## Anatomy guide
+
+The anatomy section opens with the whole colony and connects zooids, tunic, vessels, ampullae, blood cells, budding and fusion. Anatomy and proteomics link to each other through the navigation; each keeps its own scientific scope. This does not relocate or reidentify proteins from the proteomics dataset.
+
+All 101 supplied papers were screened for useful anatomy figures. See [anatomy sources](docs/anatomy/README.md) for selection scope and provenance. Original figure labels and scale bars are retained; published photo overlays and schematics are identified explicitly.
 
 ## What is included
 

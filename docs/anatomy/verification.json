@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "Anatomy data: unique IDs, references, crop bounds and local assets/PDF paths",
+    "JavaScript syntax",
+    "Existing help, literature and workspace checks",
+    "Browser: proteomics loading, anatomy link, reciprocal link, both genera, figure display"
+  ],
+  "scope": [
+    "14 anatomy topics",
+    "24 paper records",
+    "22 complete source figures",
+    "35 focused views",
+    "16 supplied paper PDFs"
+  ],
+  "preserved": [
+    "dist/v1",
+    "dist/data",
+    "Existing GitHub organization and URL"
+  ]
+}
