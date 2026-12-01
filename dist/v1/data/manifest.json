@@ -1,0 +1,446 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-11-30T10:01:14.244564+00:00",
+  "organism": "Botryllus schlosseri",
+  "stats": {
+    "reference": 46519,
+    "identified": 6612,
+    "quantified": 3426,
+    "samples": 44,
+    "hneProteins": 1051,
+    "hneSites": 1825,
+    "hneEvidenceRecords": 1849,
+    "hneQuantMeasurements": 70,
+    "hneQuantProteins": 60
+  },
+  "groups": [
+    {
+      "id": "C",
+      "label": "实验室 · Santa Barbara",
+      "n": 12,
+      "color": "#267965"
+    },
+    {
+      "id": "W",
+      "label": "野外 · Santa Barbara",
+      "n": 12,
+      "color": "#bd8a42"
+    },
+    {
+      "id": "T",
+      "label": "野外 · Des Moines",
+      "n": 20,
+      "color": "#637ca6"
+    }
+  ],
+  "samples": [
+    {
+      "id": "C1",
+      "group": "C",
+      "sourceName": "1C_70DIA_Slot1-29_1_895"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "sourceName": "2C_70DIA_Slot1-30_1_897"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "sourceName": "3C_70DIA_Slot1-31_1_899"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "sourceName": "4C_70DIA_Slot1-32_1_901"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "sourceName": "5C_70DIA_Slot1-33_1_903"
+    },
+    {
+      "id": "C6",
+      "group": "C",
+      "sourceName": "6C_70DIA_Slot1-34_1_905"
+    },
+    {
+      "id": "C7",
+      "group": "C",
+      "sourceName": "7C_70DIA_Slot1-35_1_907"
+    },
+    {
+      "id": "C8",
+      "group": "C",
+      "sourceName": "8C_70DIA_Slot1-36_1_909"
+    },
+    {
+      "id": "C9",
+      "group": "C",
+      "sourceName": "9C_70DIA_Slot1-38_1_911"
+    },
+    {
+      "id": "C10",
+      "group": "C",
+      "sourceName": "10C_70DIA_Slot1-39_1_913"
+    },
+    {
+      "id": "C11",
+      "group": "C",
+      "sourceName": "11C_70DIA_Slot1-40_1_915"
+    },
+    {
+      "id": "C12",
+      "group": "C",
+      "sourceName": "12C_70DIA_Slot1-41_1_917"
+    },
+    {
+      "id": "W1",
+      "group": "W",
+      "sourceName": "1W_70DIA_Slot1-42_1_871"
+    },
+    {
+      "id": "W2",
+      "group": "W",
+      "sourceName": "2W_70DIA_Slot1-43_1_873"
+    },
+    {
+      "id": "W3",
+      "group": "W",
+      "sourceName": "3W_70DIA_Slot1-44_1_875"
+    },
+    {
+      "id": "W4",
+      "group": "W",
+      "sourceName": "4W_70DIA_Slot1-45_1_877"
+    },
+    {
+      "id": "W5",
+      "group": "W",
+      "sourceName": "5W_70DIA_Slot1-47_1_879"
+    },
+    {
+      "id": "W6",
+      "group": "W",
+      "sourceName": "6W_70DIA_Slot1-48_1_881"
+    },
+    {
+      "id": "W7",
+      "group": "W",
+      "sourceName": "7W_70DIA_Slot1-49_1_883"
+    },
+    {
+      "id": "W8",
+      "group": "W",
+      "sourceName": "8W_70DIA_Slot1-50_1_919"
+    },
+    {
+      "id": "W9",
+      "group": "W",
+      "sourceName": "9W_70DIA_Slot1-51_1_887"
+    },
+    {
+      "id": "W10",
+      "group": "W",
+      "sourceName": "10W_70DIA_Slot1-52_1_889"
+    },
+    {
+      "id": "W11",
+      "group": "W",
+      "sourceName": "11W_70DIA_Slot1-53_1_891"
+    },
+    {
+      "id": "W12",
+      "group": "W",
+      "sourceName": "12W_70DIA_Slot1-54_1_893"
+    },
+    {
+      "id": "T1",
+      "group": "T",
+      "sourceName": "T1_70DIA_Slot1-29_1_828"
+    },
+    {
+      "id": "T2",
+      "group": "T",
+      "sourceName": "T2_70DIA_Slot1-30_1_830"
+    },
+    {
+      "id": "T4",
+      "group": "T",
+      "sourceName": "T4_70DIA_Slot1-32_1_834"
+    },
+    {
+      "id": "T5",
+      "group": "T",
+      "sourceName": "T5_70DIA_Slot1-51_1_854"
+    },
+    {
+      "id": "T7",
+      "group": "T",
+      "sourceName": "T7_70DIA_Slot1-35_1_840"
+    },
+    {
+      "id": "T8",
+      "group": "T",
+      "sourceName": "T8_70DIA_Slot1-53_1_858"
+    },
+    {
+      "id": "T9",
+      "group": "T",
+      "sourceName": "T9_70DIA_Slot1-38_1_844"
+    },
+    {
+      "id": "T10",
+      "group": "T",
+      "sourceName": "T10_70DIA_Slot1-39_1_846"
+    },
+    {
+      "id": "T11",
+      "group": "T",
+      "sourceName": "T11_70DIA_Slot1-40_1_848"
+    },
+    {
+      "id": "T12",
+      "group": "T",
+      "sourceName": "T12_70DIA_Slot1-41_1_850"
+    },
+    {
+      "id": "T14",
+      "group": "T",
+      "sourceName": "T14_70DIA_Slot1-31_1_852"
+    },
+    {
+      "id": "T15",
+      "group": "T",
+      "sourceName": "T15_70DIA_Slot1-52_1_856"
+    },
+    {
+      "id": "T16",
+      "group": "T",
+      "sourceName": "T16_70DIA_Slot1-42_1_826"
+    },
+    {
+      "id": "T17",
+      "group": "T",
+      "sourceName": "T17_70DIA_Slot1-43_1_814"
+    },
+    {
+      "id": "T18",
+      "group": "T",
+      "sourceName": "T18_70DIA_Slot1-44_1_816"
+    },
+    {
+      "id": "T19",
+      "group": "T",
+      "sourceName": "T19_70DIA_Slot1-45_1_818"
+    },
+    {
+      "id": "T20",
+      "group": "T",
+      "sourceName": "T20_70DIA_Slot1-47_1_820"
+    },
+    {
+      "id": "T21",
+      "group": "T",
+      "sourceName": "T21_70DIA_Slot1-48_1_822"
+    },
+    {
+      "id": "T22",
+      "group": "T",
+      "sourceName": "T22_70DIA_Slot1-49_1_824"
+    },
+    {
+      "id": "T24",
+      "group": "T",
+      "sourceName": "T24_70DIA_Slot1-50_1_812"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "CW",
+      "label": "实验室 C / 圣巴巴拉野外 W",
+      "numerator": "C",
+      "denominator": "W"
+    },
+    {
+      "id": "CT",
+      "label": "实验室 C / 华盛顿野外 T",
+      "numerator": "C",
+      "denominator": "T"
+    },
+    {
+      "id": "TW",
+      "label": "华盛顿野外 T / 圣巴巴拉野外 W",
+      "numerator": "T",
+      "denominator": "W"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2024",
+      "title": "Deep quantitative proteomics of North American Pacific coast star tunicate",
+      "year": 2024,
+      "doi": "10.1002/pmic.202300628",
+      "url": "https://doi.org/10.1002/pmic.202300628",
+      "description": "S1 鉴定证据；S2 作者统计与注释；S3 全部 44 个样本的相对蛋白丰度。"
+    },
+    {
+      "id": "2025",
+      "title": "Proteome-Wide 4-Hydroxy-2-Nonenal Signature of Oxidative Stress in Botryllus schlosseri",
+      "year": 2025,
+      "doi": "10.1002/pmic.70032",
+      "url": "https://doi.org/10.1002/pmic.70032",
+      "description": "同一批原始质谱数据的 HNE 修饰再分析；导入 PMC 最终发表版补充表。"
+    },
+    {
+      "id": "aniseed",
+      "title": "ANISEED · Botznik2013",
+      "year": 2013,
+      "doi": null,
+      "url": "https://aniseed.fr/aniseed/download/download_data",
+      "description": "默认序列参考。所有 3,426 个沉积定量序列与 60 个 HNE 沉积序列逐字符验证一致。"
+    },
+    {
+      "id": "refseq",
+      "title": "NCBI RefSeq · GCF_051294905.1-RS_2026_02",
+      "year": 2026,
+      "doi": null,
+      "url": "https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Botryllus_schlosseri/GCF_051294905.1-RS_2026_02/",
+      "description": "单独保存的较新参考，29,009 条模型蛋白；仅对 346 个旧条目提供经过验证的精确序列交叉引用。"
+    }
+  ],
+  "downloads": [
+    {
+      "label": "完整可检索研究资料包",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-3d91769922e08191a6a288d8b31ae612_abf3042067e081918f8e790b74c3fac6&account_id=personal",
+      "description": "约 58 MB：SQLite 可检索数据库、原始补充表、参考序列和来源校验；大型原始质谱文件提供远程链接。",
+      "bytes": 60965729,
+      "sha256": "75cafa9fb27cb804ed497d8b5daf516d892dd21960c90ac9c25c25e07a94e9ae"
+    },
+    {
+      "label": "2024 全部原始补充材料",
+      "url": "downloads/proteomics2024-supplements.zip",
+      "description": "论文作者发布的 S1–S4 Excel 与补充图。"
+    },
+    {
+      "label": "旧版与 RefSeq 完全相同序列对应表",
+      "url": "downloads/ANISEED_RefSeq_exact_sequence_matches.json",
+      "description": "仅保留氨基酸序列逐字相同的对应；未匹配不代表没有同源蛋白。"
+    },
+    {
+      "label": "2025 HNE 原始补充表",
+      "url": "downloads/proteomics2025-supplements.zip",
+      "description": "作者公开的修饰鉴定、密度与群体比较表。"
+    },
+    {
+      "label": "论文参考序列 FASTA · 46,519 条",
+      "url": "downloads/Botryllus_ANISEED_Botznik2013.fasta",
+      "description": "主键与论文一致，保留未知残基 X。"
+    },
+    {
+      "label": "当前 NCBI RefSeq FASTA · 29,009 条",
+      "url": "downloads/GCF_051294905.1_Bs_hap1_protein.faa.gz",
+      "description": "2026 年参考版本，单独下载，不替换论文序列。"
+    },
+    {
+      "label": "2024 原始质谱与 Skyline 文件",
+      "url": "https://panoramaweb.org/bosch01kl.url",
+      "description": "原始仪器数据远程存档；Skyline 文件约 16.67 GB。"
+    },
+    {
+      "label": "2025 HNE 原始分析资源",
+      "url": "https://panoramaweb.org/bosch02kl.url",
+      "description": "HNE Skyline 文件约 753 MB；原始仪器文件与 2024 相同。"
+    },
+    {
+      "label": "全部原始文件清单与下载地址",
+      "url": "data/raw-files.json",
+      "description": "62 个原始/鉴定文件约 101.05 GB，另有两个完整 Skyline 包约 17.42 GB；清单已保存，巨型文件未重复下载。"
+    }
+  ],
+  "notes": [
+    "两篇论文使用同一批 44 个生物样本与同一批原始质谱数据，不能当成 88 个独立样本。",
+    "生物采样在 2022 年夏末；2023-04-30 至 2023-05-09 为质谱采集日期，不是融合后时间点。",
+    "野外样本的芽生周期不同步；没有逐样本明确的发育阶段，也没有接触或融合时间序列。",
+    "S2 的倍数和校正后 p 值直接沿用作者结果；S3 为作者处理后的相对丰度。空白保留为缺失，不能当零。",
+    "显著差异使用作者标记：校正后 p<0.05 且变化超过两倍。未达到差异标准不等于证明相同。",
+    "HNE 修饰肽段/未修饰肽段的信号比值不是经校准的绝对位点占有率。",
+    "名称与功能来自作者同源注释；浏览标签是检索辅助，不代表已验证的 Botryllus 功能。",
+    "论文匹配序列保留完整 Botznik2013 ID 与异构体后缀。当前 RefSeq 单独标注版本；精确序列匹配不等于唯一基因对应。",
+    "蛋白全长中的 X 为原始参考的未知氨基酸，未删除或替换。",
+    "原始文件清单完整索引 62 个原始/鉴定文件（101,050,140,547 字节）及两个 Skyline 包（17,420,294,742 字节）；网页数据包包含已处理数据和参考序列，不包含这些巨型远程文件。",
+    "Source: final published 2025 article, DOI 10.1002/pmic.70032, PMC12491926 version 1 (not a preprint).",
+    "Table S1 contains 1,849 evidence records for 1,825 unique protein-residue sites across 1,051 protein identifiers. Duplicate site evidence records are retained.",
+    "The article reports 1,052 HNE-modified proteins and 1,195 maximum-A-score localizations; the supplied S1 has 1,051 unique protein identifiers and 946 records with A-score 1000.",
+    "Table S3 contains 70 measurements across 60 proteins in each comparison; the article reports 72 quantitative sites. Blank row 73 and the average-ratio footer in row 74 are excluded.",
+    "S3 has no residue or peptide identifier and each comparison is independently sorted. Records are kept separate by comparison and source row; no residue-level or cross-comparison row matching is assumed.",
+    "HNE comparisons concern modified-to-unmodified peptide signal ratios, not total protein abundance or calibrated molecular occupancy. S3 p-values are unadjusted.",
+    "The source third comparison is W/T. For consistency with T/W elsewhere in the atlas, TW fold changes are reciprocals of published W/T fold changes; p-values and significance are unchanged.",
+    "Homology-derived protein annotations are not functional validation of colony fusion."
+  ],
+  "sequenceReference": {
+    "retrieved_date": "2026-11-30",
+    "study_reference": {
+      "provider": "ANISEED",
+      "release_label": "Botznik2013",
+      "study_reference_download_date": "2023-05-09",
+      "source_url": "https://aniseed.fr/aniseed/download/?file=data%2Fboschl%2Fbotryllus_protein_fasta.zip&module=aniseed&action=download:index",
+      "download_page": "https://aniseed.fr/aniseed/download/download_data",
+      "filename": "botznik-proteins_ReduceWithoutTrmonoExon1kb_goodNomenclature.aa",
+      "entries": 46519,
+      "sha256": "09452732ebad4fb5769c20ed790d636cf3cf4a0a879f384f62a6d5a779a1677c",
+      "proteins_containing_unknown_X": 5616,
+      "total_unknown_X_residues": 44455,
+      "validation": "46,519/46,519 S2 reference IDs identical; 6,612/6,612 S1 protein lengths identical; 3,426/3,426 deposited2024 Skyline full sequences and60/60deposited2025 HNE full sequences identical. Full46519historicalfile not independently archived byte-for-byte."
+    },
+    "current_ncbi_reference": {
+      "provider": "NCBI RefSeq",
+      "release": "GCF_051294905.1-RS_2026_02",
+      "assembly": "GCF_051294905.1",
+      "assembly_name": "Bs_hap1",
+      "annotation_publication_date": "2026-03-06",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30301/GCF_051294905.1-RS_2026_02/GCF_051294905.1_Bs_hap1_protein.faa.gz",
+      "report_url": "https://www.ncbi.nlm.nih.gov/refseq/annotation_euk/Botryllus_schlosseri/GCF_051294905.1-RS_2026_02/",
+      "protein_records": 29009,
+      "protein_coding_genes": 19211,
+      "curated_NP_CDSs": 0,
+      "model_XP_CDSs": 29009,
+      "md5": "419aa97f8eaa76f66d85488d7ebd3c52",
+      "md5_verified_against_provider": true
+    },
+    "uniprot_snapshot": {
+      "release": "2026_04",
+      "release_date": "2026-11-04",
+      "taxon_id": 30301,
+      "uniprotkb_records": 738,
+      "reviewed_records": 0,
+      "proteomes_query_records": 0,
+      "all_query": "https://rest.uniprot.org/uniprotkb/search?query=organism_id%3A30301&format=tsv&size=1",
+      "reviewed_query": "https://rest.uniprot.org/uniprotkb/search?query=organism_id%3A30301%20AND%20reviewed%3Atrue&format=tsv&size=1"
+    },
+    "canonical_policy": "Use complete ANISEED study protein ID including .p and isoform suffix as immutable study primary key. Store source/release per sequence. Show current NCBI sequence as a separate versioned reference only. An exact AA-sequence cross-reference proves sequence equivalence, not unique gene orthology. Do not overwrite study sequence or remap HNE site positions to current reference without alignment."
+  },
+  "tagPolicy": "Annotation-keyword browsing tags; not experimental functional validation.",
+  "peptideCoordinates": "0-based, half-open [start,end); all endogenous intervals verified against exact study sequence.",
+  "rawArchive": {
+    "raw_identification_file_count": 62,
+    "raw_identification_bytes": 101050140547,
+    "skyline_archive_count": 2,
+    "skyline_archive_bytes": 17420294742,
+    "raw_and_archives_bytes": 118470435289
+  },
+  "compressedData": {
+    "proteins.json": {
+      "rawBytes": 21653744,
+      "gzipBytes": 1755496
+    },
+    "quant.json": {
+      "rawBytes": 3836720,
+      "gzipBytes": 1338967
+    },
+    "hne.json": {
+      "rawBytes": 602810,
+      "gzipBytes": 105095
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-01",
+  "notice": {
+    "en": "Paper suggestions are topic matches, not verified identities for this atlas protein. Species, experimental evidence and dataset detection are separate. This is a curated starting set, not a systematic review.",
+    "zh": "推荐论文仅表示主题相关，不代表已确认与本图谱蛋白为同一分子。物种、实验功能证据与数据集检测证据分开判断。这是精选起点，不是系统综述。",
+    "he": "המאמרים מוצעים לפי נושא, ללא אימות שזהו אותו חלבון באטלס. יש להבחין בין מין, ראיות ניסוייות וזיהוי במאגר. זו רשימה נבחרת ראשונית, לא סקירה שיטתית."
+  },
+  "mappingPolicy": "topic-only; no paper-to-Botznik2013 protein identity mappings have been validated",
+  "papers": [
+    {
+      "id": "rosner-2007-cadherin",
+      "title": "BS-cadherin in the colonial urochordate Botryllus schlosseri: one protein, many functions",
+      "authors": ["Amalia Rosner", "Claudette Rabinowitz", "Elizabeth Moiseeva", "Ayelet Voskoboynik", "Baruch Rinkevich"],
+      "year": 2007,
+      "doi": "10.1016/j.ydbio.2007.01.018",
+      "url": "https://doi.org/10.1016/j.ydbio.2007.01.018",
+      "species": ["Botryllus schlosseri"],
+      "studyType": "Expression and siRNA knockdown",
+      "priority": "rinkevich",
+      "topics": ["adhesion", "allorecognition"],
+      "searchTerms": ["cadherin", "catenin"],
+      "summary": {
+        "en": "BS-cadherin expression and developmental function.",
+        "zh": "BS-cadherin 的表达与发育功能。",
+        "he": "ביטוי ותפקיד התפתחותי של BS-cadherin."
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Expression was detected in ampullae and increased with allorecognition challenge. Knockdown disrupted colony morphology and oocyte positioning.",
+            "zh": "在壶腹中检测到表达，异体识别刺激后表达升高。敲低扰乱群体形态与卵母细胞定位。",
+            "he": "נצפה ביטוי באמפולות ועלייה בעקבות אתגר זיהוי אלוגני. השתקה שיבשה את מבנה המושבה ואת מיקום הביציות."
+          },
+          "evidenceType": "functional",
+          "locator": "Abstract: expression observations and developmental siRNA experiment",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17316601/"
+        }
+      ],
+      "limitation": {
+        "en": "Developmental knockdown does not establish a colony-fusion mechanism. A cadherin annotation does not identify the studied BS-cadherin.",
+        "zh": "发育敲低实验不能确立群体融合机制。cadherin 注释不等于论文研究的 BS-cadherin。",
+        "he": "השתקה התפתחותית אינה מוכיחה מנגנון איחוי מושבות. אנוטציית cadherin אינה מאמתת זהות עם BS-cadherin שנחקר."
+      },
+      "verification": {"level": "primary-abstract", "checkedAt": "2026-12-01", "urls": ["https://pubmed.ncbi.nlm.nih.gov/17316601/"]}
+    },
+    {
+      "id": "oren-2007-rejection",
+      "title": "Identification of immune-relevant genes in histoincompatible rejecting colonies of the tunicate Botryllus schlosseri",
+      "authors": ["Matan Oren", "Jacob Douek", "Zvi Fishelson", "Baruch Rinkevich"],
+      "year": 2007,
+      "doi": "10.1016/j.dci.2006.12.009",
+      "url": "https://doi.org/10.1016/j.dci.2006.12.009",
+      "species": ["Botryllus schlosseri"],
+      "studyType": "Rejection-associated EST library",
+      "priority": "rinkevich",
+      "topics": ["allorecognition"],
+      "searchTerms": ["allorecognition", "complement", "coagulation"],
+      "summary": {
+        "en": "A transcript survey during incompatible-colony rejection.",
+        "zh": "不相容群体排斥过程中的转录本筛查。",
+        "he": "סקר תעתיקים במהלך דחייה בין מושבות לא תואמות."
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The rejection-associated library contained 1,693 distinct ESTs; sequence annotations suggested immune, adhesion and coagulation-related candidates.",
+            "zh": "排斥相关文库包含 1,693 个独特 EST；序列注释提示免疫、黏附及凝血相关候选。",
+            "he": "הספרייה הקשורה לדחייה כללה 1,693 רצפי EST ייחודיים; אנוטציות הציעו מועמדים הקשורים לחיסון, להיצמדות ולקרישה."
+          },
+          "evidenceType": "expression",
+          "locator": "Abstract: EST library and homology-based annotation",
+          "url": "https://cris.tau.ac.il/en/publications/identification-of-immune-relevant-genes-in-histoincompatible-reje/"
+        }
+      ],
+      "limitation": {
+        "en": "This is transcript evidence from rejection, not proteomic or successful-fusion evidence. Candidate functions and atlas sequence identities require verification.",
+        "zh": "这是排斥过程的转录证据，不是蛋白质组或成功融合证据。候选功能与图谱序列对应关系仍需验证。",
+        "he": "אלה ראיות מתעתיקים בזמן דחייה, לא מפרוטאומיקה או מאיחוי מוצלח. תפקוד המועמדים וזהות הרצפים באטלס דורשים אימות."
+      },
+      "verification": {"level": "primary-abstract", "checkedAt": "2026-12-01", "urls": ["https://cris.tau.ac.il/en/publications/identification-of-immune-relevant-genes-in-histoincompatible-reje/", "https://pubmed.ncbi.nlm.nih.gov/17287019/"]}
+    },
+    {
+      "id": "voskoboynik-2013-bhf",
+      "title": "Identification of a colonial chordate histocompatibility gene",
+      "authors": ["Ayelet Voskoboynik", "Aaron M. Newman", "Daniel M. Corey", "Debashis Sahoo", "Dmitry Pushkarev", "Norma F. Neff", "Benedetto Passarelli", "Winston Koh", "Katherine J. Ishizuka", "Karla J. Palmeri", "Ivan K. Dimov", "Chen Keasar", "H. Christina Fan", "Gary L. Mantalas", "Rahul Sinha", "Lolita Penland", "Stephen R. Quake", "Irving L. Weissman"],
+      "year": 2013,
+      "doi": "10.1126/science.1238036",
+      "url": "https://doi.org/10.1126/science.1238036",
+      "species": ["Botryllus schlosseri"],
+      "studyType": "Genetics, expression and morpholino knockdown",
+      "priority": "primary",
+      "topics": ["allorecognition"],
+      "searchTerms": ["histocompatibility", "BHF", "FuHC", "fester"],
+      "summary": {
+        "en": "BHF was investigated in colony allorecognition.",
+        "zh": "研究 BHF 在群体异体识别中的作用。",
+        "he": "מחקר על BHF בזיהוי אלוגני בין מושבות."
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "BHF transcripts localized to vessels and ampullae. BHF morpholino treatment prevented reactions in the tested colony pairs.",
+            "zh": "BHF 转录本定位于血管与壶腹。BHF 吗啉寡核苷酸处理阻止了受测群体配对的反应。",
+            "he": "תעתיקי BHF נמצאו בכלי הדם ובאמפולות. טיפול במורפולינו נגד BHF מנע תגובה בזוגות המושבות שנבדקו."
+          },
+          "evidenceType": "functional",
+          "locator": "Figure 3C–D; supplementary Figures S19–S21 and Tables S8–S9",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3810301/"
+        }
+      ],
+      "limitation": {
+        "en": "The experiment concerns allorecognition initiation, not a demonstrated membrane-fusion enzyme. BHF, FuHC and Fester are distinct study targets; atlas identities remain unverified.",
+        "zh": "实验涉及异体识别启动，并未证明膜融合酶。BHF、FuHC 与 Fester 是不同研究对象；图谱身份对应尚未验证。",
+        "he": "הניסוי עוסק בתחילת הזיהוי האלוגני, ולא מוכיח אנזים לאיחוי ממברנות. BHF, FuHC ו-Fester הם מטרות שונות; הזהויות באטלס טרם אומתו."
+      },
+      "verification": {"level": "primary-full-text", "checkedAt": "2026-12-01", "urls": ["https://escholarship.org/content/qt00s5z28b/qt00s5z28b_noSplash_50259c1a5e39e670d69513a301d6ee6f.pdf"]}
+    },
+    {
+      "id": "caviglia-2016-staccato",
+      "title": "Staccato/Unc-13-4 controls secretory lysosome-mediated lumen fusion during epithelial tube anastomosis",
+      "authors": ["Sara Caviglia", "Marko Brankatschk", "Elisabeth J. Fischer", "Suzanne Eaton", "Stefan Luschnig"],
+      "year": 2016,
+      "doi": "10.1038/ncb3374",
+      "url": "https://doi.org/10.1038/ncb3374",
+      "species": ["Drosophila melanogaster"],
+      "studyType": "Tracheal tube fusion experiments",
+      "priority": "primary",
+      "topics": ["lumen-fusion"],
+      "searchTerms": ["unc-13", "unc13", "staccato", "rab39", "rab-39", "arl3", "arl-3"],
+      "summary": {
+        "en": "A fly tracheal model for lumen connection.",
+        "zh": "果蝇气管管腔连接模型。",
+        "he": "מודל לחיבור חללים בצינורות הטרכיאה של זבוב."
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "Staccato/Unc-13-4 and Rab39 regulated lysosome-related organelles in tracheal fusion cells; Arl3 controlled organelle formation.",
+            "zh": "Staccato/Unc-13-4 与 Rab39 调控气管融合细胞中的溶酶体相关细胞器；Arl3 控制其形成。",
+            "he": "Staccato/Unc-13-4 ו-Rab39 ויסתו אברונים דמויי ליזוזום בתאי איחוי בטרכיאה; Arl3 שלט ביצירת האברונים."
+          },
+          "evidenceType": "functional",
+          "locator": "Abstract: Staccato, Rab39 and Arl3 experiments in Drosophila tracheal anastomosis",
+          "url": "https://cris.uni-muenster.de/portal/en/publication/23386957"
+        }
+      ],
+      "limitation": {
+        "en": "Evidence is from Drosophila, not Botryllus. A BLAST hit is a candidate homolog; neither orthology nor a colony-fusion role follows automatically.",
+        "zh": "证据来自果蝇，不是 Botryllus。BLAST 命中只是候选同源蛋白，不能自动确立直系同源关系或群体融合作用。",
+        "he": "הראיות הן מדרוזופילה, לא מ-Botryllus. התאמת BLAST מציעה הומולוג אפשרי; היא אינה מוכיחה אורתולוגיה או תפקיד באיחוי מושבות."
+      },
+      "verification": {"level": "primary-abstract", "checkedAt": "2026-12-01", "urls": ["https://cris.uni-muenster.de/portal/en/publication/23386957", "https://pubmed.ncbi.nlm.nih.gov/27323327/"]}
+    },
+    {
+      "id": "kultz-2024-proteome",
+      "title": "Deep quantitative proteomics of North American Pacific coast star tunicate (Botryllus schlosseri)",
+      "authors": ["Dietmar Kültz", "Alison M. Gardell", "Anthony DeTomaso", "Greg Stoney", "Baruch Rinkevich", "Yuval Rinkevich", "Andy Qarri", "Weizhen Dong", "Brenda Luu", "Mandy Lin"],
+      "year": 2024,
+      "doi": "10.1002/pmic.202300628",
+      "url": "https://doi.org/10.1002/pmic.202300628",
+      "species": ["Botryllus schlosseri"],
+      "studyType": "DDA identification and DIA quantification",
+      "priority": "dataset",
+      "topics": ["atlas-data"],
+      "searchTerms": [],
+      "summary": {
+        "en": "The source of atlas abundance and identification data.",
+        "zh": "图谱丰度与鉴定数据的来源。",
+        "he": "מקור נתוני השפע והזיהוי באטלס."
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "The study compared 44 samples: laboratory Santa Barbara C (12), field Santa Barbara W (12), and field Des Moines T (20).",
+            "zh": "比较 44 个样本：Santa Barbara 实验室 C（12）、当地野外 W（12）及 Des Moines 野外 T（20）。",
+            "he": "המחקר השווה 44 דגימות: מעבדת Santa Barbara‏ C‏ (12), שטח Santa Barbara‏ W‏ (12), ושטח Des Moines‏ T‏ (20)."
+          },
+          "evidenceType": "dataset",
+          "locator": "Methods 2.1; supplementary Tables S1–S3",
+          "url": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/pmic.202300628"
+        }
+      ],
+      "limitation": {
+        "en": "These are population/culture comparisons, not fusion time points. Detection and abundance differences do not establish a protein's fusion function.",
+        "zh": "这是群体及培养条件比较，不是融合时间点。检测到蛋白或丰度差异不能确立其融合功能。",
+        "he": "זו השוואת אוכלוסיות ותנאי גידול, לא נקודות זמן באיחוי. זיהוי ושינוי בשפע אינם מוכיחים תפקיד באיחוי."
+      },
+      "verification": {"level": "primary-full-text", "checkedAt": "2026-12-01", "urls": ["https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/pmic.202300628"]}
+    },
+    {
+      "id": "kultz-2025-hne",
+      "title": "Proteome-Wide 4-Hydroxy-2-Nonenal Signature of Oxidative Stress in the Marine Invasive Tunicate Botryllus schlosseri",
+      "authors": ["Dietmar Kültz", "Alison M. Gardell", "Anthony DeTomaso", "Greg Stoney", "Baruch Rinkevich", "Andy Qarri", "Jens Hamar"],
+      "year": 2025,
+      "doi": "10.1002/pmic.70032",
+      "url": "https://doi.org/10.1002/pmic.70032",
+      "species": ["Botryllus schlosseri"],
+      "studyType": "HNE modification identification and signal ratios",
+      "priority": "dataset",
+      "topics": ["atlas-data"],
+      "searchTerms": [],
+      "summary": {
+        "en": "The source of atlas HNE modification evidence.",
+        "zh": "图谱 HNE 修饰证据的来源。",
+        "he": "מקור הראיות למודיפיקציות HNE באטלס."
+      },
+      "claims": [
+        {
+          "text": {
+            "en": "HNE-modified and unmodified peptide signals were compared in the same C/W/T sample collection used for the atlas proteome.",
+            "zh": "比较 HNE 修饰与未修饰肽段信号，使用与图谱蛋白质组相同的 C/W/T 样本集合。",
+            "he": "הושוו אותות פפטידים עם ובלי HNE, באותו אוסף דגימות C/W/T ששימש לפרוטאום שבאטלס."
+          },
+          "evidenceType": "dataset",
+          "locator": "Methods 2.1–2.4; supplementary Tables S1–S3",
+          "url": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/pmic.70032"
+        }
+      ],
+      "limitation": {
+        "en": "This is not an independent sample cohort. Modified/unmodified signal ratios are not calibrated site occupancy or total protein abundance.",
+        "zh": "并非独立样本群。修饰/未修饰信号比不是经校准的位点占有率，也不是总蛋白丰度。",
+        "he": "אין כאן קבוצת דגימות עצמאית. יחס אותות עם ובלי שינוי אינו שיעור תפוסה מכויל של האתר או שפע החלבון הכולל."
+      },
+      "verification": {"level": "primary-full-text", "checkedAt": "2026-12-01", "urls": ["https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/pmic.70032"]}
+    }
+  ],
+  "topics": [
+    {"id": "adhesion", "label": {"en": "Cadherin and adhesion", "zh": "钙黏蛋白与黏附", "he": "קדהרין והיצמדות"}, "query": "cadherin", "paperIds": ["rosner-2007-cadherin"]},
+    {"id": "allorecognition", "label": {"en": "Allorecognition and rejection", "zh": "异体识别与排斥", "he": "זיהוי אלוגני ודחייה"}, "query": "allorecognition", "paperIds": ["rosner-2007-cadherin", "oren-2007-rejection", "voskoboynik-2013-bhf"]},
+    {"id": "lumen-fusion", "label": {"en": "Lumen fusion: fly model", "zh": "管腔融合：果蝇模型", "he": "איחוי חללים: מודל בזבוב"}, "query": "unc-13", "paperIds": ["caviglia-2016-staccato"]},
+    {"id": "atlas-data", "label": {"en": "Atlas source studies", "zh": "图谱来源研究", "he": "מחקרי המקור של האטלס"}, "query": "", "paperIds": ["kultz-2024-proteome", "kultz-2025-hne"]}
+  ]
+}

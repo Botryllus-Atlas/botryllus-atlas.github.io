@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Staccato_BLOSUM62",
+    "byteIdentical": true,
+    "bytes": 5084,
+    "hsps": 12
+  },
+  {
+    "name": "Staccato_BLOSUM45",
+    "byteIdentical": true,
+    "bytes": 663,
+    "hsps": 1
+  },
+  {
+    "name": "Staccato_BLOSUM80",
+    "byteIdentical": true,
+    "bytes": 4497,
+    "hsps": 11
+  },
+  {
+    "name": "polyK_SEG",
+    "byteIdentical": true,
+    "bytes": 0,
+    "hsps": 0
+  },
+  {
+    "name": "Cadherin_self",
+    "byteIdentical": true,
+    "bytes": 23852,
+    "hsps": 28
+  }
+]

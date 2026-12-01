@@ -312,7 +312,7 @@
   "downloads": [
     {
       "label": "完整可检索研究资料包",
-      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-3d91769922e08191a6a288d8b31ae612_abf3042067e081918f8e790b74c3fac6&account_id=personal",
+      "url": "downloads/Botryllus_Atlas_data_v1.zip",
       "description": "约 58 MB：SQLite 可检索数据库、原始补充表、参考序列和来源校验；大型原始质谱文件提供远程链接。",
       "bytes": 60965729,
       "sha256": "75cafa9fb27cb804ed497d8b5daf516d892dd21960c90ac9c25c25e07a94e9ae"

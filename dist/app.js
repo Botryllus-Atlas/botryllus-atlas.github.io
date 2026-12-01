@@ -21,6 +21,7 @@ state.domainScope='all';
 let manifest, proteins = [], proteinMap = new Map(), quant = {}, hne = {available:false,byProtein:{}}, curated = [], currentResults = [], sequenceCache = new Map(), peptideCache = new Map(), detailRenderToken = 0;
 let toastTimer;
 let detailOrigin=null;
+window.AtlasI18n?.register([['研究清单与报告','Research lists & reports','רשימות מחקר ודוחות'],['加入研究清单','Add to research list','הוספה לרשימת מחקר']]);
 window.AtlasI18n?.register([['序列搜索 · BLAST','Sequence search · BLAST','חיפוש רצפים · BLAST']]);
 window.AtlasI18n?.register([
  ['结构域与家族','Domains & families','דומיינים ומשפחות'],
@@ -55,7 +56,7 @@ function workspaceSnapshot(){const result={};workspaceKeys.forEach(key=>result[k
 function portableSnapshot(){
   const blast=window.AtlasBlast.getSession(),candidateCompare=window.AtlasCandidateCompare?.getState()||{queryId:null,allTypes:false};
   if(!blast.result?.request?.queries?.some(query=>query.id===candidateCompare.queryId))candidateCompare.queryId=null;
-  return {atlas:{...workspaceSnapshot(),favorites:[...state.favorites],compare:[...state.compare],detailId:$('#protein-dialog').open?state.detailId:null,detailTab:state.detailTab,sequenceQuery:state.sequenceQuery},blast,candidateCompare};
+  return {atlas:{...workspaceSnapshot(),favorites:[...state.favorites],compare:[...state.compare],detailId:$('#protein-dialog').open?state.detailId:null,detailTab:state.detailTab,sequenceQuery:state.sequenceQuery},blast,candidateCompare,research:window.AtlasResearch?.getSnapshot()};
 }
 async function restorePortableSnapshot(snapshot){
   if(window.AtlasBlast.isBusy())throw new Error('Please wait for the current search to finish.');
@@ -68,6 +69,7 @@ async function restorePortableSnapshot(snapshot){
     state.topicIds=data.atlas.topicIds||null;state.favorites=new Set(data.atlas.favorites);state.compare=[...data.atlas.compare];state.detailId=null;state.detailTab=data.atlas.detailTab;state.sequenceQuery=data.atlas.sequenceQuery||'';
     window.AtlasCandidateCompare?.restoreState(data.candidateCompare||{queryId:null,allTypes:false});
     window.AtlasBlast.restoreSession(data.blast);
+    if(data.research!==undefined)window.AtlasResearch.restore(data.research);
     renderExplore();setView(data.atlas.view);saveLocal();updateCounts();document.dispatchEvent(new Event('atlas-compare-change'));
     if(data.atlas.detailId){openProtein(data.atlas.detailId);state.detailTab=data.atlas.detailTab;state.sequenceQuery=data.atlas.sequenceQuery||'';await renderDetail();}
   };
@@ -121,10 +123,13 @@ async function init() {
     try { await window.AtlasDomains?.init({proteins,downloadText}); indexDomainAnnotations(); } catch { /* Core data remains available; domain panels show a retryable load error. */ }
     window.AtlasBlast?.configure({proteins,manifest,openProtein,openProteinTab,getSequence,downloadText,toast,toggleCompare,isCompared:id=>state.compare.includes(id)});
     window.AtlasCandidateCompare?.configure({getSequence,getPeptides,openProteinTab,downloadText,getBlastResult:()=>window.AtlasBlast?.getResult()});
+    const literature=await getJSON('data/literature.json').catch(()=>null);
+    window.AtlasLiterature?.configure({data:literature,search:query=>{if($('#protein-dialog').open)$('#protein-dialog').close('navigate');state.query=query;state.evidence='all';state.category='all';state.diff='all';state.domainScope='all';state.topicIds=null;state.page=0;setView('explore');renderExplore();}});
+    window.AtlasResearch?.configure({proteins,manifest,getProtein:id=>proteinMap.get(id),getQuant:id=>quant[id],getEvidence:id=>window.AtlasLiterature?.getEvidence(proteinMap.get(id))||[],getFavorites:()=>[...state.favorites],openProtein,downloadText,toast});
     window.AtlasPeptideSharing?.init({proteins,openProtein}).catch(()=>{});
     window.AtlasWorkspace?.configure({host:'.topbar-actions',proteins,manifest,getSnapshot:portableSnapshot,applySnapshot:restorePortableSnapshot,isBusy:()=>window.AtlasBlast?.isBusy(),downloadText,toast});
     $('#load-state').hidden=true;$('#workspace').hidden=false;
-    $('#version-badge').textContent=manifest.version ? `数据版本 ${manifest.version}` : '公开数据 · 已整理';
+    $('#version-badge').textContent='Atlas 2.0';
     window.AtlasStudyDesign?.render(manifest);
     renderStats();renderQuickSearches();renderExplore();updateCounts();
     readHash();
@@ -208,7 +213,7 @@ function openProtein(id, updateHash=true) {
 function openProteinTab(id,tab) {openProtein(id);if(['overview','peptides','sequence','domains','hne','evidence'].includes(tab)){state.detailTab=tab;renderDetail();}}
 function renderDetailHeader() {
   const p=proteinMap.get(state.detailId);if(!p)return;
-  $('#detail-header').innerHTML=`<div class="detail-heading"><div><div class="protein-meta">${badge(p)}<span>${number(p.length,0)} aa（氨基酸）</span>${p.tags.slice(0,3).map(t=>`<span class="tag">${esc(categoryNames[t]||t)}</span>`).join('')}</div><h2 class="detail-title">${esc(shortName(p))}</h2><div class="detail-subtitle">${esc(p.id)}</div></div><div class="detail-actions">${favoriteButton(p)}<button class="outline-btn" data-compare="${esc(p.id)}">${state.compare.includes(p.id)?'✓ 已加入比较':'+ 加入比较'}</button><button class="outline-btn" data-copy-link="${esc(p.id)}">复制链接</button></div></div>`;
+  $('#detail-header').innerHTML=`<div class="detail-heading"><div><div class="protein-meta">${badge(p)}<span>${number(p.length,0)} aa（氨基酸）</span>${p.tags.slice(0,3).map(t=>`<span class="tag">${esc(categoryNames[t]||t)}</span>`).join('')}</div><h2 class="detail-title">${esc(shortName(p))}</h2><div class="detail-subtitle">${esc(p.id)}</div></div><div class="detail-actions">${favoriteButton(p)}<button class="outline-btn" data-compare="${esc(p.id)}">${state.compare.includes(p.id)?'✓ 已加入比较':'+ 加入比较'}</button><button class="outline-btn" data-research-add="${esc(p.id)}">加入研究清单</button><button class="outline-btn" data-copy-link="${esc(p.id)}">复制链接</button></div></div>`;
 }
 async function renderDetail() {
   const token=++detailRenderToken,p=proteinMap.get(state.detailId);if(!p)return;
@@ -267,6 +272,7 @@ function renderHNE(p) {
 function renderEvidence(p) {
   const q=quant[p.id],sources=manifest.sources||[];
   $('#detail-content').innerHTML=`<div class="section-title"><h3>这条记录包含什么证据</h3></div><dl class="metadata-list"><div><dt>完整研究编号</dt><dd class="mono break-all">${esc(p.id)}</dd></div><div><dt>证据层级</dt><dd>${badge(p)}</dd></div><div><dt>原作者注释</dt><dd>${esc(shortName(p))}</dd></div><div><dt>参考序列版本</dt><dd>ANISEED · Botznik2013</dd></div><div><dt>序列长度</dt><dd>${number(p.length,0)} aa</dd></div>${p.homolog?.id?`<div><dt>同源注释参考</dt><dd><a target="_blank" rel="noopener" href="${safeURL('https://www.ncbi.nlm.nih.gov/protein/'+encodeURIComponent(p.homolog.id))}">${esc(p.homolog.id)} ↗</a> ${esc(p.homolog.description||'')}</dd></div>`:''}${validNumber(p.homolog?.similarity)?`<div><dt>原表同源相似度字段</dt><dd>${number(p.homolog.similarity,2)}%（不是功能验证）</dd></div>`:''}${p.discovery?`<div><dt>鉴定记录</dt><dd>${number(p.discovery.peptides,0)} 条肽段；${number(p.discovery.spectra,0)} 条谱图</dd></div>`:''}${q?`<div><dt>丰度比较来源</dt><dd>2024 Table S2；C/W 行 ${esc(q.sourceRows?.S2?.CW??q.comparisons?.CW?.row??'—')}；C/T 行 ${esc(q.sourceRows?.S2?.CT??q.comparisons?.CT?.row??'—')}；T/W 行 ${esc(q.sourceRows?.S2?.TW??q.comparisons?.TW?.row??'—')}</dd></div><div><dt>样本丰度来源</dt><dd>2024 Table S3；行 ${esc(q.sourceRows?.S3?.row??q.sourceRows?.S3??'—')}</dd></div>`:''}</dl>${p.note?`<div class="info-box">${esc(p.note)}</div>`:''}${p.functions?.length?`<div class="source-card"><h3>原始功能注释</h3><ul>${p.functions.map(f=>`<li>${esc(f)}</li>`).join('')}</ul><p class="small-note">来自原作者的功能与网络注释，不等同于逐项功能验证。</p></div>`:''}<div class="compact-help-line">功能注释 ${help('“同源蛋白”名称来自序列注释，不自动表示本物种中已经验证了同样功能。整个群体单元的丰度比较也不提供融合接触部位的细胞定位。','功能注释说明')}</div><div class="source-grid">${sources.filter(s=>String(s.year).includes('2024')||String(s.year).includes('2025')).map(sourceCard).join('')}</div>`;
+  const literatureHost=document.createElement('section');literatureHost.dataset.i18nIgnore='';$('#detail-content').appendChild(literatureHost);window.AtlasLiterature?.renderProtein(literatureHost,p);
 }
 
 function renderVolcano() {
@@ -304,6 +310,7 @@ function renderSources() {
   const s=manifest.stats||{};
   $('#sources-content').innerHTML=`<div class="info-box"><h3>这是一份研究数据资料库</h3><p>连接作者公开的处理结果、样本丰度、蛋白鉴定、氨基酸序列与修饰证据。原始仪器文件与大型分析工程保留公开存档入口；下载清单会明确哪些文件已包含在资料包内。</p></div><div class="section-title"><h2>已经整理的内容</h2><span>版本 ${esc(manifest.version||'—')}</span></div><div class="stats-grid">${[['reference','参考蛋白'],['identified','已鉴定蛋白'],['quantified','已定量蛋白'],['samples','生物样本'],['hneProteins','有 HNE 记录的蛋白'],['hneSites','HNE 唯一位点']].map(([k,l])=>`<div class="stat-card" data-stat="${esc(k)}"><div class="stat-value">${number(s[k],0)}</div><div class="stat-label">${l}</div></div>`).join('')}</div><div class="section-title"><h2>下载与复用</h2></div><div class="downloads-grid">${(manifest.downloads||[]).map(d=>`<a class="download-card" href="${safeURL(d.url)}" ${String(d.url).startsWith('http')?'target="_blank" rel="noopener"':'download'}><span class="download-icon">↓</span><span><strong>${esc(d.label)}</strong><small>${esc(d.description||'')}</small></span><span aria-hidden="true">↗</span></a>`).join('')}</div><div class="section-title"><h2>研究与参考来源</h2></div><div class="source-grid">${(manifest.sources||[]).map(sourceCard).join('')}</div><div class="section-title"><h2>正确理解数据</h2></div><div class="source-grid"><div class="source-card"><h3>三个群体，不是三个时间点</h3>${['C','W','T'].map(id=>{const g=groupInfo(id);return `<p><strong>${id}</strong>：${esc(g.label)}，n = ${number(g.n,0)}</p>`;}).join('')}<p>动物采集于 2022 年夏末；2023 年是质谱采集时期。实验室培养约一年，不表示每个个员都活了一年。</p></div><div class="source-card"><h3>两篇论文共享原始样本</h3><p>2025 年 HNE 研究重新分析同一批原始质谱资料，不能把两篇论文当成两次独立的生物学重复。</p><p>野外样本的芽生周期不同步；没有融合接触前后的时间点分组。</p></div><div class="source-card"><h3>序列版本是一部分证据</h3><p>默认显示与本研究对应的 ANISEED Botznik2013 序列。修饰位置绑定这一版本。新 RefSeq 只有经过验证的对应关系才单独列出。</p></div><div class="source-card"><h3>统计标准与证据层级</h3><p>2024 丰度比较使用校正后 p 和倍数变化共同判断。HNE 修饰比较使用另一套分析，不能混淆其 p 值。</p><p>参考序列、被质谱鉴定、可定量、显著变化，四者不是同一件事。</p></div></div>${manifest.notes?.length?`<details class="compact-details source-audit"><summary>数据核对与方法</summary><ul>${manifest.notes.map(n=>`<li>${esc(readableNote(n))}</li>`).join('')}</ul></details>`:''}<p class="small-note">资料库生成时间：${esc(manifest.generatedAt||'未提供')}。收藏和比较清单保存在当前浏览器，不会自动跨设备同步。</p>`;
   renderDomainLibrarySource();renderPeptideSharingSource();
+  const literatureHost=document.createElement('section');literatureHost.dataset.i18nIgnore='';$('#sources-content').appendChild(literatureHost);window.AtlasLiterature?.renderLibrary(literatureHost);
   $('#sources-content').insertAdjacentHTML('beforeend','<div class="section-title"><h2>照片来源</h2></div><div class="source-card"><h3>Baruch Rinkevich, 2025 · Figure 4c</h3><p>照片参考：Baruch Rinkevich（2025），Figure 4c。图片来自另一篇异体识别论文，不是蛋白组采样照片。</p><a href="specimen.html" target="_blank" rel="noopener">查看显微照片与出处 ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></div>');
 }
 
@@ -329,6 +336,8 @@ function downloadText(text,name,type){const blob=new Blob([text],{type}),url=URL
 async function copyText(text,message){try{await navigator.clipboard.writeText(text);toast(message);}catch{const el=document.createElement('textarea');el.value=text;el.style.position='fixed';el.style.opacity='0';document.body.appendChild(el);el.select();const ok=document.execCommand('copy');el.remove();toast(ok?message:'复制未成功，请手动选择文本。');}}
 
 document.addEventListener('click',e=>{
+  if(e.target.closest('[data-research-open]')){window.AtlasResearch?.open();return;}
+  const researchAdd=e.target.closest('[data-research-add]');if(researchAdd){window.AtlasResearch?.addProtein(researchAdd.dataset.researchAdd,{open:true});return;}
   const view=e.target.closest('[data-view]');if(view){if($('#protein-dialog').open)$('#protein-dialog').close('navigate');setView(view.dataset.view);updateCounts();return;}
   const favorite=e.target.closest('[data-favorite]');if(favorite){toggleFavorite(favorite.dataset.favorite);return;}
   const comp=e.target.closest('[data-compare]');if(comp){toggleCompare(comp.dataset.compare);return;}
@@ -356,7 +365,7 @@ const clearCompare=()=>{state.compare=[];saveLocal();updateCounts();document.dis
 $('#close-detail').addEventListener('click',()=>$('#protein-dialog').close());$('#protein-dialog').addEventListener('click',e=>{if(e.target===$('#protein-dialog'))$('#protein-dialog').close();});$('#protein-dialog').addEventListener('close',()=>{const origin=detailOrigin,navigated=$('#protein-dialog').returnValue==='navigate';detailOrigin=null;state.detailId=null;detailRenderToken++;if(origin&&!navigated){Object.assign(state,origin.workspace);if(state.view==='explore')renderExplore();else if(state.view==='saved')renderSaved();else if(state.view==='compare')renderCompare();requestAnimationFrame(()=>window.scrollTo({top:origin.scrollY,behavior:'auto'}));}saveWorkspace();history.replaceState(null,'',`#view=${state.view}`);});
 $('#volcano-contrast').addEventListener('change',e=>{state.contrast=e.target.value;renderVolcano();renderExplore();});$('#volcano-range').addEventListener('change',e=>{state.plotRange=e.target.value;renderVolcano();});
 $('#reload-btn').addEventListener('click',()=>location.reload());
-document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)&&!$('#protein-dialog').open){e.preventDefault();setView('explore');$('#search-input').focus();}if((e.key==='Enter'||e.key===' ')&&e.target.matches('circle[data-protein]')){e.preventDefault();openProtein(e.target.dataset.protein);}else if(e.key==='Enter'&&e.target.matches('[data-point-label]'))toast(e.target.dataset.pointLabel);});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)&&!document.querySelector('dialog[open]')){e.preventDefault();setView('explore');$('#search-input').focus();}if((e.key==='Enter'||e.key===' ')&&e.target.matches('circle[data-protein]')){e.preventDefault();openProtein(e.target.dataset.protein);}else if(e.key==='Enter'&&e.target.matches('[data-point-label]'))toast(e.target.dataset.pointLabel);});
 let chartResizeTimer;window.addEventListener('resize',()=>{clearTimeout(chartResizeTimer);chartResizeTimer=setTimeout(()=>{if(!manifest)return;if(state.view==='volcano')renderVolcano();if(state.detailId&&state.detailTab==='overview')renderDetail();},180);});
 window.addEventListener('hashchange',()=>{if(manifest)readHash();});
 document.addEventListener('atlas-blast-results',()=>{if(state.view==='compare')renderCompare();});

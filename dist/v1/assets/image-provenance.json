@@ -1,0 +1,41 @@
+{
+  "species": "Botryllus schlosseri",
+  "image_type": "Published microscopy photograph in an original publisher figure",
+  "source": {
+    "title": "From seabed to sickbed: lessons gained from allorecognition in marine invertebrates",
+    "authors": [
+      "Baruch Rinkevich"
+    ],
+    "year": 2025,
+    "doi": "10.3389/fimmu.2025.1563685",
+    "article_url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1563685/full",
+    "download_url": "https://www.frontiersin.org/files/Articles/1563685/xml-images/fimmu-16-1563685-g004.webp",
+    "copyright": "© 2025 Rinkevich",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "laboratory_connection": {
+    "author_affiliation": "Department of Marine Biology, Israel Oceanographic & Limnological Research, National Institute of Oceanography, Haifa, Israel",
+    "caption": "Figure 4c: two weeks after chimera formation between two compatible young colonies; the caption reports 10 zooids in the left colony and 8 in the right. No specific collection site or blastogenetic stage is asserted here."
+  },
+  "original": {
+    "file": "rinkevich-2025-figure4.webp",
+    "pixel_dimensions": [
+      2500,
+      1920
+    ],
+    "sha256": "137dc62f31928ee5d3a9f59bfa892b23b8c4dcfd9d06fac1ef404d7fdda0dfc5"
+  },
+  "display_panel": {
+    "figure": "4c",
+    "source_pixel_viewport": {
+      "x": 4,
+      "y": 966,
+      "width": 1240,
+      "height": 950
+    },
+    "changes": "The original publisher file is unchanged. SVG and CSS viewports select panel c; homepage uses proportional scaling and a dark readability overlay. No image pixels are painted, erased, reconstructed, recolored, rotated or mirrored."
+  },
+  "scope": "The photograph illustrates a chimera from a separate allorecognition paper. It is not a sample or fusion time point in the Atlas proteomics dataset.",
+  "homepage_display": "Responsive CSS crop of panel c only. The complete source figure and publisher caption are linked from specimen.html. The cropped header is not a measurement image."
+}

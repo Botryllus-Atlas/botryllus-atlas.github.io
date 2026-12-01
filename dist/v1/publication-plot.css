@@ -1,0 +1,17 @@
+/* Figure preview is the same independently styled SVG that is exported. */
+.publication-controls{display:flex;align-items:flex-end;flex-wrap:wrap;gap:14px 18px;padding:0 0 20px;margin-bottom:20px;border-bottom:1px solid #e5eaf2}
+.publication-controls>label{display:grid;gap:6px;color:#53647b;font-size:12px;font-weight:600}
+.publication-controls select{background:#fff;border:1px solid #d8e0ec;border-radius:7px;color:#23354e;min-height:36px;padding:7px 26px 7px 9px;font:inherit;max-width:100%}
+.publication-controls .publication-title-toggle{display:flex;align-items:center;gap:7px;min-height:36px;font-weight:500}
+.publication-title-toggle input{accent-color:#4763e8;margin:0;width:15px;height:15px}
+.publication-figure-scroll{overflow-x:auto;padding:14px 8px 20px;background:#f7f9fc;border-radius:8px;direction:ltr}
+.publication-paper{background:white;max-width:100%;width:var(--figure-width,85mm);min-width:290px;margin:auto;box-shadow:0 1px 8px #15233b0c;border:1px solid #e6eaf0;line-height:0;box-sizing:content-box}
+.publication-plot-wrapper:not(.is-compact) .publication-paper{width:calc(var(--figure-width,85mm)*1.6)}
+.publication-paper .publication-svg{display:block;width:100%;height:auto;min-width:0;background:#fff;border:0;border-radius:0;overflow:visible}
+.publication-paper .publication-svg text{font-family:Arial,Helvetica,sans-serif;fill:#111;font-weight:400}
+.publication-footer{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:10px;font-size:12px;color:#718097}
+.publication-reading-key,.publication-export-note{display:inline-flex;align-items:center;gap:4px}
+.publication-footer>.text-btn{margin-inline-start:auto}
+.publication-footer .text-btn{font-size:12px;white-space:nowrap}
+.publication-plot-wrapper.is-compact .publication-figure-scroll{padding:8px 0;background:white}.publication-plot-wrapper.is-compact .publication-paper{max-width:100%;min-width:230px;border:0;box-shadow:none}
+@media(max-width:600px){.publication-controls{gap:12px 10px}.publication-controls>label{flex:1 1 140px}.publication-controls select{font-size:12px;width:100%;min-height:39px}.publication-figure-scroll{padding:8px 0 12px}.publication-paper{min-width:275px;max-width:100%;box-sizing:border-box}.publication-footer{align-items:flex-start}.publication-footer>span{max-width:65%}.publication-controls .publication-title-toggle{flex-basis:100%}}

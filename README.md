@@ -2,9 +2,15 @@
 
 A browser-based research library for published *Botryllus schlosseri* proteomics, study-matched amino-acid sequences, peptide evidence, domains, and cross-species sequence searches.
 
-**Website:** https://botryllus-atlas.github.io/ — GitHub Pages setup in progress.
+**Website:** https://botryllus-atlas.github.io/
+
+**Version 1.0:** https://botryllus-atlas.github.io/v1/ remains available as an unchanged snapshot. Its original source is preserved on the `release/v1.0` branch at commit `e8c92f0dbbbd2c760f60d235054dd300e2d8917a`.
 
 English, Chinese, and Hebrew are available. The published website is publicly accessible. This is a personal research tool, not an official laboratory website.
+
+## Version 2.0
+
+The app adds research lists, reports and curated literature without changing the underlying proteomics data version. Notes and decisions stay in the current browser until explicitly exported; they are not uploaded to GitHub or the public download. Workspace files from version 1 still open and keep existing research lists.
 
 ## Run locally
 
@@ -24,6 +30,10 @@ Open http://localhost:8000. Serve over HTTP rather than opening `index.html` as 
 - Matched peptides, sequence coverage, exact and I/L-equivalent reference matches, and HNE evidence.
 - Browser-local BLASTP 2.14 against the included reference database, with alignment and candidate comparisons.
 - Archived ANISEED InterPro annotations, distinguished from current InterPro entry descriptions.
+- Named research lists with keep/reject/unresolved decisions, plain-text notes, and portable workspace export/import.
+- One-file research reports with sample abundance plots, source references, and print-to-PDF support.
+- Curated literature cards with species and evidence type; topic matches never establish protein identity or function.
+- A public download of the complete searchable research archive, including SQLite, reference sequences and original supplements.
 - Favorites and workspace export/import. Browser storage is local to the device; saved workspaces allow transfer between devices.
 
 The repository includes the data required by the deployed interface. It does not contain all original mass-spectrometer raw files or proprietary analysis projects; their public archive links are retained in the data sources.
@@ -52,6 +62,8 @@ See [the image source page](dist/specimen.html) and [machine-readable provenance
 node scripts/test_help.cjs
 node scripts/test_publication_plot.cjs
 node scripts/test_workspace.cjs
+node scripts/test_research.cjs
+node scripts/test_literature_ui.cjs
 node scripts/test_blast_sessions.cjs
 node scripts/test_candidate_compare.cjs
 node scripts/test_peptide_sharing.cjs
