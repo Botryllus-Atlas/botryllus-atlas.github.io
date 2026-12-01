@@ -2,7 +2,7 @@
 
 A browser-based research library for published *Botryllus schlosseri* proteomics, study-matched amino-acid sequences, peptide evidence, domains, and cross-species sequence searches.
 
-**Website:** Published through GitHub Pages. The active address appears in this repository’s **Settings → Pages** and latest **github-pages** deployment.
+**Website:** https://botryllus-atlas.github.io/ — GitHub Pages setup in progress.
 
 English, Chinese, and Hebrew are available. The published website is publicly accessible. This is a personal research tool, not an official laboratory website.
 

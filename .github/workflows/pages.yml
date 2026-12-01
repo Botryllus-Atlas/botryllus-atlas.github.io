@@ -2,6 +2,11 @@ name: Publish Botryllus Atlas
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'dist/**'
+      - '.github/workflows/pages.yml'
 
 permissions:
   contents: read
@@ -14,6 +19,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.repository_owner == 'Botryllus-Atlas'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     environment:
