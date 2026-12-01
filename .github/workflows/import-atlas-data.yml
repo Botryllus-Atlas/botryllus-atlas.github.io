@@ -1,0 +1,74 @@
+name: Import verified Atlas website
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/import-atlas-data.yml]
+
+permissions: {}
+
+concurrency:
+  group: import-atlas-data
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.repository == 'YiliBorjigen/botryllus-atlas'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Download and verify all published website files
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures
+          import hashlib
+          import json
+          import pathlib
+          import subprocess
+          import tempfile
+
+          origin = 'https://botryllus-atlas-yili.yil881974.chatgpt.site/'
+          assets = json.loads(pathlib.Path('scripts/release-manifest.json').read_text())
+
+          def fetch(asset):
+              path = pathlib.PurePosixPath(asset['path'])
+              if not path.parts or path.parts[0] != 'dist' or '..' in path.parts:
+                  raise ValueError('Invalid asset path')
+              target = pathlib.Path(path)
+              target.parent.mkdir(parents=True, exist_ok=True)
+              with tempfile.NamedTemporaryFile(dir=target.parent, delete=False) as tmp:
+                  temp_path = pathlib.Path(tmp.name)
+              try:
+                  subprocess.run(['curl', '--fail', '--silent', '--show-error', '--location',
+                      '--retry', '3', '--max-time', '180', '--user-agent', 'Mozilla/5.0',
+                      '--output', str(temp_path), origin + str(path.relative_to('dist'))], check=True)
+                  content = temp_path.read_bytes()
+                  actual = hashlib.sha1(b'blob ' + str(len(content)).encode() + b'\0' + content).hexdigest()
+                  if len(content) != asset['size'] or actual != asset['sha']:
+                      raise ValueError('Release checksum mismatch: ' + str(path))
+                  temp_path.replace(target)
+                  target.chmod(0o644)
+                  return str(path)
+              finally:
+                  temp_path.unlink(missing_ok=True)
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+              for path in pool.map(fetch, assets):
+                  print('Verified:', path)
+          print('Verified all', len(assets), 'published assets')
+          PY
+      - name: Commit the verified release
+        env:
+          EXPECTED_HEAD: ${{ github.sha }}
+        run: |
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$EXPECTED_HEAD"
+          git add dist
+          if git diff --cached --quiet; then
+            echo 'All published assets are already present'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Add complete verified Botryllus Atlas website and datasets'
+          git push origin HEAD:main

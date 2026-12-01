@@ -1,0 +1,1667 @@
+[
+  {
+    "path": "dist/app.js",
+    "size": 66266,
+    "sha": "11618bb64f63cf90e9f48f5fbbe2ff195b4262d4"
+  },
+  {
+    "path": "dist/assets/image-provenance.json",
+    "size": 2089,
+    "sha": "2d0567276ec1be48575c0e449d3481fdda210edd"
+  },
+  {
+    "path": "dist/assets/rinkevich-2025-figure4.webp",
+    "size": 4366478,
+    "sha": "625aaf5cc539a53d59c6853bbf192b8469642dae"
+  },
+  {
+    "path": "dist/blast-worker.js",
+    "size": 7279,
+    "sha": "54df294a98cd15f9617e534d033ad18f97580cbc"
+  },
+  {
+    "path": "dist/blast.css",
+    "size": 20509,
+    "sha": "dac86957d086b208ab5040a754fc440debcc2213"
+  },
+  {
+    "path": "dist/blast.js",
+    "size": 53737,
+    "sha": "49e53d8ccf2ee7104be1dc962c1059abe78118a0"
+  },
+  {
+    "path": "dist/brand.svg",
+    "size": 812,
+    "sha": "5abb569ca82cb5a051033ba7e33f7d5361ca114d"
+  },
+  {
+    "path": "dist/candidate-compare.css",
+    "size": 3763,
+    "sha": "fa93c6cd435221b98c809b580964f8373d646f34"
+  },
+  {
+    "path": "dist/candidate-compare.js",
+    "size": 28601,
+    "sha": "d6668206d93ad67e15ef710cc8cf39bd49b97290"
+  },
+  {
+    "path": "dist/compact.css",
+    "size": 10863,
+    "sha": "4cd103ea3f277162471f61b76dc350070ba79c78"
+  },
+  {
+    "path": "dist/data/README.md",
+    "size": 1592,
+    "sha": "613b0fe96f527f616aec460dd119a2d24dd41f0d"
+  },
+  {
+    "path": "dist/data/blast/botryllus.phr",
+    "size": 4795643,
+    "sha": "8df5da35b129c14b3f1af2507ef4384918b7a910"
+  },
+  {
+    "path": "dist/data/blast/botryllus.pin",
+    "size": 372220,
+    "sha": "547abefed39eed90c0dad6504fe59e4aea12c0fe"
+  },
+  {
+    "path": "dist/data/blast/botryllus.psq",
+    "size": 13391444,
+    "sha": "b4bd7df22f781cd99c4f963a19d6824d93982afb"
+  },
+  {
+    "path": "dist/data/blast/manifest.json",
+    "size": 906,
+    "sha": "906b33659384aa2ef9a15dbb394540e665a5dcb4"
+  },
+  {
+    "path": "dist/data/curated.json",
+    "size": 2007,
+    "sha": "4da8642a7cbc55635a178a8d1d01b534225fddb0"
+  },
+  {
+    "path": "dist/data/domains/00.json",
+    "size": 296351,
+    "sha": "3cbd457546d232c9102e437a80c8cb31f7843d72"
+  },
+  {
+    "path": "dist/data/domains/00.json.gz",
+    "size": 35341,
+    "sha": "9e869ee493fffb0f3f978c5c0a706d657d44f821"
+  },
+  {
+    "path": "dist/data/domains/01.json",
+    "size": 302342,
+    "sha": "bb8bb5b5fb2c35944787179087adfd0116d9ba76"
+  },
+  {
+    "path": "dist/data/domains/01.json.gz",
+    "size": 36751,
+    "sha": "00925b7705736b4a3d47439782533d0cb30d8b12"
+  },
+  {
+    "path": "dist/data/domains/02.json",
+    "size": 382932,
+    "sha": "c130452c56bb90ee3c93a6e6443fa5541f5fb4db"
+  },
+  {
+    "path": "dist/data/domains/02.json.gz",
+    "size": 44294,
+    "sha": "c8653289e6186f5e75810155e4f420bce6a33ba7"
+  },
+  {
+    "path": "dist/data/domains/03.json",
+    "size": 317930,
+    "sha": "340d27015812d314e61383e6d48ede69fa344f38"
+  },
+  {
+    "path": "dist/data/domains/03.json.gz",
+    "size": 37490,
+    "sha": "2a24fd7e8b5c6e18b244769bcc50189be2107715"
+  },
+  {
+    "path": "dist/data/domains/04.json",
+    "size": 373683,
+    "sha": "4bec6cc9f5393e49e1871c5b0e6af0940bdf7449"
+  },
+  {
+    "path": "dist/data/domains/04.json.gz",
+    "size": 43174,
+    "sha": "d7858ad3c69c76686b783dcf9131be6d43c55def"
+  },
+  {
+    "path": "dist/data/domains/05.json",
+    "size": 300266,
+    "sha": "d8c9cf8f01014662df94bb042713865f14ff638c"
+  },
+  {
+    "path": "dist/data/domains/05.json.gz",
+    "size": 36128,
+    "sha": "c53dd8f85224c7915fcd580ae519c851e86369d7"
+  },
+  {
+    "path": "dist/data/domains/06.json",
+    "size": 282028,
+    "sha": "be25dc57b901e8fee97ff091e950b6eccbe476d4"
+  },
+  {
+    "path": "dist/data/domains/06.json.gz",
+    "size": 34280,
+    "sha": "c3504c55a35dd5d52db4dc97e571713e310eef68"
+  },
+  {
+    "path": "dist/data/domains/07.json",
+    "size": 376040,
+    "sha": "d17284cbef9fae5e5e0372b122b56a3450b134f3"
+  },
+  {
+    "path": "dist/data/domains/07.json.gz",
+    "size": 43999,
+    "sha": "a7eb5e2ad687e3900b34009fbc4e8d17d79923ea"
+  },
+  {
+    "path": "dist/data/domains/08.json",
+    "size": 277778,
+    "sha": "5aa37261a5ec701ae846aeed7c868e91c04a8a3d"
+  },
+  {
+    "path": "dist/data/domains/08.json.gz",
+    "size": 33303,
+    "sha": "31bdeccffea0d2783d215e5b86f44d1038337b8c"
+  },
+  {
+    "path": "dist/data/domains/09.json",
+    "size": 297708,
+    "sha": "69850ced5c47850dc5600a107474e03770ac51b1"
+  },
+  {
+    "path": "dist/data/domains/09.json.gz",
+    "size": 35768,
+    "sha": "85b8c5263941494b81624d65f7ab3f14b63a5a06"
+  },
+  {
+    "path": "dist/data/domains/0a.json",
+    "size": 328541,
+    "sha": "325c86d642f8718afb22cf1690c32006681e9b04"
+  },
+  {
+    "path": "dist/data/domains/0a.json.gz",
+    "size": 39184,
+    "sha": "2cfbc1d40f3c66a503d7d55d09b04774ddac061a"
+  },
+  {
+    "path": "dist/data/domains/0b.json",
+    "size": 286748,
+    "sha": "338fcee1a30272f5d4531b00944cb04572cd6a8b"
+  },
+  {
+    "path": "dist/data/domains/0b.json.gz",
+    "size": 34195,
+    "sha": "c133ea9f2766393c9d41602eec970ba655bc35c5"
+  },
+  {
+    "path": "dist/data/domains/0c.json",
+    "size": 320291,
+    "sha": "b5fdd27a127472d8490eba3363e0fb38265eb301"
+  },
+  {
+    "path": "dist/data/domains/0c.json.gz",
+    "size": 37925,
+    "sha": "bf402b9cb7a90045e062aa8262694812bf55bb98"
+  },
+  {
+    "path": "dist/data/domains/0d.json",
+    "size": 253445,
+    "sha": "49a870ee2283d6ddcbc3352300f33367a28609b6"
+  },
+  {
+    "path": "dist/data/domains/0d.json.gz",
+    "size": 30706,
+    "sha": "ec54aee32bccf24d5adcd1ec819cc127c2a8e8ec"
+  },
+  {
+    "path": "dist/data/domains/0e.json",
+    "size": 283438,
+    "sha": "f03826c14cd05506f1425ba5f501a065c9603f0d"
+  },
+  {
+    "path": "dist/data/domains/0e.json.gz",
+    "size": 33765,
+    "sha": "d77b6f4104def30ffcb111d879ee3fd9e09e55bd"
+  },
+  {
+    "path": "dist/data/domains/0f.json",
+    "size": 318295,
+    "sha": "b2a7a13c3d22f131aa4f0ea93a795ed7dbc823c7"
+  },
+  {
+    "path": "dist/data/domains/0f.json.gz",
+    "size": 38410,
+    "sha": "6a81fc5edf2170cdd9db897f34294e6f66583d0f"
+  },
+  {
+    "path": "dist/data/domains/10.json",
+    "size": 257832,
+    "sha": "f00980754319debe9f112e572297553b1d2240a5"
+  },
+  {
+    "path": "dist/data/domains/10.json.gz",
+    "size": 31300,
+    "sha": "0ba5742c0bef637b6af49b64874eccf7c56b5a30"
+  },
+  {
+    "path": "dist/data/domains/11.json",
+    "size": 295828,
+    "sha": "092a6abf81dcf9fc1e6a41e508fb5949d6fd69ec"
+  },
+  {
+    "path": "dist/data/domains/11.json.gz",
+    "size": 35050,
+    "sha": "8b7e4760dff4b8ebc2509b62687c751a90fe48bd"
+  },
+  {
+    "path": "dist/data/domains/12.json",
+    "size": 291913,
+    "sha": "075b011246f19e211f908e6ce0e0f185a36d3f3a"
+  },
+  {
+    "path": "dist/data/domains/12.json.gz",
+    "size": 35043,
+    "sha": "8a75f0ab3d8c733fe8bf539abf67b29b1bc18e29"
+  },
+  {
+    "path": "dist/data/domains/13.json",
+    "size": 280592,
+    "sha": "0820613736280f47fd55157885d5b4c24cff01be"
+  },
+  {
+    "path": "dist/data/domains/13.json.gz",
+    "size": 34004,
+    "sha": "20792db389d4d483711e2e10b95b1707fc6cbb4b"
+  },
+  {
+    "path": "dist/data/domains/14.json",
+    "size": 288767,
+    "sha": "b17ca3be1fdbfe7944fcaa65907ee9a9caac7b22"
+  },
+  {
+    "path": "dist/data/domains/14.json.gz",
+    "size": 34342,
+    "sha": "09e8e538bb7148f3bb8b33c6a8617141cef6a7c8"
+  },
+  {
+    "path": "dist/data/domains/15.json",
+    "size": 340669,
+    "sha": "e3ae7233cb47c70647fb190c546768097fc5cdce"
+  },
+  {
+    "path": "dist/data/domains/15.json.gz",
+    "size": 40034,
+    "sha": "ff55c2e905b6b81cb65e347f9827d9c08f3e8ac7"
+  },
+  {
+    "path": "dist/data/domains/16.json",
+    "size": 313396,
+    "sha": "2d6a2bd637e083fcc19d9ee1cf6fb2599d95ff13"
+  },
+  {
+    "path": "dist/data/domains/16.json.gz",
+    "size": 36881,
+    "sha": "728ac7a08fc9d2462cce8b76d3444e01c206d58d"
+  },
+  {
+    "path": "dist/data/domains/17.json",
+    "size": 268337,
+    "sha": "9a81f566d57424f437365f09949a0ab30f329539"
+  },
+  {
+    "path": "dist/data/domains/17.json.gz",
+    "size": 32572,
+    "sha": "d7b97f8a1c8fbaf54995c0a07f80b994a20146f0"
+  },
+  {
+    "path": "dist/data/domains/18.json",
+    "size": 311754,
+    "sha": "d0e4a062321b6f7ad24483c7bca4a5bd64fcb3ec"
+  },
+  {
+    "path": "dist/data/domains/18.json.gz",
+    "size": 36845,
+    "sha": "f9f0bbd5c897eb21262ac2173a73e8f4e8a384df"
+  },
+  {
+    "path": "dist/data/domains/19.json",
+    "size": 348501,
+    "sha": "a110e17b7c1950eae6ef93c73cc9de53feb3b9ea"
+  },
+  {
+    "path": "dist/data/domains/19.json.gz",
+    "size": 40595,
+    "sha": "299401d8300ab48c1ce0ebdb771bfef748a40c83"
+  },
+  {
+    "path": "dist/data/domains/1a.json",
+    "size": 274038,
+    "sha": "8855a504c5a6bb86b64b484eb604b4f3050d88ad"
+  },
+  {
+    "path": "dist/data/domains/1a.json.gz",
+    "size": 33367,
+    "sha": "bdac64133cf050fda63b90976f95288341e9d2fb"
+  },
+  {
+    "path": "dist/data/domains/1b.json",
+    "size": 283028,
+    "sha": "03fd5ccf8c206ea4b48dedd384403173acbb6349"
+  },
+  {
+    "path": "dist/data/domains/1b.json.gz",
+    "size": 34393,
+    "sha": "dcac194123a3fffe823aded047c7c17bb4128d37"
+  },
+  {
+    "path": "dist/data/domains/1c.json",
+    "size": 326341,
+    "sha": "f3e62950b47699f65f8f47e0bc005c7705e98dee"
+  },
+  {
+    "path": "dist/data/domains/1c.json.gz",
+    "size": 38792,
+    "sha": "285b66b5b445de9cc328e4c668a16a606403cd32"
+  },
+  {
+    "path": "dist/data/domains/1d.json",
+    "size": 337236,
+    "sha": "04f6f1e4a863de7560bdcb416499809869b9a8c3"
+  },
+  {
+    "path": "dist/data/domains/1d.json.gz",
+    "size": 39932,
+    "sha": "60ac6988a1d64104c34326a6e678860b0f0a9f86"
+  },
+  {
+    "path": "dist/data/domains/1e.json",
+    "size": 305965,
+    "sha": "b3393091c69add99fe5007b638e50f67f15bf6a9"
+  },
+  {
+    "path": "dist/data/domains/1e.json.gz",
+    "size": 35838,
+    "sha": "705ba287684fedb6b8f43f069de07a929e9e4cb0"
+  },
+  {
+    "path": "dist/data/domains/1f.json",
+    "size": 299834,
+    "sha": "08693d80d565483ecae537e57b0504f6b60b6408"
+  },
+  {
+    "path": "dist/data/domains/1f.json.gz",
+    "size": 35515,
+    "sha": "dd247516cb8b357c0de9241e9dc04c69be2dc6c1"
+  },
+  {
+    "path": "dist/data/domains/20.json",
+    "size": 255978,
+    "sha": "67768a80d1033861d1b52c204cb3b28a8d9c82fb"
+  },
+  {
+    "path": "dist/data/domains/20.json.gz",
+    "size": 31148,
+    "sha": "0b14d9052569763c9a6092534d91020c08e1118c"
+  },
+  {
+    "path": "dist/data/domains/21.json",
+    "size": 322865,
+    "sha": "b877610d26352251f8dd2a5ceb623e2fda097b16"
+  },
+  {
+    "path": "dist/data/domains/21.json.gz",
+    "size": 38326,
+    "sha": "d40ace858021f74e8c1f63cf611b8c6f1cb73ea1"
+  },
+  {
+    "path": "dist/data/domains/22.json",
+    "size": 309929,
+    "sha": "5e74633e94c76e5ffb21fadfddf3b3e6338cd1fd"
+  },
+  {
+    "path": "dist/data/domains/22.json.gz",
+    "size": 37090,
+    "sha": "9f18ddada0ee36d1e9d61e209ed695db507d5a7f"
+  },
+  {
+    "path": "dist/data/domains/23.json",
+    "size": 324042,
+    "sha": "006a541543c468006f50165ef824c41d4cf89da7"
+  },
+  {
+    "path": "dist/data/domains/23.json.gz",
+    "size": 38899,
+    "sha": "9add681876a45c88a9df11755d3f34459530a5ec"
+  },
+  {
+    "path": "dist/data/domains/24.json",
+    "size": 337514,
+    "sha": "c16086cf3e9a78c37af51d8da84df32aa828efda"
+  },
+  {
+    "path": "dist/data/domains/24.json.gz",
+    "size": 39880,
+    "sha": "c88000ee27dbd61cda6e3ea1f3fe458709ae5094"
+  },
+  {
+    "path": "dist/data/domains/25.json",
+    "size": 315029,
+    "sha": "e0f16c491a1482ad400ab544a6d3c46b6a5f97f0"
+  },
+  {
+    "path": "dist/data/domains/25.json.gz",
+    "size": 37810,
+    "sha": "fbf375c14d4cb2ea685cf55fdca3fd730699b1e5"
+  },
+  {
+    "path": "dist/data/domains/26.json",
+    "size": 285126,
+    "sha": "4d1c6e251baa9732721b466d7bc767def9b292f8"
+  },
+  {
+    "path": "dist/data/domains/26.json.gz",
+    "size": 33686,
+    "sha": "7ca8160a1eb7a6f195b4be614b8b9d7db541ec44"
+  },
+  {
+    "path": "dist/data/domains/27.json",
+    "size": 322628,
+    "sha": "1ee005c07ee33624f11c04dc966f4610bf17d9f3"
+  },
+  {
+    "path": "dist/data/domains/27.json.gz",
+    "size": 38609,
+    "sha": "2ca2b3ba312ca730ec1e79037b8a59e735ee9776"
+  },
+  {
+    "path": "dist/data/domains/28.json",
+    "size": 306207,
+    "sha": "0d3776873d6814f4fbbaf65262b7e2c070741934"
+  },
+  {
+    "path": "dist/data/domains/28.json.gz",
+    "size": 36661,
+    "sha": "c0726a840471c6c3b078ee3415db7297733552f9"
+  },
+  {
+    "path": "dist/data/domains/29.json",
+    "size": 258867,
+    "sha": "95e458fcb5f9da18b15d5abc6c578e2372789599"
+  },
+  {
+    "path": "dist/data/domains/29.json.gz",
+    "size": 31421,
+    "sha": "b3f3bb4194b49ce43772ba8ce26e4be4fcffe220"
+  },
+  {
+    "path": "dist/data/domains/2a.json",
+    "size": 281478,
+    "sha": "883476c06113b8f4a8dcd4b681700bd58b8632d2"
+  },
+  {
+    "path": "dist/data/domains/2a.json.gz",
+    "size": 33276,
+    "sha": "18f40326e3507303d468084e494fe9f04244cfe5"
+  },
+  {
+    "path": "dist/data/domains/2b.json",
+    "size": 319599,
+    "sha": "1207eb33814f9f197a17161da401365a135393f0"
+  },
+  {
+    "path": "dist/data/domains/2b.json.gz",
+    "size": 38201,
+    "sha": "7e2553b942e57fc102a8c684de785ebeb19c4be6"
+  },
+  {
+    "path": "dist/data/domains/2c.json",
+    "size": 301942,
+    "sha": "d3a8328116d8f63e5819504a70eae7cebdda6165"
+  },
+  {
+    "path": "dist/data/domains/2c.json.gz",
+    "size": 35930,
+    "sha": "8455e637ac1eb8e4380677bfb05f9e542cc93ca7"
+  },
+  {
+    "path": "dist/data/domains/2d.json",
+    "size": 328801,
+    "sha": "042bb8fd58869c813ece2e6f8a2cc855bd1c958c"
+  },
+  {
+    "path": "dist/data/domains/2d.json.gz",
+    "size": 37922,
+    "sha": "c5609efa8d9a8132f02dc176795e7b288811e9e9"
+  },
+  {
+    "path": "dist/data/domains/2e.json",
+    "size": 295741,
+    "sha": "33cf247690d19a6e3c4e16580dcb9a9bb46de84a"
+  },
+  {
+    "path": "dist/data/domains/2e.json.gz",
+    "size": 35297,
+    "sha": "397e0528eab02c8248db21c617a90ba4c55ba534"
+  },
+  {
+    "path": "dist/data/domains/2f.json",
+    "size": 321706,
+    "sha": "db643c3db826e096494ab12f85eb3b269be9de0e"
+  },
+  {
+    "path": "dist/data/domains/2f.json.gz",
+    "size": 38100,
+    "sha": "f559665190f9af9e897f3e4a9ca193df0f1cdee9"
+  },
+  {
+    "path": "dist/data/domains/30.json",
+    "size": 319218,
+    "sha": "94b64b0598425825bba237186415acf4584198e8"
+  },
+  {
+    "path": "dist/data/domains/30.json.gz",
+    "size": 38129,
+    "sha": "9fe88a54e4ffb077e7a86337629aa796386cabc6"
+  },
+  {
+    "path": "dist/data/domains/31.json",
+    "size": 295804,
+    "sha": "41c5e9deab716125dd39313965720e19dbc68ef1"
+  },
+  {
+    "path": "dist/data/domains/31.json.gz",
+    "size": 35333,
+    "sha": "867dbe360cd7a405489b0245d06bdc0f7fc177b7"
+  },
+  {
+    "path": "dist/data/domains/32.json",
+    "size": 321647,
+    "sha": "de87590366e7a19f3521001f779118cd8700855e"
+  },
+  {
+    "path": "dist/data/domains/32.json.gz",
+    "size": 37576,
+    "sha": "1ea0e697a78a0a2cb77b6167e62d8e01589dc0d0"
+  },
+  {
+    "path": "dist/data/domains/33.json",
+    "size": 299182,
+    "sha": "177b36094e46f27b58501f54d27955ed560775cc"
+  },
+  {
+    "path": "dist/data/domains/33.json.gz",
+    "size": 35876,
+    "sha": "e3830ea9aeabe3f6c9e937bc2542942218d4d30e"
+  },
+  {
+    "path": "dist/data/domains/34.json",
+    "size": 300869,
+    "sha": "ebfef8f3234e298c9cb71e5d97e7a83163b68431"
+  },
+  {
+    "path": "dist/data/domains/34.json.gz",
+    "size": 35724,
+    "sha": "46d22cfa2cbe433c11afe7dc83b6dcafb7a0bada"
+  },
+  {
+    "path": "dist/data/domains/35.json",
+    "size": 323435,
+    "sha": "fb9824ea4664cd19bd1e689421e14fe0115699b1"
+  },
+  {
+    "path": "dist/data/domains/35.json.gz",
+    "size": 38642,
+    "sha": "630d88c6f1b8ae33a0b05e838aab291870e7f5fc"
+  },
+  {
+    "path": "dist/data/domains/36.json",
+    "size": 443565,
+    "sha": "d6de8e9be67231bde883b311ac98ec38923d499c"
+  },
+  {
+    "path": "dist/data/domains/36.json.gz",
+    "size": 50739,
+    "sha": "00cb56c25bdfe4521e028a50adba8278accb54f6"
+  },
+  {
+    "path": "dist/data/domains/37.json",
+    "size": 232536,
+    "sha": "4d9da4c3546ec340f351edb683d935df38532f49"
+  },
+  {
+    "path": "dist/data/domains/37.json.gz",
+    "size": 28522,
+    "sha": "59500e6136cbfcf5766934c98c897b3766a5524b"
+  },
+  {
+    "path": "dist/data/domains/38.json",
+    "size": 296448,
+    "sha": "02c747a848414946fdfc8fb1c88a2a58391e84b1"
+  },
+  {
+    "path": "dist/data/domains/38.json.gz",
+    "size": 35203,
+    "sha": "b779fa2a2bde2a190252b0dcb55ac434bfc1e8a7"
+  },
+  {
+    "path": "dist/data/domains/39.json",
+    "size": 312618,
+    "sha": "2781274a1f8432ce9f626203a3daa55647d3bb7d"
+  },
+  {
+    "path": "dist/data/domains/39.json.gz",
+    "size": 36703,
+    "sha": "78f4ab87debb0c51feab07e1dc82146cf9ffe309"
+  },
+  {
+    "path": "dist/data/domains/3a.json",
+    "size": 326712,
+    "sha": "cccbf0d2d325d1fe604f6d9a107b50a51be8b989"
+  },
+  {
+    "path": "dist/data/domains/3a.json.gz",
+    "size": 39121,
+    "sha": "b00aee068c9455a5353c142a859bb62a30a4f567"
+  },
+  {
+    "path": "dist/data/domains/3b.json",
+    "size": 349050,
+    "sha": "1301dccce63fbe747572219e62917d94a7e26edd"
+  },
+  {
+    "path": "dist/data/domains/3b.json.gz",
+    "size": 41014,
+    "sha": "40a305353ee35395da7b92405f66f0f55575782d"
+  },
+  {
+    "path": "dist/data/domains/3c.json",
+    "size": 344998,
+    "sha": "e5194783091fd2a26520410c4fba4bd07ba50e51"
+  },
+  {
+    "path": "dist/data/domains/3c.json.gz",
+    "size": 40239,
+    "sha": "9537569e4212f8dd7bdaca996eaa765ecd553bb6"
+  },
+  {
+    "path": "dist/data/domains/3d.json",
+    "size": 313938,
+    "sha": "bc0e273cab216251b98c8b98f03eebd5d143cae0"
+  },
+  {
+    "path": "dist/data/domains/3d.json.gz",
+    "size": 37537,
+    "sha": "57ca8a0fefd96f34db0a6c3556b6f033ca79b8bf"
+  },
+  {
+    "path": "dist/data/domains/3e.json",
+    "size": 321797,
+    "sha": "6b2e77496ff0b21675466a8b3c9f4b7583f61c24"
+  },
+  {
+    "path": "dist/data/domains/3e.json.gz",
+    "size": 38674,
+    "sha": "53606e55e5d7f7dc9e92562ec69920df6dda211d"
+  },
+  {
+    "path": "dist/data/domains/3f.json",
+    "size": 313813,
+    "sha": "39a49b9b92166dcea8a74e6c813f433d09fac7d6"
+  },
+  {
+    "path": "dist/data/domains/3f.json.gz",
+    "size": 37593,
+    "sha": "47f74faa1912ae76ae2df7539d519a1e9263b92a"
+  },
+  {
+    "path": "dist/data/domains/ANISEED_Boschl_InterPro_2018.zip",
+    "size": 1744554,
+    "sha": "3f02f38552a9c8fd805db8c8cc07cc4ac2b132b5"
+  },
+  {
+    "path": "dist/data/domains/entries.json",
+    "size": 672142,
+    "sha": "fadebd051973950cd2759c0a8f74811b5793f085"
+  },
+  {
+    "path": "dist/data/domains/entries.json.gz",
+    "size": 103806,
+    "sha": "ef4e61ff1257e2b29c90b8129a5ceb0f8135cbb4"
+  },
+  {
+    "path": "dist/data/domains/entry-metadata-source.json",
+    "size": 672770,
+    "sha": "2639a560356ead957826cb08d14be86518a71efb"
+  },
+  {
+    "path": "dist/data/domains/entry-metadata-source.json.gz",
+    "size": 104210,
+    "sha": "8cbfd0407bf18134a4fb89e69e5f71f095246af8"
+  },
+  {
+    "path": "dist/data/domains/index.json",
+    "size": 4314984,
+    "sha": "25323f15651e82893a0a970621bb92b63cafe9b2"
+  },
+  {
+    "path": "dist/data/domains/index.json.gz",
+    "size": 387790,
+    "sha": "f2010bbcf66d8c0a37be5e78964189d7ea5ddd81"
+  },
+  {
+    "path": "dist/data/domains/manifest.json",
+    "size": 3796,
+    "sha": "7b66be18ddd12e36e119ea5d55f7f225a86fcb2f"
+  },
+  {
+    "path": "dist/data/domains/validation.json",
+    "size": 819,
+    "sha": "ad98eb2ddae0f5c04e5d36e7ac502ba5fe431fc1"
+  },
+  {
+    "path": "dist/data/examples/Q9VBY8.fasta",
+    "size": 1275,
+    "sha": "a8b83f763d87625f472d626d1bf9eaa3b4437e66"
+  },
+  {
+    "path": "dist/data/examples/staccato.json",
+    "size": 4876,
+    "sha": "3eed82266710e7e43fda104a05f72dddd774bd06"
+  },
+  {
+    "path": "dist/data/hne.json",
+    "size": 602810,
+    "sha": "a62147182392225669f1952821135298918735c8"
+  },
+  {
+    "path": "dist/data/hne.json.gz",
+    "size": 105095,
+    "sha": "3b12b31de21d0a933ad30f1e8358398e2046ef0a"
+  },
+  {
+    "path": "dist/data/manifest.json",
+    "size": 15148,
+    "sha": "f30eeb6bebf577f5d47bc32e6e9a51f6c0d6c375"
+  },
+  {
+    "path": "dist/data/peptide-sharing/index.json",
+    "size": 3387698,
+    "sha": "6df243e5bbd8c13ea049a5d23f44b58f1e20c2c4"
+  },
+  {
+    "path": "dist/data/peptide-sharing/index.json.gz",
+    "size": 603070,
+    "sha": "43529864f13586389ba33fc3ebfa22d2d71fed60"
+  },
+  {
+    "path": "dist/data/peptide-sharing/manifest.json",
+    "size": 12970,
+    "sha": "9db3ca1f27abe42186cc8172d856b50fc4d39cac"
+  },
+  {
+    "path": "dist/data/peptide-sharing/manifest.json.gz",
+    "size": 6603,
+    "sha": "c4e510fdc4901270eccbe133871eb04929373e1d"
+  },
+  {
+    "path": "dist/data/peptides/00.json",
+    "size": 85996,
+    "sha": "4d87c2906dcefeb362b99564fa86269fd2287057"
+  },
+  {
+    "path": "dist/data/peptides/01.json",
+    "size": 115121,
+    "sha": "531f3870470f2c849a355e54b3d3a3e31cab0cfe"
+  },
+  {
+    "path": "dist/data/peptides/02.json",
+    "size": 97336,
+    "sha": "c8b1079ec619d786743d1bfe5f04f8df5ebe367e"
+  },
+  {
+    "path": "dist/data/peptides/03.json",
+    "size": 82545,
+    "sha": "e5fbf3f44c6edb982855857abf546a3061a0b642"
+  },
+  {
+    "path": "dist/data/peptides/04.json",
+    "size": 76022,
+    "sha": "c603cb78aa53b972523776adf6470e225c5983a2"
+  },
+  {
+    "path": "dist/data/peptides/05.json",
+    "size": 96045,
+    "sha": "406d6093da939d54d9bcb74889ae9609ec9e67c7"
+  },
+  {
+    "path": "dist/data/peptides/06.json",
+    "size": 88820,
+    "sha": "f921dc53d986052319599b02fc7c554ec9d78617"
+  },
+  {
+    "path": "dist/data/peptides/07.json",
+    "size": 103852,
+    "sha": "c1df719c08ccf5bee77580fa7add3e8a2599e774"
+  },
+  {
+    "path": "dist/data/peptides/08.json",
+    "size": 81113,
+    "sha": "a4d912066f3a9788553de3a436a95330976ee289"
+  },
+  {
+    "path": "dist/data/peptides/09.json",
+    "size": 85421,
+    "sha": "24c0d630824bc95f0500ee9d172e54845b9311ed"
+  },
+  {
+    "path": "dist/data/peptides/0a.json",
+    "size": 73884,
+    "sha": "28ee43953976f15f8601f2512939be21f946acce"
+  },
+  {
+    "path": "dist/data/peptides/0b.json",
+    "size": 75901,
+    "sha": "05a8200fcf4a02f135fd2fb1255edbed0b5b11fb"
+  },
+  {
+    "path": "dist/data/peptides/0c.json",
+    "size": 76683,
+    "sha": "0fed6e3820ca213cf4ff6b923eee6851913cac38"
+  },
+  {
+    "path": "dist/data/peptides/0d.json",
+    "size": 72075,
+    "sha": "ef737f62e901821ce0cf2cd7142539348b1f043e"
+  },
+  {
+    "path": "dist/data/peptides/0e.json",
+    "size": 85082,
+    "sha": "d2e1e6cf5c88f0d04e5daadc5bd7bd9d4a5531ad"
+  },
+  {
+    "path": "dist/data/peptides/0f.json",
+    "size": 85061,
+    "sha": "18d6ad76bb355c8958efc76121fb7601650622bf"
+  },
+  {
+    "path": "dist/data/peptides/10.json",
+    "size": 79095,
+    "sha": "3893da9835c127027016681d83be08fb32418653"
+  },
+  {
+    "path": "dist/data/peptides/11.json",
+    "size": 74967,
+    "sha": "2f5d939b978df93fe3cf6d9b14392f88b4506b1d"
+  },
+  {
+    "path": "dist/data/peptides/12.json",
+    "size": 73812,
+    "sha": "4c47846eb61fb23070eec51f65cfc0dfcedab079"
+  },
+  {
+    "path": "dist/data/peptides/13.json",
+    "size": 76946,
+    "sha": "41d21f25ad25d3f2b9297a8a4007e5956783cf1e"
+  },
+  {
+    "path": "dist/data/peptides/14.json",
+    "size": 81890,
+    "sha": "91d5c8d0dae994052b510593f3ebc72c0de2c311"
+  },
+  {
+    "path": "dist/data/peptides/15.json",
+    "size": 97230,
+    "sha": "3ca3fda4e5e940330ddcac4cd7ca78a80f016a77"
+  },
+  {
+    "path": "dist/data/peptides/16.json",
+    "size": 73734,
+    "sha": "eeb214ef7de7dcd2ae93f7ecfe7a445c1348a1d0"
+  },
+  {
+    "path": "dist/data/peptides/17.json",
+    "size": 96119,
+    "sha": "3269e07225536beaf6ea47dacbcdbbd7cba83dd6"
+  },
+  {
+    "path": "dist/data/peptides/18.json",
+    "size": 80778,
+    "sha": "728128f05c39318e1cb85bfd6a151537c4c5da4e"
+  },
+  {
+    "path": "dist/data/peptides/19.json",
+    "size": 87661,
+    "sha": "e278c96ffc446915de0ad42e23ddcb8a16aa0b5d"
+  },
+  {
+    "path": "dist/data/peptides/1a.json",
+    "size": 66182,
+    "sha": "00ece05f46040d2fa40c1d6e8328b2df6ca46b6c"
+  },
+  {
+    "path": "dist/data/peptides/1b.json",
+    "size": 80783,
+    "sha": "804c2508b5f03cda096968bd22474be09ac16163"
+  },
+  {
+    "path": "dist/data/peptides/1c.json",
+    "size": 106784,
+    "sha": "d6b7ea010c2c8ade957770474b3fe4a4be90b9c7"
+  },
+  {
+    "path": "dist/data/peptides/1d.json",
+    "size": 69234,
+    "sha": "c1d859468e94e99c47c260dcd54b2510208acf9f"
+  },
+  {
+    "path": "dist/data/peptides/1e.json",
+    "size": 95173,
+    "sha": "fc1602c2276c8a38fbbe11aa07b82a38692612f4"
+  },
+  {
+    "path": "dist/data/peptides/1f.json",
+    "size": 94618,
+    "sha": "5e58ba7fdd521987c06a4f8657453de72e8e9249"
+  },
+  {
+    "path": "dist/data/peptides/20.json",
+    "size": 76564,
+    "sha": "64de3b2edfda804be92be9856c30c9f26fec0281"
+  },
+  {
+    "path": "dist/data/peptides/21.json",
+    "size": 87888,
+    "sha": "3f5fd66b50b156a034c258867db62b4a055b0d5b"
+  },
+  {
+    "path": "dist/data/peptides/22.json",
+    "size": 128421,
+    "sha": "911191093b963cd28de37640cd02bb3a0b660e0d"
+  },
+  {
+    "path": "dist/data/peptides/23.json",
+    "size": 100209,
+    "sha": "37663881969f5dc9981efaddf0cc80f8f41ef9d0"
+  },
+  {
+    "path": "dist/data/peptides/24.json",
+    "size": 91987,
+    "sha": "0d59e828fe7a8878c3515a34e4f51b2d2debf707"
+  },
+  {
+    "path": "dist/data/peptides/25.json",
+    "size": 97639,
+    "sha": "085405f4b3bbd1b1910ae85a8f8087c80a9a25f9"
+  },
+  {
+    "path": "dist/data/peptides/26.json",
+    "size": 81571,
+    "sha": "50af2fb9352e8ff55b93618687049c98e96d1cea"
+  },
+  {
+    "path": "dist/data/peptides/27.json",
+    "size": 107905,
+    "sha": "7b5ef590166f89315bd113b2e6d5aee874a4db3a"
+  },
+  {
+    "path": "dist/data/peptides/28.json",
+    "size": 92731,
+    "sha": "5b73e05b7ba705f63c98cb08ec0ec94634bddd73"
+  },
+  {
+    "path": "dist/data/peptides/29.json",
+    "size": 91771,
+    "sha": "26ca597e5ddcd5dab5be356fa8d92e69342520ac"
+  },
+  {
+    "path": "dist/data/peptides/2a.json",
+    "size": 92071,
+    "sha": "f36e9af95d1766801d2105305441d76a6161c3c0"
+  },
+  {
+    "path": "dist/data/peptides/2b.json",
+    "size": 115475,
+    "sha": "225654be17996a9ce950d88ba9d7a549ebb1b0f0"
+  },
+  {
+    "path": "dist/data/peptides/2c.json",
+    "size": 81516,
+    "sha": "547ca85acdef0ec5b56d3d0f8713807ee3850b33"
+  },
+  {
+    "path": "dist/data/peptides/2d.json",
+    "size": 96866,
+    "sha": "cf7f38f10297f3bdca13354addb3c90aa4166786"
+  },
+  {
+    "path": "dist/data/peptides/2e.json",
+    "size": 84768,
+    "sha": "e386a809ad7486b771c86f1185e3f4a274d0cc7a"
+  },
+  {
+    "path": "dist/data/peptides/2f.json",
+    "size": 66171,
+    "sha": "68dd5c3725f56d292acce3c1b373a7a29d2c973e"
+  },
+  {
+    "path": "dist/data/peptides/30.json",
+    "size": 93936,
+    "sha": "6da224c0bd3b6084b8d73658a66090afb3144d73"
+  },
+  {
+    "path": "dist/data/peptides/31.json",
+    "size": 94532,
+    "sha": "6a7284aae3005918aa20b96e056d004733b394d5"
+  },
+  {
+    "path": "dist/data/peptides/32.json",
+    "size": 69605,
+    "sha": "ee6207a21c9405b71630ce74169c7c1d49433730"
+  },
+  {
+    "path": "dist/data/peptides/33.json",
+    "size": 80847,
+    "sha": "ac27202449a0422443cb470f02487a99f5d50e88"
+  },
+  {
+    "path": "dist/data/peptides/34.json",
+    "size": 67836,
+    "sha": "9d7b1d5aff64b593ee4298e0bab7c7030835e11a"
+  },
+  {
+    "path": "dist/data/peptides/35.json",
+    "size": 97465,
+    "sha": "3b86aa6a04bd251b683c8b4b8e16e50975aceb23"
+  },
+  {
+    "path": "dist/data/peptides/36.json",
+    "size": 101681,
+    "sha": "79e1f8c89dffdbb5cc4ce7a176d4df761a7c97d4"
+  },
+  {
+    "path": "dist/data/peptides/37.json",
+    "size": 92887,
+    "sha": "5b47f4184d4392135ff0dbdeb44e3357dd6ccbaa"
+  },
+  {
+    "path": "dist/data/peptides/38.json",
+    "size": 83425,
+    "sha": "12550031a5a64a393aba28a58b41df591fb49eeb"
+  },
+  {
+    "path": "dist/data/peptides/39.json",
+    "size": 82383,
+    "sha": "7ead9a2ad7d1ceb7d40dc3a125e56995b0752bf5"
+  },
+  {
+    "path": "dist/data/peptides/3a.json",
+    "size": 82914,
+    "sha": "23a9e653d76334908c78d1fdb693f7523179b664"
+  },
+  {
+    "path": "dist/data/peptides/3b.json",
+    "size": 112781,
+    "sha": "b20773b6191e58e11936f5842b1ea27fbca2cb26"
+  },
+  {
+    "path": "dist/data/peptides/3c.json",
+    "size": 83926,
+    "sha": "b747bde67962aeb14211ab44434b92678c4af4c0"
+  },
+  {
+    "path": "dist/data/peptides/3d.json",
+    "size": 87151,
+    "sha": "c89ccd7c6b3356a0d056cc026a4d1eef1e6a3939"
+  },
+  {
+    "path": "dist/data/peptides/3e.json",
+    "size": 104696,
+    "sha": "0c81c4eef4a3e8fde367a2d86f7ee3a34d1b0b4d"
+  },
+  {
+    "path": "dist/data/peptides/3f.json",
+    "size": 94121,
+    "sha": "7a7777ee1132ee1c4e9186f1be3d2fe2a3f69a84"
+  },
+  {
+    "path": "dist/data/proteins.json",
+    "size": 21653744,
+    "sha": "e94e2df516a7af05c6d156deb3154c5b23c51e42"
+  },
+  {
+    "path": "dist/data/proteins.json.gz",
+    "size": 1755496,
+    "sha": "967ef297ea5de297ec3c126d377ade97f91b25a1"
+  },
+  {
+    "path": "dist/data/quant.json",
+    "size": 3836720,
+    "sha": "233c4cb59c697b0bb8a1d4021ff0f8ff34e953b7"
+  },
+  {
+    "path": "dist/data/quant.json.gz",
+    "size": 1338967,
+    "sha": "38a564e2a35713ebffc77eef760b48bb4324e351"
+  },
+  {
+    "path": "dist/data/raw-files.json",
+    "size": 50438,
+    "sha": "566579262fe8e1d890835f7af32dd30609999510"
+  },
+  {
+    "path": "dist/data/scientific-qa.json",
+    "size": 625432,
+    "sha": "3db543e80d9e167853bf8e911922d723db8cdcf7"
+  },
+  {
+    "path": "dist/data/sequences/00.json",
+    "size": 229745,
+    "sha": "fa76f7c1cf524fb68d75e5a10ac231a6b97323ed"
+  },
+  {
+    "path": "dist/data/sequences/01.json",
+    "size": 264886,
+    "sha": "4cbdfb07fc957344555cc4fb0211739211632394"
+  },
+  {
+    "path": "dist/data/sequences/02.json",
+    "size": 246437,
+    "sha": "2ef3c260e735a9c7c3696dbe2874774e5729dc45"
+  },
+  {
+    "path": "dist/data/sequences/03.json",
+    "size": 254302,
+    "sha": "bddc7ec3a64cb026753d1cc40d13bf6e681f12ea"
+  },
+  {
+    "path": "dist/data/sequences/04.json",
+    "size": 253452,
+    "sha": "dbfe8202b2119589a7595365f519445d2d5dd631"
+  },
+  {
+    "path": "dist/data/sequences/05.json",
+    "size": 242070,
+    "sha": "727efacb2fa48bee2e42d3eeb78ec5a5c20c48e6"
+  },
+  {
+    "path": "dist/data/sequences/06.json",
+    "size": 250440,
+    "sha": "708702dcb33453f2a483d628871f7bf2804a110d"
+  },
+  {
+    "path": "dist/data/sequences/07.json",
+    "size": 246306,
+    "sha": "669ad8c21df8bd8bc9b6005d9a99c52ccaf69867"
+  },
+  {
+    "path": "dist/data/sequences/08.json",
+    "size": 238365,
+    "sha": "fc0ea80fc8dbd61302c5ed2ada27a658b3dc9b80"
+  },
+  {
+    "path": "dist/data/sequences/09.json",
+    "size": 240369,
+    "sha": "a175db2c2e92ee38b23dbb0619be5780ae85c744"
+  },
+  {
+    "path": "dist/data/sequences/0a.json",
+    "size": 257721,
+    "sha": "1b16948dcebbe99fc73e324645fc2b0d272ae6a6"
+  },
+  {
+    "path": "dist/data/sequences/0b.json",
+    "size": 224740,
+    "sha": "d6d6e09d7db589fa2fc776396b059baa8f5b0ff5"
+  },
+  {
+    "path": "dist/data/sequences/0c.json",
+    "size": 239547,
+    "sha": "f6c5f5bcd6c2ab94255ef872a2f9ae5c1b1ee9b5"
+  },
+  {
+    "path": "dist/data/sequences/0d.json",
+    "size": 225530,
+    "sha": "2c0dfc865df2251453ea60accb357c3f2f633f8e"
+  },
+  {
+    "path": "dist/data/sequences/0e.json",
+    "size": 235112,
+    "sha": "14dee4b2ddddf86cc0a0c470d9ad4cb01542b357"
+  },
+  {
+    "path": "dist/data/sequences/0f.json",
+    "size": 258045,
+    "sha": "b435fb05666bb98c6a4df800727751bfa89b73f9"
+  },
+  {
+    "path": "dist/data/sequences/10.json",
+    "size": 217259,
+    "sha": "8736ac075e59fef13faa9045df8e0ef206f1ce65"
+  },
+  {
+    "path": "dist/data/sequences/11.json",
+    "size": 241397,
+    "sha": "75c028b2d67492911c813662e898960dcb5bb6fe"
+  },
+  {
+    "path": "dist/data/sequences/12.json",
+    "size": 244963,
+    "sha": "b5992b39dcf13ecfe57c3d2628f28e3605b9e77b"
+  },
+  {
+    "path": "dist/data/sequences/13.json",
+    "size": 245944,
+    "sha": "79afe498200cf7593f2d22dfc5e6186dac05b021"
+  },
+  {
+    "path": "dist/data/sequences/14.json",
+    "size": 235532,
+    "sha": "54467d0671273350ae49f0eb5b3d17070913c3c8"
+  },
+  {
+    "path": "dist/data/sequences/15.json",
+    "size": 217770,
+    "sha": "7dfa805109dac01d53aaf3c1b96ca12ed3136892"
+  },
+  {
+    "path": "dist/data/sequences/16.json",
+    "size": 244898,
+    "sha": "e3d25383789cd82725c076f249a354ed45ae000a"
+  },
+  {
+    "path": "dist/data/sequences/17.json",
+    "size": 220743,
+    "sha": "f2e0bb19622788ee6b708ee4eedb9c4c9201e42a"
+  },
+  {
+    "path": "dist/data/sequences/18.json",
+    "size": 228729,
+    "sha": "e4830fedc1f53296e860cbdbb9f78d459183a22f"
+  },
+  {
+    "path": "dist/data/sequences/19.json",
+    "size": 241215,
+    "sha": "4172cd2266791f2c2fecc85cf9880212b0cf8804"
+  },
+  {
+    "path": "dist/data/sequences/1a.json",
+    "size": 264533,
+    "sha": "b82a7eaece272b5acb3ebd6eff1d8d560b72ec79"
+  },
+  {
+    "path": "dist/data/sequences/1b.json",
+    "size": 248100,
+    "sha": "21a1bb76f6004a941c89cc6f5b62f9fc45b094b0"
+  },
+  {
+    "path": "dist/data/sequences/1c.json",
+    "size": 245223,
+    "sha": "fc3336f2270880d3d98ec4b63b12871942096433"
+  },
+  {
+    "path": "dist/data/sequences/1d.json",
+    "size": 280274,
+    "sha": "ec13d46776febabdfdf1a494c91c17247b1a846f"
+  },
+  {
+    "path": "dist/data/sequences/1e.json",
+    "size": 228376,
+    "sha": "29e7f8f80214dc12606a5e5a6e0225cca4d836f0"
+  },
+  {
+    "path": "dist/data/sequences/1f.json",
+    "size": 231258,
+    "sha": "b676cf3a906dc0e56852a7d7cda28756002b2318"
+  },
+  {
+    "path": "dist/data/sequences/20.json",
+    "size": 231318,
+    "sha": "4c248d2c574bd221797258b7173dcf4460ba3ef4"
+  },
+  {
+    "path": "dist/data/sequences/21.json",
+    "size": 246285,
+    "sha": "5afa76431345d6f4930fd2a411cdb875b0421dde"
+  },
+  {
+    "path": "dist/data/sequences/22.json",
+    "size": 229026,
+    "sha": "9b2a87dc2f35ac176094f57c1a020c0f0aa5c1e0"
+  },
+  {
+    "path": "dist/data/sequences/23.json",
+    "size": 218766,
+    "sha": "861816f287e14e91037159f551c2b1e67c8fbe11"
+  },
+  {
+    "path": "dist/data/sequences/24.json",
+    "size": 258560,
+    "sha": "ad8694f69d40ee230a10cf352d9cc77be313007c"
+  },
+  {
+    "path": "dist/data/sequences/25.json",
+    "size": 240293,
+    "sha": "a16f548acdcc04cac6b1000711c48c8121ec72f2"
+  },
+  {
+    "path": "dist/data/sequences/26.json",
+    "size": 223385,
+    "sha": "cb738bdc83bed85ad9a6481acf989d0a9af106f1"
+  },
+  {
+    "path": "dist/data/sequences/27.json",
+    "size": 249093,
+    "sha": "008395c4ee28833f15f5237a2030e2d6046f82ab"
+  },
+  {
+    "path": "dist/data/sequences/28.json",
+    "size": 260933,
+    "sha": "2d10d34c8d5a0d81cdab2e486f9cb6c963623954"
+  },
+  {
+    "path": "dist/data/sequences/29.json",
+    "size": 225689,
+    "sha": "95a91afb453ef0b1e03e0a6c29397048047a8187"
+  },
+  {
+    "path": "dist/data/sequences/2a.json",
+    "size": 242263,
+    "sha": "cd49d459d2bd78ffe3101e5a06e35edf1d4ba46b"
+  },
+  {
+    "path": "dist/data/sequences/2b.json",
+    "size": 256255,
+    "sha": "6b99ac59491f1ab1e33145e6b26691361fdcecf5"
+  },
+  {
+    "path": "dist/data/sequences/2c.json",
+    "size": 238683,
+    "sha": "03123af5cee575f2a31796c57997872d4a358cc1"
+  },
+  {
+    "path": "dist/data/sequences/2d.json",
+    "size": 243233,
+    "sha": "413b95d66d383f24013848f269af80f17f1915af"
+  },
+  {
+    "path": "dist/data/sequences/2e.json",
+    "size": 232867,
+    "sha": "da4da3825dc907cd13c0013bec57149c4de1aab3"
+  },
+  {
+    "path": "dist/data/sequences/2f.json",
+    "size": 237368,
+    "sha": "59c4c4474a2524667c7501ee68d84020bfce300f"
+  },
+  {
+    "path": "dist/data/sequences/30.json",
+    "size": 248225,
+    "sha": "ee438dac9f747d074526ea1dfa69cbc9cc79842b"
+  },
+  {
+    "path": "dist/data/sequences/31.json",
+    "size": 236896,
+    "sha": "a82816a7d728b1aa0ba94170011a945bf78d9434"
+  },
+  {
+    "path": "dist/data/sequences/32.json",
+    "size": 211301,
+    "sha": "bf8ffa383eb4df252e1563b1594213d2b874c277"
+  },
+  {
+    "path": "dist/data/sequences/33.json",
+    "size": 246832,
+    "sha": "98c5b5c1ca533bb52ee914c95be6fca5719b5c5a"
+  },
+  {
+    "path": "dist/data/sequences/34.json",
+    "size": 247748,
+    "sha": "ab41cde01ec0f1390d31df1c23ab514534bbad0b"
+  },
+  {
+    "path": "dist/data/sequences/35.json",
+    "size": 234969,
+    "sha": "cf38075a698bc0b963c26197ed2dcb7ae98e79e5"
+  },
+  {
+    "path": "dist/data/sequences/36.json",
+    "size": 248563,
+    "sha": "1bc3816586e41f5aaa64d69253fab69aeb158a64"
+  },
+  {
+    "path": "dist/data/sequences/37.json",
+    "size": 226631,
+    "sha": "8a24915e8d7de117a2d45efd0c84bfb15733c90a"
+  },
+  {
+    "path": "dist/data/sequences/38.json",
+    "size": 230566,
+    "sha": "7aaa05678478f4bc5c371f372ace24b1e1b51c74"
+  },
+  {
+    "path": "dist/data/sequences/39.json",
+    "size": 231686,
+    "sha": "5fc07a7670a6fd6af3f572e504906f8dad0a8374"
+  },
+  {
+    "path": "dist/data/sequences/3a.json",
+    "size": 260736,
+    "sha": "305a7fa0a85f417deae8e447e3d6cf02e1e571af"
+  },
+  {
+    "path": "dist/data/sequences/3b.json",
+    "size": 244230,
+    "sha": "dc57b12326804be1bfb554a6ae53369c414b55ce"
+  },
+  {
+    "path": "dist/data/sequences/3c.json",
+    "size": 247080,
+    "sha": "1e80ce3772588b844e4c2c751dea1d33ac549aa5"
+  },
+  {
+    "path": "dist/data/sequences/3d.json",
+    "size": 227057,
+    "sha": "6b6d92f1ae397d9876cef407ffec27aeac8f0fa5"
+  },
+  {
+    "path": "dist/data/sequences/3e.json",
+    "size": 259453,
+    "sha": "dd6df191766af7eff127388feb825d752fabc7f6"
+  },
+  {
+    "path": "dist/data/sequences/3f.json",
+    "size": 249635,
+    "sha": "000a4e67666338c293d9123d231269da0dcb9b46"
+  },
+  {
+    "path": "dist/data/validation.json",
+    "size": 3544,
+    "sha": "cbf4d8d37152309b7d9a42eb639edb9214023664"
+  },
+  {
+    "path": "dist/domains.css",
+    "size": 10650,
+    "sha": "02765e99a89a492a0382463e39b7d5ffe452bf67"
+  },
+  {
+    "path": "dist/domains.js",
+    "size": 27921,
+    "sha": "aa70b02cdea7899d1f3993314aa53a9adf44fcff"
+  },
+  {
+    "path": "dist/downloads/ANISEED_RefSeq_exact_sequence_matches.json",
+    "size": 26586,
+    "sha": "8a52114f145154e80f2e04e39db6411b43aa0b8c"
+  },
+  {
+    "path": "dist/downloads/Botryllus_ANISEED_Botznik2013.fasta",
+    "size": 15289285,
+    "sha": "3543ac010884fab51fffb9e8b492ef278718e55d"
+  },
+  {
+    "path": "dist/downloads/GCF_051294905.1_Bs_hap1_protein.faa.gz",
+    "size": 7110142,
+    "sha": "c6d988b45aeb30f61b13bf327f525736327f6d4e"
+  },
+  {
+    "path": "dist/downloads/proteomics2024-supplements.zip",
+    "size": 16907094,
+    "sha": "0e8c8456a178dd5943f44eb77769b08c3c8a2f73"
+  },
+  {
+    "path": "dist/downloads/proteomics2025-supplements.zip",
+    "size": 207052,
+    "sha": "75137d9919409aa910e907d33a99f0b6fff2173a"
+  },
+  {
+    "path": "dist/downloads/raw_file_inventory.json",
+    "size": 57661,
+    "sha": "c5a03cc9b9538cbae4941bcf87056befea7a29a4"
+  },
+  {
+    "path": "dist/enhancements.css",
+    "size": 3624,
+    "sha": "644d77e89a6424f3a0f913d2c6c0ce34820e4d3a"
+  },
+  {
+    "path": "dist/help.css",
+    "size": 1775,
+    "sha": "e476cab347830892abf917b01271c95e570eddd6"
+  },
+  {
+    "path": "dist/help.js",
+    "size": 8348,
+    "sha": "04bc039609d72a7ebd6443731998af4cebbfda7a"
+  },
+  {
+    "path": "dist/i18n-sources.js",
+    "size": 43046,
+    "sha": "d6ab816e63e84e44f1e96af104c0bd999ef498eb"
+  },
+  {
+    "path": "dist/i18n.js",
+    "size": 57791,
+    "sha": "0a52bec35c783a67fcbc729009718ed43f7e79e0"
+  },
+  {
+    "path": "dist/index.html",
+    "size": 18417,
+    "sha": "5b029f68697f11717fc026ce283c7bd91e79a82a"
+  },
+  {
+    "path": "dist/marine.css",
+    "size": 9957,
+    "sha": "2fc6e59d50c179d3b403db319547a947b76bccc3"
+  },
+  {
+    "path": "dist/peptide-sharing.js",
+    "size": 11278,
+    "sha": "a98b58c429526924a38848f6a73e899b64303317"
+  },
+  {
+    "path": "dist/peptides.css",
+    "size": 9784,
+    "sha": "442daf6c6c3a503b07b77d3e73022db2136bbd10"
+  },
+  {
+    "path": "dist/peptides.js",
+    "size": 19875,
+    "sha": "3bc0338ac9a94d407a916f6958e9170fc16545bf"
+  },
+  {
+    "path": "dist/polish.css",
+    "size": 27756,
+    "sha": "b8ca587e0574815bef3396769c1b37a845f5a5db"
+  },
+  {
+    "path": "dist/publication-plot.css",
+    "size": 2373,
+    "sha": "815215db465fefc09c5d27997d9e1cfb7005e05b"
+  },
+  {
+    "path": "dist/publication-plot.js",
+    "size": 16610,
+    "sha": "dd69bb8039c9c6090ec63ee447b5fb3a0548c14f"
+  },
+  {
+    "path": "dist/specimen.css",
+    "size": 3595,
+    "sha": "e71a543e6160f929e9a1e6795a6dfb15f090fa0b"
+  },
+  {
+    "path": "dist/specimen.html",
+    "size": 4091,
+    "sha": "801a69e4016c946d0e5858617210d4c638298de0"
+  },
+  {
+    "path": "dist/study-design.css",
+    "size": 4749,
+    "sha": "7aacda00cd707754eed9df9578c7de9096043b16"
+  },
+  {
+    "path": "dist/study-design.js",
+    "size": 6095,
+    "sha": "282eb432b7a4cac924f0f2389eb5e778cc983b6b"
+  },
+  {
+    "path": "dist/styles.css",
+    "size": 60608,
+    "sha": "2177267d1ff6860e3ff8188923f6709a485ef9d0"
+  },
+  {
+    "path": "dist/vendor/blast/EMSCRIPTEN-LICENSE.txt",
+    "size": 5093,
+    "sha": "70cabe388d27da221bd769c50b427a35354f4f1d"
+  },
+  {
+    "path": "dist/vendor/blast/NCBI-LICENSE.txt",
+    "size": 8212,
+    "sha": "64d7aa8a7de06e89aafed7e1a7b1a4afac8afb24"
+  },
+  {
+    "path": "dist/vendor/blast/NOTICE.txt",
+    "size": 1755,
+    "sha": "3930153abb2e819701e1740fbcc79bd26a443ae2"
+  },
+  {
+    "path": "dist/vendor/blast/blastp.js",
+    "size": 77942,
+    "sha": "ce8f11f4cf43dc956948dce6c7e69ac2a64067be"
+  },
+  {
+    "path": "dist/vendor/blast/blastp.wasm",
+    "size": 7437789,
+    "sha": "51f2c290b6985007b8251648bcc4f5dc3d0321f2"
+  },
+  {
+    "path": "dist/vendor/blast/integration-checks.json",
+    "size": 1560,
+    "sha": "e1cb21817cd0066a3a2283de60218a70b67f6a37"
+  },
+  {
+    "path": "dist/vendor/blast/parity-checks.json",
+    "size": 500,
+    "sha": "ac8db9725e8ef10b9aaacb9764bca7d593a8044e"
+  },
+  {
+    "path": "dist/vendor/blast/provenance.json",
+    "size": 1506,
+    "sha": "0f8799d1dfe31248919191a7a644feea3c4e66b4"
+  },
+  {
+    "path": "dist/workspace.css",
+    "size": 3100,
+    "sha": "4ebea4587800e63e780a1a21e41849b6a8b4ff44"
+  },
+  {
+    "path": "dist/workspace.js",
+    "size": 20945,
+    "sha": "79d7a78bae8d4b0998d660cf6c175057071b10b9"
+  }
+]

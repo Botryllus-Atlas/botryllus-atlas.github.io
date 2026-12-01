@@ -1,0 +1,24 @@
+# Botryllus Atlas data contract
+
+Static scientific search tool. Chinese UI, English protein names with Chinese role labels. All data are already published; no new wet-lab experiments. Root generates JSON and owns hosting. Frontend writes only dist/index.html, dist/styles.css, dist/app.js. No build/dependencies required.
+
+Files relative to dist:
+- data/manifest.json: {version,generatedAt,organism,stats:{reference,identified,quantified,samples,hneProteins,hneSites},groups:[{id,label,n,color}],samples:[{id,group}],comparisons:[{id,label,numerator,denominator}],sources:[{id,title,year,doi,url,description}],downloads:[{label,url,description}],notes:[string]}. Samples order matches arrays.
+- data/proteins.json: all 46519 indexed records [{id,shortId,name,length,evidence,tags,aliases,seqShard,homolog:{id,description,similarity},discovery:{peptides,spectra}|null,referenceMatch:[{id,description}],note?}]. evidence one of quantified,identified,reference. tags machine values: recognition,adhesion,junction,membrane,cytoskeleton,ecm,metabolism,immune,uncharacterized. They are annotation-based browse tags, not experimentally established fusion function. Aliases include Chinese synonyms.
+- data/quant.json: object keyed by full id => {comparisons:{CW:{fc,q,p,log2fc,call,row},CT:{...},TW:{...}},abundance:[44 numeric/null values],sourceRows:{S2:{CW,CT,TW},S3}}. call up/down/none uses author criteria; main q corrected, don't use raw p for significance. Abundance source S3 author-processed relative protein abundance, not absolute concentrations. Plot log2 values if helpful, exclude missing and nonpositive from log; don't fabricate zero. Source sample values remain exportable.
+- data/sequences/00.json through 3f.json: objects full id=>AA sequence. Fetch record.seqShard+'.json'. Primary is study-matched ANISEED Botznik2013 sequences; ALL deposited 3426+60 sequences validated identical. Protein FASTA export must full ids, provenance header.
+- data/hne.json: {available:boolean,notes:[],byProtein:{id:{sites:[{position,residue,peptide,score,modified?,...}],quant:[{site,label,ratios?:{C,W,T},comparisons?:{CW:{fc,p,significant},CT:...,TW:...},...}]}}}. Keep flexible and defensive pending exact HNE tables. No inventing absent fields. HNE ratios never equal absolute site occupancy and HNE p not BH corrected unless data says so.
+- data/curated.json: [{title,query,ids,description}] quick topic searches, core allorecognition annotations and caveats.
+
+Required UI:
+1. Polished responsive research workbench, top header brand Botryllus Atlas, counts, prominent search names/IDs/Chinese aliases; default quantified evidence, toggles all/reference/identified/quantified; filters category, contrast CW/CT/TW, significant up/down (author definition q<.05 and >=2 fold); sortable table with paging instead of 46k DOM rows.
+2. A result opens detail pane/modal (deep link hash protein ID) with Chinese explanation of evidence, comparison cards (FC/q/status), ALL44-sample distribution chart by group using exact abundance values and hover values, sample data download CSV. Detail source rows/DOIs accessible. Crucially unknown annotation, no quant, not identified, no significant difference are distinct states.
+3. Sequence tab: length, numbered AA sequence, copy/download FASTA, substring find within sequence, version/provenance. Optional currentRefSeq exact matches not silent replacements.
+4. Protein comparison shortlist up to4; localStorage saved favorites optional label on-device; export filtered results CSV with q and provenance; full dataset downloads from manifest. No fake AI chatbot.
+5. Volcano view of full3426 current contrast x=log2FC y=-log10 corrected q, canvas/SVG interactive point selection and zoom-safe clipping disclosed if used. Search-selected protein highlight. Clearly mark fold+q cutoffs. Can be a separate workspace tab.
+6. Data & sources view with what downloaded vs raw instrumentation remotely linked, studies share same44samples, C/W/T definitions, collection2022 vs acquisition2023, blastogenesis caveat, HNE method differences, source versions and count completeness.
+7. If HNE dataset unavailable show specific pending/unavailable instead of invented result. Enrichment/GO not claim inferred tags are verified function.
+
+Visual: restrained sea-green/ink on warm-white, excellent typography, fine dividers, small meaningful charts. Mobile first useful functionality. Professional but approachable; avoid sales landing-page hero and generic gradients. Substantial working tools, no decorative buttons. No CDN required, no external APIs in runtime.
+
+Download files will be under downloads/. Full processed research archive URL supplied manifest when ready. Root will manage data packaging and provenance validation. Frontend may inspect schema/data as generated; don't edit data.
