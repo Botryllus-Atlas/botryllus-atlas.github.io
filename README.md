@@ -84,4 +84,4 @@ These test scripts use the supplied data and browser-independent harnesses. Visu
 
 ## Attribution and reuse
 
-Publications, figures, datasets, database annotations, and vendored software retain their original licenses and notices; this repository does not replace them with one blanket license. See the source manifests, original publications, and `dist/vendor/` notices before redistributing individual components. The Site's access configuration and GitHub repository visibility are separate settings.
+Publications, figures, datasets, database annotations, and vendored software retain their original licenses and notices; this repository does not replace them with one blanket license. See the source manifests, original publications, and `dist/vendor/` notices before redistributing individual components.
