@@ -8,6 +8,10 @@ The website uses the broader name **Botryllid Atlas**. The existing `Botryllus-A
 
 **Anatomy guide:** https://botryllus-atlas.github.io/anatomy/ — 14 topics, 22 complete published figures, 35 focused views, and English/Chinese explanations. The guide includes 24 selected references and 16 supplied Buki paper PDFs. Each figure identifies its species and source; molecular or cell identities are not inferred solely from appearance.
 
+**[Inside Botryllus](https://botryllus-atlas.github.io/inside/)** opens in a separate tab from the atlas. Follow a vessel to an ampulla, compare two generations of buds with a [published figure](https://botryllus-atlas.github.io/inside/#bud-or-ampulla), or explore the observations behind fusion and rejection. English and Chinese are available. The colony drawing is schematic. Original figure credits and licenses are under **Methods & sources**.
+
+The [reference comparison](https://botryllus-atlas.github.io/inside/#genomes) reuses the spectra from nine PXD043046 colonies with matched search settings. The updated reference yielded more distinct peptides in each comparison. Of 339 discovery candidates, 113 met the selected peptide-pair recurrence rule in the same study. These are exploratory results. There is no calibrated gene-level false discovery rate for this screen. RNA detection in a separate study can suggest where to look for a protein. Its location and role in fusion remain open questions.
+
 **Version 1.0:** https://botryllus-atlas.github.io/v1/ remains available as an unchanged snapshot. Its original source is preserved on the `release/v1.0` branch at commit `e8c92f0dbbbd2c760f60d235054dd300e2d8917a`.
 
 The proteomics workspace supports English, Chinese, and Hebrew; the anatomy guide supports English and Chinese. The published website is publicly accessible. This is a personal research tool, not an official laboratory website.

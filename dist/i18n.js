@@ -3,6 +3,7 @@
   'use strict';
   const entries = [
     ['解剖指南','Anatomy guide','מדריך אנטומיה'],
+    ['走进星海鞘','Inside Botryllus','בתוך הבוטרילוס'],
     ['Buki 论文中的群体照片','Colony photograph from Buki’s paper','צילום מושבה ממאמר של בוקי'],
     ['Baruch Rinkevich，2025，Figure 4c：两个相容幼年群体形成嵌合体两周后的照片。点击右下角出处查看原图。','Baruch Rinkevich, 2025, Figure 4c: two compatible juvenile colonies, photographed two weeks after chimera formation. Select the credit in the lower-right corner to view the original figure.','Baruch Rinkevich, 2025, איור 4c: צילום של שתי מושבות צעירות תואמות, שבועיים לאחר יצירת כימרה. לחצו על ציון המקור בפינה הימנית התחתונה כדי להציג את האיור המקורי.'],
     ['两个相容幼年群体形成嵌合体两周后的照片。','Two compatible juvenile colonies, photographed two weeks after chimera formation.','צילום של שתי מושבות צעירות תואמות, שבועיים לאחר יצירת כימרה.'],
