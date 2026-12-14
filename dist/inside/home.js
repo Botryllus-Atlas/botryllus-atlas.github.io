@@ -16,11 +16,11 @@ function home(){
  <section class="wrap chapter"><div class="spread"><div class="teaser"><div class="eyebrow">${T('Published observations','文献观察')}</div><h2>${T('What happens when two colonies meet?','当两个群体相遇时，会发生什么？')}</h2>
  <p>${T('Blood vessels end in small swellings called ampullae, just inside the clear tunic. When two colonies meet here, their vessels can join. A rejection reaction can instead leave a dark spot at the boundary.','在群体边缘的透明被囊内，血管末端膨大成壶腹。两个群体的壶腹接触后，有时血管会接通，有时接触面会留下深色斑点。')}</p>${go('contact',T('Compare the two outcomes','比较两种结果'),'btn')}</div>
  <figure><button class="photo" data-act="photo:3"><img src="art/immune1200.png" alt="${gallery()[3][5]}">${icon('zoom')}</button><figcaption>${credit(3)}</figcaption></figure></div></section>
- <section class="tint"><div class="wrap chapter"><div class="eyebrow">${T('Our reanalysis · 44 colonies','我们的再分析 · 44 个群体')}</div><h2>${T('What did the new reference reveal?','新版参考库让我们看到了什么？')}</h2><p class="prose">${T('The same spectra yielded more distinct peptides with the 2025 protein reference in all nine colonies we compared. Pooling those colonies, we found 56,113 distinct peptides, up from 42,149.','对 9 个群体的同一批质谱数据分别检索两个蛋白质库，每个群体用 2025 版都能匹配到更多不同肽段。合并去重后，肽段数从 42,149 条增加到 56,113 条。')}</p>
- <p class="prose">${T('We started with 339 candidate genes in one colony. For 113, signals from the same two peptides recurred in two further screens within this study. That supports parts of the predicted sequences. The study did not test fusion.','从一个群体筛出的 339 个候选基因中，有 113 个在同一研究的两轮后续筛查中都重复检出了同一对肽段的信号。这为部分预测序列提供了支持。原研究没有检验融合过程。')}</p>
+ <section class="tint"><div class="wrap chapter"><div class="eyebrow">${T('Public data reanalysis · 44 colonies','公开数据再分析 · 44 个群体')}</div><h2>${T('What did the new reference reveal?','换用新版参考库后，结果有何变化？')}</h2>${proteomicsCredit()}<p class="prose">${T('The atlas compared the same spectra against two protein references. In all nine colonies, the 2025 reference yielded more distinct peptides. Across the nine colonies, the total rose from 42,149 to 56,113.','对 9 个群体的同一批质谱数据分别检索两个蛋白质库，每个群体用 2025 版都能匹配到更多不同肽段。合并去重后，肽段数从 42,149 条增加到 56,113 条。')}</p>
+ <p class="prose">${T('The reanalysis identified 339 candidate genes in one colony. For 113, the same two peptide signals recurred in two further screens of the published data. This supports parts of the predicted sequences. The original study did not test fusion.','本图谱对公开数据进行再分析，从一个群体中筛出 339 个候选基因。其中，有 113 个在同一研究的两轮后续筛查中都重复检出了同一对肽段的信号。这为部分预测序列提供了支持。原研究没有检验融合过程。')}</p>
  <div class="bar">${go('genomes',T('Compare the references','比较新旧参考库'),'btn')}${btn('filter:pass',T('Explore the 113 candidates','查看 113 个候选基因'),'outline')}</div>
  <div class="study"><div class="eyebrow">${T('Working hypotheses','待验证的假设')}</div><h2>${T('Where would you look first?','先从哪些细胞找起？')}</h2>
- <p class="prose">${T('These bars show how often cells contained the corresponding RNA in a separate study. Select a gene to see what supports each idea and where the evidence is weak.','下图显示另一项研究中不同细胞的 RNA 检出率。点击基因，查看哪些观察支持假设，哪些地方还存在疑问。')}</p>
+ <p class="prose">${T('The bars show RNA detection rates calculated from a separate single-cell study. Select a gene to explore the evidence for each hypothesis.','下图的 RNA 检出率根据另一项单细胞研究的数据计算。点击基因，查看各项假设的依据。')} ${cellAtlasSource()}</p>
  <div class="stories">${[64,72,16].map((id,i)=>spotlight(id,[0,3,0][i])).join('')}</div><div class="bar">${btn('filter:review',T('All featured genes','所有重点基因'),'btn')}${btn('filter:all',T('All 339 candidates','全部 339 个候选基因'),'outline')}</div></div></div></section>`
 }
 function spotlight(n,k){
@@ -42,13 +42,13 @@ function parts(){return [
  'Trace one branch toward the colony edge.','沿着血管分支一直看到群体边缘。',
  'In this atlas, g19960 RNA was more common in the vessel lining than in pooled bud epidermis. Some bud cells also showed a strong signal.','血管壁细胞的 g19960 RNA 检出率高于合并后的芽体表皮。有一群芽体细胞的检出率也很高。'],
  ['Blood cells','血细胞',864,657,1020,977,'M864 657 L978 977 H1003',0,2,[72,5,53],
- 'Many different cells circulate through the vessels. Some collect where two colonies meet. A cell’s appearance alone rarely tells us which proteins it makes.','血管中有多种血细胞。有些会聚集在两个群体接触的地方。仅凭外观通常无法判断细胞合成了哪些蛋白质。',
+ 'Many different cells circulate through the vessels. Some collect where two colonies meet. Appearance alone rarely reveals which proteins a cell makes.','血管中有多种血细胞。有些会聚集在两个群体接触的地方。仅凭外观通常无法判断细胞合成了哪些蛋白质。',
  'The dots represent blood cells. See the electron micrograph for real examples.','小点代表血细胞。可对照电镜图观察真实细胞。',
  'g2811 and g16907 point to two different blood-cell groups. A third group is provisionally identified as morula cells.','g2811 和 g16907 分别指向两个不同的血细胞群。另有一群细胞被初步标注为桑椹细胞。'],
  ['Ampullae','壶腹',327,260,166,82,'M327 260 L225 82 H184',1,1,[64],
  'Ampullae are the closed, swollen ends of blood vessels. They lie inside the clear, jelly-like tunic at the colony margin. The tunic fills the spaces between the tips and continues just beyond them.','壶腹是群体边缘血管膨大的盲端，埋在透明的胶状被囊中。被囊填充壶腹之间的空隙，并一直延伸到壶腹顶端外侧。',
  'Follow the smooth outer edge of the tunic above the row of ampullae.','沿着这排壶腹向外看，可以看到被囊连续的外缘。',
- 'The RNA data group vascular cells together. We cannot tell whether the g19960 protein is present at the tips.','RNA 数据把血管细胞归为一类，无法判断壶腹顶端是否存在 g19960 蛋白。']
+ 'The RNA data group vascular cells together. They cannot establish whether the g19960 protein occurs at the tips.','RNA 数据把血管细胞归为一类，无法判断壶腹顶端是否存在 g19960 蛋白。']
  ].map(([en,cn,x,y,l,t,path,right,photo,ids,s,z,a,b,c,d])=>({title:T(en,cn),x,y,l,t,path,right,photo,ids,text:T(s,z),look:T(a,b),note:T(c,d)}))}
 function plate(){
  const pts=[[1307,174],[226,911],[1260,793],[941,875],[264,150]];
@@ -79,7 +79,7 @@ function structureDetail(i,a){
 }
 
 function evidenceTag(k){
- const label={pub:T('Published anatomy','文献中的解剖结构'),obs:T('Our observations','我们的观察'),idea:T('Hypothesis','待验证的假设'),limit:T('Limitations & alternatives','局限与其他解释'),fig:T('Published figure','论文原图'),diagram:T('Atlas drawing','图谱示意图')};
+ const label={pub:T('Published anatomy','文献中的解剖结构'),obs:T('Atlas reanalysis','图谱再分析'),idea:T('Hypothesis','待验证的假设'),limit:T('Limitations & alternatives','局限与其他解释'),fig:T('Published figure','论文原图'),diagram:T('Atlas drawing','图谱示意图')};
  return `<span class="source-label ${k}">${label[k]}</span>`
 }
 function field(i){
@@ -98,7 +98,7 @@ function field(i){
  <figcaption>${T('Detail of panel a, photograph with drawings.','图 a 局部，照片上叠加了解剖示意。')} ${credit(4)}</figcaption></figure></div>
  <div class="anatomy-key">${legend.map(([ab,name,what])=>`<div><strong><b>${ab}</b> ${name}</strong>${what}</div>`).join('')}</div>`;
  const anatomy=`<div>${evidenceTag('pub')}<h3>${a.title}</h3><p>${a.text}</p><div class="note">${credit(a.photo)}</div></div>`;
- const notes=`<div>${evidenceTag('obs')}<p>${a.note}</p><div class="stack">${a.ids.map(id=>bar(id)).join('')}</div></div>`;
+ const notes=`<div>${evidenceTag('obs')}<p>${a.note}</p><p class="note">${T('Single-cell data','单细胞数据')} · ${cellAtlasSource()}</p><div class="stack">${a.ids.map(id=>bar(id)).join('')}</div></div>`;
  const detail=`<div>${evidenceTag('diagram')}${structureDetail(i,a)}<p class="note">${a.look}</p>${btn('photo:'+a.photo,icon('scope')+T('See published figure','查看论文原图'),'outline')}</div>`;
  const content=pair?comparison+`<div class="partgrid">${anatomy}${notes}</div>`:`<div class="partgrid">${detail}<div>${anatomy}<div class="after-note">${notes}</div></div></div>`;
  pop('part:'+i,T('Colony anatomy','群体解剖'),tabs+content+`<div class="bar end">${i===4?go('contact',T('Explore colony contact','了解群体接触'),'btn'):btn('part:'+(i+1),T('Next · ','下一处 · ')+parts()[i+1].title)}</div>`,'wide')

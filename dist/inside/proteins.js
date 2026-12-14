@@ -32,9 +32,9 @@ function getList(){
 function pickOpt(opts,k){return Object.entries(opts).map(([v,s])=>`<option value="${v}" ${filter[k]===v?'selected':''}>${s}</option>`).join('')}
 function browse(){
  return `<section class="wrap chapter page searchpage">
- <div class="eyebrow">${T('Protein explorer','蛋白质检索')}</div>
- <div class="bar spreadBar"><h1>${T('339 candidate proteins','339 个候选蛋白')}</h1>${btn('method',icon('book')+T('Read the methods','查看分析方法'),'plain')}</div>
- <p class="prose">${T('Choose a gene to see its predicted domains, peptide locations and RNA patterns. Save a shortlist on this device with the bookmark icon.','选择基因，查看预测结构域、肽段位置和 RNA 分布。点击书签，可在此设备上收藏感兴趣的基因。')}</p>
+ <div class="eyebrow">${T('Protein explorer · Atlas reanalysis','蛋白质检索 · 图谱再分析')}</div>
+ <div class="bar spreadBar"><h1>${T('339 candidate proteins','339 个候选蛋白')}</h1>${btn('method',icon('book')+T('Read the methods','查看分析方法'),'plain')}</div>${proteomicsCredit()}
+ <p class="prose">${T('The atlas identified these candidates by searching published spectra against the 2025 reference. Select a gene to see its predicted domains, peptides and RNA patterns. Bookmarks stay on this device.','本图谱将公开质谱数据与 2025 版参考库比对，筛选出这些候选蛋白。选择基因可查看预测结构域、肽段和 RNA 分布。书签保存在本设备上。')}</p>
  <div class="filters"><label class="inputwrap">${icon('lens')}<input type="search" autocapitalize="off" id="query" value="${safe(filter.q)}" placeholder="${T('Gene, name, domain or peptide','基因、注释、结构域或肽段')}" aria-label="${T('Search','搜索')}"></label>
  <select id="pick" aria-label="${T('Show','筛选')}">${pickOpt({all:T('All candidates','所有候选'),keep:T('Bookmarks','收藏'),review:T('Featured genes','重点基因'),pass:T('DIA in 2+ colonies','DIA ≥ 2 个群体'),ten:T('DIA in 10+ colonies','DIA ≥ 10 个群体'),dda:T('Repeated DDA pair','DDA 重复检出肽对'),none:T('No fixed DDA pair','无固定 DDA 肽对'),vess:T('RNA peak · vessel lining','RNA 差异最大 · 血管壁'),blood:T('RNA peak · blood cells','RNA 差异最大 · 血细胞'),bud:T('RNA peak · bud epidermis','RNA 差异最大 · 芽体表皮'),inj:T('Injury RNA match','有损伤 RNA 匹配')},'pick')}</select>
  <select id="sort" aria-label="${T('Sort','排序')}">${[['guide',T('Featured first','重点优先')],['rank',T('Original T15 order','T15 原始顺序')],['dia',T('Most DIA colonies','DIA 群体数')],['dda',T('Most DDA colonies','DDA 群体数')],['size',T('Longest protein','蛋白长度')],...cellNames().map((v,i)=>[String(i),T('RNA gap · ','RNA 差值 · ')+v])].map(([k,s])=>`<option value="${k}" ${filter.sort===k?'selected':''}>${s}</option>`).join('')}</select></div>
@@ -68,7 +68,7 @@ function pairText(r){return !r.DDA_A?T('No single peptide pair recurred in two o
  <div class="peps">${[r.DDA_A,r.DDA_B].map(p=>`<div class="pairrow"><code>${p}</code>${btn('peptide:'+p,icon('copy',16)+T('Copy','复制'),'plain')}</div>`).join('')}</div>
  <div class="tiles">${holdouts.map(s=>`<span class="${r.DIA_34_colonies.split(',').includes(s)?'hit':''}">${s}${r.DIA_34_colonies.split(',').includes(s)?' ✓':''}</span>`).join('')}</div>
  <p class="note">${T('✓ Both signals passed. Gray means the pair did not meet the screen threshold. C and W are laboratory and field colonies from Santa Barbara. T are field colonies from Washington.','✓ 表示两条信号均通过，灰色表示未达到筛查标准。C 和 W 分别来自圣巴巴拉的实验室和野外群体，T 来自华盛顿州野外群体。')}</p>
- <details><summary>${T('DDA colonies and alternative checks','DDA 群体及其他核查')}</summary><p>DDA · ${r.DDA_ids.replaceAll(',',', ')}</p>${+r.top_ties>1?`<p>${T('Tied DDA pairs','DDA 并列肽对')} · ${r.top_ties}. ${T('DIA range','DIA 范围')} · ${r.tie_min}–${r.tie_max} / 34. ${T('We favored non-nested pairs, then used alphabetical order.','优先选择非嵌套肽对，再按字母排序。')}</p>`:''}
+ <details><summary>${T('DDA colonies and alternative checks','DDA 群体及其他核查')}</summary><p>DDA · ${r.DDA_ids.replaceAll(',',', ')}</p>${+r.top_ties>1?`<p>${T('Tied DDA pairs','DDA 并列肽对')} · ${r.top_ties}. ${T('DIA range','DIA 范围')} · ${r.tie_min}–${r.tie_max} / 34. ${T('Non-nested pairs took priority. Alphabetical order resolved remaining ties.','优先选择非嵌套肽对，再按字母排序。')}</p>`:''}
  <p>${T('Other records containing both exact sequences','包含两条完全相同肽段的其他记录')}</p>
  <p class="note">RefSeq · ${r.match[0].split(',').join(', ')||T('No pair found','未找到肽对')}<br>GSE193805 · ${r.match[1].split(',').join(', ')||T('No pair found','未找到肽对')}</p>
  ${r.conserved_A?`<p>${T('A separate conserved peptide pair in the older Skyline data','旧版 Skyline 数据中另一对保守肽段')} · <code>${r.conserved_A}</code> / <code>${r.conserved_B}</code>. ${T('All four signals together','四条信号共同检出')} · ${r.both_types_same_colonies_34}/34.</p>`:''}</details>`}
@@ -77,27 +77,27 @@ function gene(n){
  pop('gene:'+n,T('Protein evidence','蛋白质证据'),`<div class="bar spreadBar"><span class="kicker">${r.id}</span>${pinButton(n)}</div><h2>${safe(nm(r))}</h2>
  <p class="note">${zh?safe(r.name)+' · ':''}${zh?methodLabel(r.basis):r.basis} · ${r.transcript} · ${r.seq.length} aa</p>${interpretation(r)}
  <h3>${T('Where was RNA detected?','哪些细胞中检出了 RNA？')}</h3>
- <p class="note">${T('Each bar shows the percentage of cells with detectable RNA in a separate study, after matching for detection depth. The protein itself may be elsewhere.','另一项单细胞研究中匹配后的 RNA 检出率，不能确定蛋白质位置。')}</p>
+ <p class="note">${T('The bars show RNA detection rates calculated after matching cells by detection depth. The protein itself may be elsewhere.','下图根据单细胞数据匹配检出深度后计算 RNA 检出率，不能确定蛋白质位置。')} ${cellAtlasSource()}</p>
  <div class="plots">${r.cell.map(a=>`<div>${twobars(a)}<small>${T('Higher in','前者检出率较高的样本数')} ${a[2]}/${a[3]} ${T('samples','')}</small></div>`).join('')}</div>
  ${subgroup(r)}
- <h3>${T('Do both peptides reappear?','两条肽段能否重复检出？')}</h3>${pairText(r)}${discoveryCheck(r)}
+ <h3>${T('Do both peptides reappear?','两条肽段能否重复检出？')}</h3>${proteomicsCredit()}${pairText(r)}${discoveryCheck(r)}
  <h3>${T('Protein sequence and domains','蛋白质序列与结构域')}</h3>${domains(r)}
  <details><summary>${T('Amino acid sequence','氨基酸序列')}</summary><code class="seq">${r.seq}</code></details>
  <div class="bar smallgap">${btn('copy:'+n,icon('copy',16)+T('Copy FASTA','复制 FASTA'),'outline compact')}${btn('download:'+n,icon('save',16)+'FASTA','outline compact')}${btn('align:'+n,T('Find similar proteins','寻找相似蛋白'),'outline compact')}</div>
- ${r.inj?`<details><summary>${T('RNA after injury','损伤后 RNA 变化')}</summary><p>${T('RNA change relative to immediately after surgery. This comparison did not involve colony contact.','与术后即刻相比的 RNA 变化。此实验未涉及群体接触。')}</p><p><code>${r.inj[0]}</code></p><table><tr><th>${T('Time','时间')}</th><th>log₂ FC</th><th>${T('Adjusted P','校正 P 值')}</th></tr>${r.inj.slice(1).map(([fc,p],i)=>`<tr><td>${[6,18,24][i]} h</td><td>${fc.toFixed(2)}</td><td>${p.toPrecision(3)}</td></tr>`).join('')}</table></details>`:''}
+ ${r.inj?`<details><summary>${T('RNA after injury','损伤后 RNA 变化')}</summary><p>${T('RNA change relative to immediately after surgery. This comparison did not involve colony contact.','与术后即刻相比的 RNA 变化。此实验未涉及群体接触。')} ${injurySource()} · ${external('https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193805','GSE193805')}</p><p><code>${r.inj[0]}</code></p><table><tr><th>${T('Time','时间')}</th><th>log₂ FC</th><th>${T('Adjusted P','校正 P 值')}</th></tr>${r.inj.slice(1).map(([fc,p],i)=>`<tr><td>${[6,18,24][i]} h</td><td>${fc.toFixed(2)}</td><td>${p.toPrecision(3)}</td></tr>`).join('')}</table></details>`:''}
  <p class="note">${T('Exploratory evidence. Protein location and any role in fusion remain unconfirmed.','探索性证据。蛋白质定位和在融合中的作用尚未证实。')}</p><div class="bar">${btn('method',T('Methods & sources','方法与来源'),'plain')}${r.refseq?external('https://www.ncbi.nlm.nih.gov/protein/'+r.refseq,T('RefSeq comparison','RefSeq 对照')+' · '+r.refseq):''}</div>`)
 }
 
 function reading(n){
  return ({
  64:[
- T('We detected RNA in 91.5% of vessel lining cells and 37.3% of pooled bud epidermis. The difference held in all eight atlas samples.','RNA 在血管壁细胞中的检出率为 91.5%，合并芽体表皮为 37.3%。8 个图谱样本中均是血管壁更高。'),
+ T('After matching, RNA detection averaged 91.5% in vessel lining cells and 37.3% in pooled bud epidermal cells. Detection was higher in vessel lining cells in all eight single-cell samples.','RNA 在血管壁细胞中的检出率为 91.5%，合并芽体表皮为 37.3%。8 个图谱样本中均是血管壁更高。'),
  T('g19960 could help identify cells lining the vessels.','g19960 有可能帮助辨认血管壁细胞。'),
- T('One bud group also reached 65.5%. Both tissues may share an epithelial feature. In T15, neither peptide cleared the separate DIA screen. We have no evidence placing the protein at ampulla tips or linking it to fusion.','一群芽体表皮细胞的检出率也达到 65.5%，可能反映两类上皮共有的特征。T15 的另一轮 DIA 筛查中两条肽段均未达标。现有证据无法把蛋白定位到壶腹顶端，也无法说明它参与融合。')],
+ T('One bud group also reached 65.5%. Both tissues may share an epithelial feature. In T15, neither peptide cleared the separate DIA screen. The data do not establish that the protein occurs at ampulla tips or contributes to fusion.','一群芽体表皮细胞的检出率也达到 65.5%，可能反映两类上皮共有的特征。T15 的另一轮 DIA 筛查中两条肽段均未达标。现有证据无法把蛋白定位到壶腹顶端，也无法说明它参与融合。')],
  72:[
  T('Group 34 had 74.6% RNA detection versus 5.5% in other blood cells. The difference held in all eight atlas samples.','第 34 簇血细胞的 RNA 检出率为 74.6%，其余血细胞为 5.5%。8 个样本中均有这一趋势。'),
  T('g2811 could help distinguish this blood cell population.','g2811 或可用于辨认这群血细胞。'),
- T('A temporary cell state could produce the same pattern. The cluster label tells us little about what the protein does.','暂时的细胞状态也可能造成这种分布。仅凭聚类标签无法推断蛋白功能。')],
+ T('A temporary cell state could produce the same pattern. The cluster label alone reveals little about protein function.','暂时的细胞状态也可能造成这种分布。仅凭聚类标签无法推断蛋白功能。')],
  5:[
  T('RNA detection was 60.7% in blood cell group 21 and 1.5% in other blood cells. The predicted protein contains a tyrosinase domain.','第 21 簇血细胞的 RNA 检出率为 60.7%，其余血细胞为 1.5%。预测蛋白含有酪氨酸酶结构域。'),
  T('g16907 may mark group 21 cells with a role in pigment chemistry.','g16907 可能标记一群与色素代谢有关的第 21 簇细胞。'),
@@ -138,13 +138,13 @@ function reading(n){
 }
 function interpretation(r){
  const read=reading(r.n);
- return read?`<div class="interpret">${read.map((s,i)=>`<section>${evidenceTag(['obs','idea','limit'][i])}<p>${s}</p></section>`).join('')}</div>`:`<div class="caution">${evidenceTag('obs')}<p>${T('These comparisons describe RNA detection and peptide evidence. We have not assigned a biological role from them.','下方数据描述 RNA 检出率和肽段证据。尚未据此确定生物学功能。')}</p></div>`
+ return read?`<div class="interpret">${read.map((s,i)=>`<section>${evidenceTag(['obs','idea','limit'][i])}<p>${s}</p></section>`).join('')}</div>`:`<div class="caution">${evidenceTag('obs')}<p>${T('These comparisons describe RNA detection and peptide evidence. The biological role remains unknown.','下方数据描述 RNA 检出率和肽段证据。尚未据此确定生物学功能。')}</p></div>`
 }
 
 
 function subgroup(r){
  return `<details class="subgroup" ${[16,64,103].includes(r.n)?'open':''}><summary>${T('Do the two bud groups tell the same story?','分开看两群芽体细胞，结果还一样吗？')}</summary>
- <p class="note">${T('We matched vascular cells to a different set of bud cells in each row. This changes the vessel percentage. The RNA samples come from a single genotype.','每一行都将血管壁细胞与不同范围的芽体表皮细胞重新匹配，因此血管壁的检出率也会改变。RNA 样本来自同一基因型。')}</p>
+ <p class="note">${T('Each row compares vascular cells with a different set of bud cells. Matching the groups changes the vessel percentage. The RNA samples come from a single genotype.','每一行都将血管壁细胞与不同范围的芽体表皮细胞重新匹配，因此血管壁的检出率也会改变。RNA 样本来自同一基因型。')}</p>
  <table><thead><tr><th>${T('Bud cells','芽体分组')}</th><th>${T('Vessel','血管壁')}</th><th>${T('Bud','芽体')}</th><th>${T('Vessel higher','血管壁较高')}</th></tr></thead>
  <tbody>${[r.cell[0],...r.sub].map(([v,b,h,s],i)=>`<tr><th scope="row">${[T('Pooled','合并'),T('Group 4','第 4 簇'),T('Group 32','第 32 簇')][i]}</th><td>${v.toFixed(1)}%</td><td>${b.toFixed(1)}%</td><td>${h}/${s}</td></tr>`).join('')}</tbody></table>
  <p class="note">${T('Last column counts samples with higher detection in the vessel lining out of all eligible samples. Only five had enough comparable cells for group 32.','末列为血管壁检出率较高的样本数与合格样本总数之比。只有 5 个样本有足够的第 32 簇细胞可供比较。')}</p></details>`

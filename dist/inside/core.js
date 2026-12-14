@@ -7,6 +7,10 @@ const T=(s,z)=>zh?z:s;
 const byN=n=>records.find(r=>r.n===+n), code=r=>r.id.split('.').at(-1),nm=r=>zh?r.cn:r.name;
 const external=(href,label,cls='')=>`<a class="${cls}" href="${safe(href)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 const doi=(id,label)=>external('https://doi.org/'+id,label);
+const proteomicsSource=()=>doi('10.1002/pmic.202300628',T('Kültz et al. (2024)','Kültz 等（2024）'))+' · '+external('https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD043046','PXD043046');
+const proteomicsCredit=()=>`<p class="note">${T('Original proteomics data','原始蛋白质组数据')} · ${proteomicsSource()}</p>`;
+const cellAtlasSource=()=>doi('10.1038/s41467-026-76441-3',T('Lebel et al. (2026)','Lebel 等（2026）'));
+const injurySource=()=>doi('10.3389/fcell.2022.843775',T('Ricci et al. (2022)','Ricci 等（2022）'));
 const icon=(type,size=20)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="none">${({
  flow:'<path d="M2 6q2-2 5 0t5 0t5 0t5 0M2 12q2-2 5 0t5 0t5 0t5 0M2 18q2-2 5 0t5 0t5 0t5 0"/>',
  compass:'<circle cx="12" cy="12" r="9.5"/><path d="m16.7 7.3-2.9 6.5-6.5 2.9 2.9-6.5z"/>',
