@@ -1,0 +1,42 @@
+/* Shared by the main protein search and its hosted v1 copy. */
+.reference-switch {
+  display: flex;
+  flex-wrap: wrap;
+  width: fit-content;
+  max-width: 100%;
+  align-items: stretch;
+  margin: 12px 0;
+  padding: 3px;
+  background: #e6eeeb;
+  border: 1px solid #cfdfda;
+  border-radius: 11px;
+  color: #173d40;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.reference-switch > * {
+  display: inline-flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 14px;
+  min-height: 34px;
+  border-radius: 8px;
+}
+.reference-switch [aria-current] { background: #fff; box-shadow: 0 1px 3px #1239371a; }
+.reference-switch a { color: #00645e; text-decoration: none; }
+.reference-switch a:hover, .reference-switch a:focus-visible { background: #0b615e; color: white; }
+.reference-switch a:focus-visible { outline: 2px solid #143d40; outline-offset: 2px; }
+.reference-switch [lang] { display: none; }
+html[lang|="en"] .reference-switch [lang="en"],
+html[lang|="zh"] .reference-switch [lang="zh"],
+html[lang|="he"] .reference-switch [lang="he"] { display: inline; }
+@media (max-width: 540px) {
+  .reference-switch { width: 100%; font-size: 12px; margin: 9px 0; }
+  .reference-switch > * { padding: 7px 3px; gap: 3px; min-height: 39px; }
+}
+@media (max-width: 369px) {
+  .reference-switch [aria-current] { display: none; }
+}

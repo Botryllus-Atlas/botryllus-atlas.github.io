@@ -10,9 +10,11 @@ The website uses the broader name **Botryllid Atlas**. The existing `Botryllus-A
 
 **[Inside Botryllus](https://botryllus-atlas.github.io/inside/)** opens in a separate tab from the atlas. Follow a vessel to an ampulla, compare two generations of buds with a [published figure](https://botryllus-atlas.github.io/inside/#bud-or-ampulla), or explore the observations behind fusion and rejection. English and Chinese are available. The colony drawing is schematic. Original figure credits and licenses are under **Methods & sources**.
 
+The **2025 candidates** link above the protein search opens the [339 candidate proteins](https://botryllus-atlas.github.io/inside/#proteins) in a new tab. **2013 vs 2025** opens the comparison directly. Both links are available on the main atlas and Version 1.0.
+
 The [reference comparison](https://botryllus-atlas.github.io/inside/#genomes) reuses the spectra from nine PXD043046 colonies with matched search settings. The updated reference yielded more distinct peptides in each comparison. Of 339 discovery candidates, 113 met the selected peptide-pair recurrence rule in the same study. These are exploratory results. There is no calibrated gene-level false discovery rate for this screen. RNA detection in a separate study can suggest where to look for a protein. Its location and role in fusion remain open questions.
 
-**Version 1.0:** https://botryllus-atlas.github.io/v1/ remains available as an unchanged snapshot. Its original source is preserved on the `release/v1.0` branch at commit `e8c92f0dbbbd2c760f60d235054dd300e2d8917a`.
+**Version 1.0:** https://botryllus-atlas.github.io/v1/ retains the original data and search tools with two added navigation links. Its original source is preserved on the `release/v1.0` branch at commit `e8c92f0dbbbd2c760f60d235054dd300e2d8917a`.
 
 The proteomics workspace supports English, Chinese, and Hebrew; the anatomy guide supports English and Chinese. The published website is publicly accessible. This is a personal research tool, not an official laboratory website.
 
